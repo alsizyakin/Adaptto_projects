@@ -1,0 +1,13 @@
+{
+  "deltaLd": 0.2,
+  "deltaLq": 0.2,
+  "deltaPsi": -0.2,
+  "deltaRs": 0.2,
+  "parameterMode": "E",
+  "ffGain": 0.66,
+  "ffEnabled": true,
+  "id": "user_E",
+  "group": "combo_user",
+  "label": "Ошибки пользователя; E",
+  "sourceSha256": "8d11a4cd008dabb04177a08c9a6da823e6ce7556bffbf750fdf1056f0f31ad1f"
+}

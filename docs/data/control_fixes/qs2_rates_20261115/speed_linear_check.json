@@ -1,0 +1,77 @@
+{
+  "saved": {
+    "J": 0.1,
+    "Kt": 1.6896,
+    "P": 5,
+    "I": 1,
+    "closedLoopPoles": [
+      [
+        -3053.7221993742714,
+        0.0
+      ],
+      [
+        -1051.5959064213414,
+        0.0
+      ],
+      [
+        -94.48141857609622,
+        0.0
+      ],
+      [
+        -0.20047562828961926,
+        0.0
+      ]
+    ],
+    "scope": "Continuous unsaturated model: current bandwidth 3000 rad/s; speed filter 0.833 ms; B=0; no FW/current limits/load resonances."
+  },
+  "speed_2Hz": {
+    "J": 0.1,
+    "Kt": 1.6896,
+    "P": 1.189997217268861,
+    "I": 9.346216288910377,
+    "closedLoopPoles": [
+      [
+        -3013.2135648930944,
+        0.0
+      ],
+      [
+        -1166.3838352489036,
+        0.0
+      ],
+      [
+        -10.201299928998914,
+        7.595124297876862
+      ],
+      [
+        -10.201299928998914,
+        -7.595124297876862
+      ]
+    ],
+    "scope": "Continuous unsaturated model: current bandwidth 3000 rad/s; speed filter 0.833 ms; B=0; no FW/current limits/load resonances."
+  },
+  "speed_5Hz": {
+    "J": 0.1,
+    "Kt": 1.6896,
+    "P": 2.9749930431721525,
+    "I": 58.41385180568986,
+    "closedLoopPoles": [
+      [
+        -3032.356450921099,
+        0.0
+      ],
+      [
+        -1115.432319057009,
+        0.0
+      ],
+      [
+        -26.10561501094533,
+        19.20820280388223
+      ],
+      [
+        -26.10561501094533,
+        -19.20820280388223
+      ]
+    ],
+    "scope": "Continuous unsaturated model: current bandwidth 3000 rad/s; speed filter 0.833 ms; B=0; no FW/current limits/load resonances."
+  }
+}

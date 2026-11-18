@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-14",
+  "sourceModel": "ideal_source_drive_Idff_aug_param_F06.slx",
+  "sourceSha256": "09bcaf08a08941f3cf4c5e50e3b4bd5d64566815bc79fd19d89eeb48e0639924",
+  "savedMtime": "2026-11-14T18:45:05.556193+00:00",
+  "frozenModel": "tmp/control_p0_ce_20261114/source_model.slx",
+  "gitHead": "d57576b24fcd787288921df41897e170e9e63b3e",
+  "previousP0SourceSha256": "1b651a02493b80e8d162d4c68bd45724190b099da14b6b54a7ace53ece202bed",
+  "embeddedScriptsUnchangedFromP0": true,
+  "autosaves": [],
+  "backupFiles": [],
+  "purpose": "User authorized paired C/E diagnostics on copies; original control logic untouched."
+}

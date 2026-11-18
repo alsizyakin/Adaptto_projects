@@ -1,0 +1,8 @@
+{
+  "case": "r450_cycles_nom",
+  "suite": "suite_a",
+  "processExitCode": 143,
+  "result": "MAT truncated; scipy whosmat raises ValueError: Did not read any bytes",
+  "action": "Preserved incomplete folder; repeat same scenario from frozen source in fresh case directory",
+  "cause": "Not established"
+}

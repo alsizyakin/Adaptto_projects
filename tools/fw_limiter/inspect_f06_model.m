@@ -23,7 +23,12 @@ S.subsystemSampleTime = ws.evalin(S.subsystemSampleTimeExpression);
 % Inherited (-1) is a setting, not an execution period. Actual time is taken
 % from native state timestamps after simulation, not inferred from this field.
 S.directFeedthrough = cfg.AllowDirectFeedthrough;
-S.legacyPIDCommented = get_param([m '/PID Controller'], 'Commented');
+legacyPID = [m '/PID Controller'];
+if getSimulinkBlockHandle(legacyPID)>0
+    S.legacyPIDCommented = get_param(legacyPID, 'Commented');
+else
+    S.legacyPIDCommented = 'absent';
+end
 S.idReferenceDelay = ws.evalin(get_param([m '/Unit Delay1'], 'SampleTime'));
 chart = find(sfroot, '-isa', 'Stateflow.EMChart', 'Path', fwBlock);
 data = find(chart, '-isa', 'Stateflow.Data', 'Name', 'FocDiscrTime');
@@ -31,7 +36,7 @@ S.timeDataScope = data.Scope; S.timeDataTunable = data.Tunable;
 reference = fileread(which('fw_trim_persistent'));
 S.codeMatchesReferenceIgnoringComments = strcmp(stripCode(cfg.FunctionScript), stripCode(reference));
 assert(S.codeMatchesReferenceIgnoringComments, 'f06:code', 'The FW law differs from the prepared source.');
-assert(strcmp(S.legacyPIDCommented, 'on'));
+assert(ismember(S.legacyPIDCommented, {'on','absent'}));
 assert(strcmp(data.Scope, 'Parameter'));
 pc = get_param(fwBlock, 'PortConnectivity');
 S.ffConnectionsConsistent = sumFF.SrcBlock==pc(1).SrcBlock && ...

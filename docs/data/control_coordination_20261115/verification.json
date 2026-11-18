@@ -1,0 +1,32 @@
+{
+  "modelsUnchanged": {
+    "ideal_source_drive_Idff_aug_param_F06_quasistatic.slx": true,
+    "svpwm_inv_ideal_switch_drive.slx": true,
+    "ideal_source_drive_Idff_aug_param_F06.slx": true,
+    "ideal_source_drive_Idff_aug_param_F06qs2.slx": true,
+    "ideal_source_drive_Idff_aug_param_F06qs2_rates.slx": true
+  },
+  "machineMatchesArchivedQS2": true,
+  "newSimulinkRuns": 0,
+  "temporaryBytes": 233852,
+  "deletionPerformed": false,
+  "documentVerificationDate": "2026-11-16",
+  "documentsChecked": [
+    "docs/control_bandwidth_coordination.md",
+    "docs/fw_control_work_plan.md",
+    "docs/f06_qs2_frequency_review.md",
+    "docs/control_backlog.md",
+    "docs/F07_HANDOFF.md",
+    "docs/control_fix_log.md"
+  ],
+  "localLinksChecked": 321,
+  "brokenLocalLinks": [],
+  "externalLinksPresent": 11,
+  "newMethodTableDataRows": [
+    6,
+    8,
+    5
+  ],
+  "pythonSyntaxValid": true,
+  "figureVisuallyChecked": true
+}

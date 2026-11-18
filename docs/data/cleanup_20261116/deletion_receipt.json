@@ -1,0 +1,17 @@
+{
+  "completed_unix": 1794844837.0025868,
+  "deleted_files": 7224,
+  "deleted_bytes": 52639142785,
+  "deleted_GiB": 49.02402198407799,
+  "deleted_before_resumed_command": 627,
+  "deleted_in_resumed_command": 6597,
+  "skipped": [],
+  "errors": [],
+  "temporarily_writable_cache_directories_restored": 10,
+  "protected_files_checked": 389,
+  "protected_changed_or_missing": [],
+  "root_models_checked": 7,
+  "root_models_changed_or_missing": [],
+  "new_simulations": 0,
+  "manifest": "deletion_manifest.json"
+}

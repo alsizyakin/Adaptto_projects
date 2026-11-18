@@ -1,0 +1,27 @@
+{
+  "purpose": "Analytical illustrations only; no Simulink runs",
+  "parameters": {
+    "Rs": 0.02,
+    "Ld": 0.00031,
+    "Lq": 0.000305,
+    "psi": 0.1024,
+    "p": 11,
+    "Imax": 420.0
+  },
+  "Ufw_V": 241.3324125212636,
+  "Umax_V": 251.493777259001,
+  "derivative_max_error_V_per_A": 5.193612206966236e-11,
+  "two_roots_Id_A": [
+    -339.0281014235278,
+    -321.5115340245304
+  ],
+  "two_roots_current_A": [
+    411.37459031257856,
+    397.06254735344504
+  ],
+  "limited_normalized_error": -0.042105263157894646,
+  "extra_weakening_rate_A_per_s": 339.5585738539891,
+  "minimum_time_extra_100A_s": 0.2945000000000006,
+  "toy_routh_boundary_per_s": 1125.0,
+  "assertions_passed": true
+}

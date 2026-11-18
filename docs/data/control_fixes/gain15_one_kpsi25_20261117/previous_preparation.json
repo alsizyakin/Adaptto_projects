@@ -1,0 +1,205 @@
+{
+  "savedSourceSha256": "14ec0086a51d8a85cccedd518afbd6f29dc3f136f7d83d8833906ce516c995ab",
+  "savedGain15": "0.95",
+  "newGain15": "1",
+  "savedFFSwitch": "1",
+  "savedFFGain": "1",
+  "profileTime": "[0 0.1 0.15 0.2 1.15 1.5 1.6 2.0 2.1 2.2]",
+  "profileSpeed": "[0  0 104 104 240 240 832 832 50 50]",
+  "UFW": 241.33241252126359,
+  "Umax": 251.493777259001,
+  "dVoltageGain": "0.98",
+  "workspace": {
+    "FocDiscrTime": 1E-5,
+    "Is_max": 420,
+    "Ld": 0.00031,
+    "Lq": 0.000305,
+    "PolePairs": 11,
+    "Psi": 0.1024,
+    "Rs": 0.02,
+    "VDC": 440,
+    "compensate_dt": 0,
+    "compensate_pwm": 0,
+    "deltaLd": 0,
+    "deltaLq": 0,
+    "deltaPsi": 0,
+    "deltaRs": 0,
+    "mFW": 0.95,
+    "mMaxCurrent": 0.99,
+    "mMaxPWM": 0.99,
+    "piBandwidth": 50000
+  },
+  "modifiedSourceSha256": "a8a8f3fd1e44e9e3d0b41ac7553b9780b7bdd77f2045988236073330885a8920",
+  "cases": [
+    {
+      "id": "gain1_saved",
+      "group": "gain15_one",
+      "label": "Gain15=1, saved FF selection",
+      "deltaLd": 0,
+      "deltaLq": 0,
+      "deltaPsi": 0,
+      "deltaRs": 0,
+      "parameterMode": "C",
+      "ffGain": 1,
+      "ffEnabled": false,
+      "metricWindows": [
+        {
+          "name": "all",
+          "from_s": 0,
+          "to_s": 2.5
+        },
+        {
+          "name": "slow_ramp",
+          "from_s": 0.2,
+          "to_s": 1.15
+        },
+        {
+          "name": "hold240",
+          "from_s": 1.3,
+          "to_s": 1.48
+        },
+        {
+          "name": "ramp832",
+          "from_s": 1.5,
+          "to_s": 1.6
+        },
+        {
+          "name": "hold832",
+          "from_s": 1.8,
+          "to_s": 1.98
+        },
+        {
+          "name": "decel",
+          "from_s": 2,
+          "to_s": 2.1
+        },
+        {
+          "name": "recovery",
+          "from_s": 2.1,
+          "to_s": 2.2
+        },
+        {
+          "name": "hold50",
+          "from_s": 2.3,
+          "to_s": 2.48
+        }
+      ],
+      "sampleTimes": [
+        0.85,
+        0.9,
+        0.95,
+        1,
+        1.05,
+        1.1,
+        1.15,
+        1.3,
+        1.5,
+        1.55,
+        1.6,
+        1.8,
+        1.98,
+        2,
+        2.01,
+        2.02,
+        2.03,
+        2.04,
+        2.05,
+        2.06,
+        2.07,
+        2.08,
+        2.09,
+        2.1,
+        2.11,
+        2.12,
+        2.15,
+        2.2,
+        2.4
+      ]
+    },
+    {
+      "id": "gain1_other_ff",
+      "group": "gain15_one",
+      "label": "Gain15=1, opposite FF selection",
+      "deltaLd": 0,
+      "deltaLq": 0,
+      "deltaPsi": 0,
+      "deltaRs": 0,
+      "parameterMode": "C",
+      "ffGain": 1,
+      "ffEnabled": true,
+      "metricWindows": [
+        {
+          "name": "all",
+          "from_s": 0,
+          "to_s": 2.5
+        },
+        {
+          "name": "slow_ramp",
+          "from_s": 0.2,
+          "to_s": 1.15
+        },
+        {
+          "name": "hold240",
+          "from_s": 1.3,
+          "to_s": 1.48
+        },
+        {
+          "name": "ramp832",
+          "from_s": 1.5,
+          "to_s": 1.6
+        },
+        {
+          "name": "hold832",
+          "from_s": 1.8,
+          "to_s": 1.98
+        },
+        {
+          "name": "decel",
+          "from_s": 2,
+          "to_s": 2.1
+        },
+        {
+          "name": "recovery",
+          "from_s": 2.1,
+          "to_s": 2.2
+        },
+        {
+          "name": "hold50",
+          "from_s": 2.3,
+          "to_s": 2.48
+        }
+      ],
+      "sampleTimes": [
+        0.85,
+        0.9,
+        0.95,
+        1,
+        1.05,
+        1.1,
+        1.15,
+        1.3,
+        1.5,
+        1.55,
+        1.6,
+        1.8,
+        1.98,
+        2,
+        2.01,
+        2.02,
+        2.03,
+        2.04,
+        2.05,
+        2.06,
+        2.07,
+        2.08,
+        2.09,
+        2.1,
+        2.11,
+        2.12,
+        2.15,
+        2.2,
+        2.4
+      ]
+    }
+  ]
+}

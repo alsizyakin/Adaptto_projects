@@ -1,0 +1,22 @@
+START gain1_other_ff FFenabled=1 20261117T160155
+### Searching for referenced models in model 'qst_gain1_other_ff'.
+### Total of 1 models to build.
+### Generating code for Physical Networks associated with solver block 'qst_gain1_other_ff/Solver Configuration' ...
+done.
+### Building the rapid accelerator target for model: qst_gain1_other_ff
+### Successfully built the rapid accelerator target for model: qst_gain1_other_ff
+SIM_COMPLETE gain1_other_ff 56.4s
+EXTRACTED gain1_other_ff 56.8s
+WINDOW gain1_other_ff all done 57.9s
+WINDOW gain1_other_ff slow_ramp done 58.6s
+WINDOW gain1_other_ff hold240 done 59.1s
+WINDOW gain1_other_ff ramp832 done 59.6s
+WINDOW gain1_other_ff hold832 done 60.2s
+WINDOW gain1_other_ff decel done 60.5s
+WINDOW gain1_other_ff recovery done 60.8s
+WINDOW gain1_other_ff hold50 done 61.4s
+SNAPSHOTS gain1_other_ff 61.6s
+COMPACT gain1_other_ff 62.8s
+DONE gain1_other_ff 62.8s
+QSTEST gain1_other_ff complete 56.4s: Ipeak 551.913029A, Tcheck 0.00016317Nm, compact 7.58MB
+FINISH gain1_other_ff 20261117T160334

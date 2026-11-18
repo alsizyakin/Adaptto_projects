@@ -1,0 +1,421 @@
+{
+  "sourceSha256": "7f03d8bac016db9ed8e64ebeb558b010b34e942f6586c8fd70e3b8df0c71cbd3",
+  "psie_lqc_saved_user": {
+    "currentLimit": 420,
+    "measuredLimit": 441,
+    "errorThreshold": 100,
+    "durationThreshold": 0.02,
+    "nonfinite": [],
+    "finite": true,
+    "completed": true,
+    "fullResolution": true,
+    "coverage": true,
+    "jointReferenceLog": true,
+    "maxReferenceCurrent": 420.00000000000006,
+    "maxMeasuredCurrent": 457.06751217750434,
+    "referenceWithinLimit": true,
+    "measuredWithinLimit": false,
+    "referenceExcess": [],
+    "tracking_d": {
+      "maxAbsoluteError": 81.949454713105922,
+      "events": [],
+      "prolongedCount": 0,
+      "activeAtEnd": false,
+      "settledTail": 25,
+      "recoveryObserved": true
+    },
+    "tracking_q": {
+      "maxAbsoluteError": 420,
+      "events": [
+        {
+          "start": 0,
+          "stop": 0.00058333333333333327,
+          "duration": 0.00058333333333333327,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 4.1644166666666669,
+          "stop": 4.5969999999999995,
+          "duration": 0.43258333333333265,
+          "open": false,
+          "prolonged": true
+        },
+        {
+          "start": 4.5974166666666667,
+          "stop": 4.5983333333333336,
+          "duration": 0.00091666666666689878,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 4.599,
+          "stop": 4.5994166666666665,
+          "duration": 0.00041666666666628771,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 4.6006666666666662,
+          "stop": 4.6008333333333331,
+          "duration": 0.00016666666666687036,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 5.165,
+          "stop": 5.5344999999999995,
+          "duration": 0.3694999999999995,
+          "open": false,
+          "prolonged": true
+        },
+        {
+          "start": 6.1664166666666667,
+          "stop": 6.53275,
+          "duration": 0.3663333333333334,
+          "open": false,
+          "prolonged": true
+        },
+        {
+          "start": 7.1663333333333332,
+          "stop": 7.53575,
+          "duration": 0.36941666666666695,
+          "open": false,
+          "prolonged": true
+        },
+        {
+          "start": 8.16025,
+          "stop": 8.542583333333333,
+          "duration": 0.38233333333333341,
+          "open": false,
+          "prolonged": true
+        },
+        {
+          "start": 9.15275,
+          "stop": 9.551,
+          "duration": 0.39825000000000088,
+          "open": false,
+          "prolonged": true
+        },
+        {
+          "start": 9.7346666666666657,
+          "stop": 9.73475,
+          "duration": 8.3333333334323356E-5,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 9.735,
+          "stop": 9.7350833333333338,
+          "duration": 8.3333333334323356E-5,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 9.7351666666666663,
+          "stop": 9.7353333333333332,
+          "duration": 0.00016666666666687036,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 9.7355,
+          "stop": 9.7359166666666663,
+          "duration": 0.00041666666666628771,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 9.7361666666666657,
+          "stop": 9.7365,
+          "duration": 0.00033333333333374071,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 9.7365833333333338,
+          "stop": 9.7367499999999989,
+          "duration": 0.000166666666665094,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 9.7368333333333332,
+          "stop": 9.7375833333333333,
+          "duration": 0.00075000000000002842,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 9.7376666666666658,
+          "stop": 9.7384166666666658,
+          "duration": 0.00075000000000002842,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 9.7385,
+          "stop": 9.73925,
+          "duration": 0.00075000000000002842,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 9.7393333333333327,
+          "stop": 9.7400833333333328,
+          "duration": 0.00075000000000002842,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 9.7401666666666671,
+          "stop": 11.163,
+          "duration": 1.4228333333333332,
+          "open": false,
+          "prolonged": true
+        }
+      ],
+      "prolongedCount": 7,
+      "activeAtEnd": false,
+      "settledTail": 13.837,
+      "recoveryObserved": true
+    },
+    "dutyWithinLimit": true,
+    "minDuty": 0.0050000000000001432,
+    "maxDuty": 0.99499999999999988,
+    "referenceObservationResidual": {
+      "d": 0,
+      "q": 2.6261659513693303E-10
+    },
+    "fwVerification": {
+      "cmdResidual": 0,
+      "trimResidual": 0,
+      "errorResidual": 0,
+      "nextStateResidual": 0
+    },
+    "controlStructure": {
+      "source": "/home/alexey/Git/Matlab/Adaptto/tmp/control_p0_split_20261114/psie_lqc_saved_user/baseline_source.slx",
+      "sha256": "7f03d8bac016db9ed8e64ebeb558b010b34e942f6586c8fd70e3b8df0c71cbd3",
+      "parameters": {
+        "Is_max": 420,
+        "FocDiscrTime": 8.3333333333333331E-5,
+        "Ld": 0.00031,
+        "Lq": 0.000305,
+        "Psi": 0.1024,
+        "Rs": 0.02,
+        "PolePairs": 11,
+        "VDC": 440,
+        "mMaxPWM": 0.99,
+        "mMaxCurrent": 0.99,
+        "mFW": 0.95,
+        "deltaLd": 0.05,
+        "deltaLq": 0.2,
+        "deltaPsi": 0.1,
+        "deltaRs": 0
+      },
+      "fwBlock": "fw_trim",
+      "updateMethod": "Discrete",
+      "sampleTimeExpression": "FocDiscrTime",
+      "configuredFunctionSampleTime": 8.3333333333333331E-5,
+      "subsystemSampleTimeExpression": "-1",
+      "subsystemSampleTime": -1,
+      "directFeedthrough": true,
+      "legacyPIDCommented": "absent",
+      "idReferenceDelay": 4.1666666666666665E-5,
+      "timeDataScope": "Parameter",
+      "timeDataTunable": true,
+      "codeMatchesReferenceIgnoringComments": true,
+      "ffConnectionsConsistent": true,
+      "finalSumFFSource": "From58",
+      "projectionFFSource": "From58",
+      "inputs": {
+        "psi_ff": {
+          "block": "From58",
+          "port": 1
+        },
+        "eU": {
+          "block": "Sum11",
+          "port": 1
+        },
+        "Ufw": {
+          "block": "From65",
+          "port": 1
+        },
+        "psi_min": {
+          "block": "Max1",
+          "port": 1
+        },
+        "psi_max": {
+          "block": "Constant16",
+          "port": 1,
+          "value": 0
+        },
+        "Kpsi": {
+          "block": "Constant17",
+          "port": 1,
+          "value": 2.5
+        }
+      },
+      "dLimitGain": 0.98,
+      "qBudgetGain": 0.95,
+      "speedProfile": {
+        "block": "1-D Lookup Table5",
+        "time": [
+          0,
+          0.3,
+          1,
+          1.3,
+          2,
+          2.3,
+          3,
+          3.3,
+          4,
+          4.3,
+          5,
+          5.3,
+          6,
+          6.3,
+          7,
+          14,
+          24
+        ],
+        "speed": [
+          0,
+          104,
+          104,
+          208,
+          208,
+          312,
+          312,
+          416,
+          416,
+          420,
+          420,
+          424,
+          424,
+          438,
+          438,
+          156,
+          21
+        ]
+      },
+      "stopTime": 25,
+      "actualSampleTime": 8.3333333333213133E-5,
+      "periodToIntegrationStepRatio": 0.9999999999985576
+    },
+    "sourceSha256": "7f03d8bac016db9ed8e64ebeb558b010b34e942f6586c8fd70e3b8df0c71cbd3",
+    "modelSha256": "f29ec6a3b08194172ed8206e0eee1a97d9205339328ac49e7ba135fdfc82c95c",
+    "matSha256": "82f746ab834aa67353065460d0232c4beba834bf7b8dad0bd45c9d4ecb3be938",
+    "parameters": {
+      "Is_max": 420,
+      "FocDiscrTime": 8.3333333333333331E-5,
+      "Ld": 0.00031,
+      "Lq": 0.000305,
+      "Psi": 0.1024,
+      "Rs": 0.02,
+      "PolePairs": 11,
+      "VDC": 440,
+      "mMaxPWM": 0.99,
+      "mMaxCurrent": 0.99,
+      "mFW": 0.95,
+      "deltaLd": 0.05,
+      "deltaLq": 0.2,
+      "deltaPsi": 0.1,
+      "deltaRs": 0
+    },
+    "overrides": {
+      "deltaLd": 0.05,
+      "deltaLq": 0.2,
+      "deltaPsi": 0.1,
+      "deltaRs": 0,
+      "VDC": 440,
+      "Is_max": 420
+    },
+    "finalTime": 25,
+    "elapsed": 259.772336,
+    "signalCount": 63,
+    "speedProfile": {
+      "block": "1-D Lookup Table5",
+      "time": [
+        0,
+        0.3,
+        1,
+        1.3,
+        2,
+        2.3,
+        3,
+        3.3,
+        4,
+        4.3,
+        5,
+        5.3,
+        6,
+        6.3,
+        7,
+        14,
+        24
+      ],
+      "speed": [
+        0,
+        104,
+        104,
+        208,
+        208,
+        312,
+        312,
+        416,
+        416,
+        420,
+        420,
+        424,
+        424,
+        438,
+        438,
+        156,
+        21
+      ],
+      "maxMeasuredSpeed": 437.99999999999477
+    },
+    "userSourceSha256": "09bcaf08a08941f3cf4c5e50e3b4bd5d64566815bc79fd19d89eeb48e0639924",
+    "profileSelection": "saved",
+    "releaseScenario": {
+      "stopTime": 25,
+      "VDC": 440,
+      "Is_max": 420,
+      "deltaLd": 0.05,
+      "deltaLq": 0.2,
+      "deltaPsi": 0.1,
+      "deltaRs": 0,
+      "id": "psie_lqc_saved_user",
+      "profile": "saved",
+      "description": "Saved speed and q profiles, user machine errors; C/E comparison",
+      "parameterMode": "PsiE_LqC",
+      "requireAgreedFluxLimit": true
+    },
+    "parameterSelection": {
+      "ManualSwitch": {
+        "setting": "1",
+        "inputs": [
+          "Low-Pass Filter\n(Discrete or Continuous)7",
+          "Constant6"
+        ]
+      },
+      "ManualSwitch2": {
+        "setting": "0",
+        "inputs": [
+          "Low-Pass Filter\n(Discrete or Continuous)9",
+          "Constant12"
+        ]
+      }
+    },
+    "parameterMode": "PsiE_LqC",
+    "parameterModeResidual": {
+      "Psi": 0,
+      "Lq": 0
+    },
+    "parameterSources": {
+      "Psi": true,
+      "Lq": false
+    }
+  }
+}

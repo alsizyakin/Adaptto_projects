@@ -1,0 +1,23 @@
+{
+  "name": "sg2900_hold_user",
+  "estimatedCase": "e_sg2900_hold_user",
+  "constantCase": "c_sg2900_hold_user",
+  "sameScenarioAndParameters": true,
+  "sameCurrentMeasurementGrid": true,
+  "comparisonSignalResiduals": {
+    "Iq_request": 0.0,
+    "speed": 7.229857601487311e-09
+  },
+  "comparisonSignalTolerances": {
+    "Iq_request": 1e-07,
+    "speed": 0.0001
+  },
+  "currentPeakReductionCvsE": 98.9571712402635,
+  "qProlongedCountE": 7,
+  "qProlongedCountC": 0,
+  "analysisFingerprint": "e59f1436a6bf9a7602b9182d66714409846c77c43432de432cd3d3b404d46397",
+  "matHashes": [
+    "c00ccbea41234e7b5db99bf29b02c271fdfd803519cb4ca123631ca946cb6e6b",
+    "904d0f072d325f3765d2a6318caa169e9f60027be1984d04313fadce52938b83"
+  ]
+}

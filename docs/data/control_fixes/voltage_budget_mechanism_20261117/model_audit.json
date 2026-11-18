@@ -1,0 +1,133 @@
+{
+  "source": "ideal_source_drive_Idff_aug_param_F06qs_test.slx",
+  "frozenSource": "tmp/voltage_budget_mechanism_20261117/budget_audit_source.slx",
+  "sourceSha256": "3cf03a8efe3735df760567cf1639a86725bc584b40a12ba4a50655468fa2ee3a",
+  "sourceMtimeLocalAtCapture": "2026-11-17T20:09:28.118530",
+  "referenceSource": "docs/data/control_fixes/gain15_one_20261117/source_gain1.slx",
+  "referenceSha256": "a8a8f3fd1e44e9e3d0b41ac7553b9780b7bdd77f2045988236073330885a8920",
+  "autosaveFound": false,
+  "runtime": {
+    "gains": {
+      "Gain15": "1",
+      "Gain17": "Rs",
+      "Gain18": "1.5"
+    },
+    "switches": {
+      "ManualSwitch": "0",
+      "ManualSwitch1": "1",
+      "ManualSwitch2": "0"
+    },
+    "constants": {
+      "Constant17": "25",
+      "Constant24": "1",
+      "Constant22": "300"
+    },
+    "workspace": {
+      "Ld": 0.00031,
+      "Lq": 0.000305,
+      "Psi": 0.1024,
+      "Rs": 0.02,
+      "Is_max": 420,
+      "VDC": 440,
+      "mFW": 0.95,
+      "mMaxCurrent": 0.99,
+      "FocDiscrTime": 1e-05,
+      "deltaLd": 0,
+      "deltaLq": 0,
+      "deltaPsi": 0,
+      "deltaRs": 0
+    }
+  },
+  "workspaceBitwiseSameAsReference": true,
+  "MATLABFunctionScriptCount": 11,
+  "MATLABFunctionScriptsUnchanged": true,
+  "currentPIParametersUnchanged": true,
+  "currentPIParameters": {
+    "1989": {
+      "SampleTime": "FocDiscrTime",
+      "IntegratorMethod": "Forward Euler",
+      "P": "piBandwidth*Ld",
+      "I": "piBandwidth*Rs",
+      "LimitOutput": "on",
+      "AntiWindupMode": "clamping",
+      "SatVariant": "External",
+      "AWVariant": "DiscClampingParallel"
+    },
+    "1990": {
+      "SampleTime": "FocDiscrTime",
+      "IntegratorMethod": "Forward Euler",
+      "P": "piBandwidth*Lq",
+      "I": "piBandwidth*Rs",
+      "LimitOutput": "on",
+      "AntiWindupMode": "clamping",
+      "SatVariant": "External",
+      "AWVariant": "DiscClampingParallel"
+    }
+  },
+  "iqVoltageFormula": "clip((UFW + 1.5*Rs*Idreq)/(max(abs(omega_e),0.1)*Lq_used),0,Is_max)",
+  "blockChain": [
+    "From56(Idreq), SID2688",
+    "Gain17(Rs),SID2689",
+    "Gain18(1.5),SID2690",
+    "Sum9(++) with From59(Vs_max),SID2687",
+    "Divide4(*/),SID2327",
+    "Gain15(1),SID2658",
+    "Saturation1([0,Is_max]),SID2691",
+    "Min2 with circle bound,SID2669",
+    "lim signed q request,SID2668"
+  ],
+  "observedFileChangeDuringAudit": {
+    "firstSha256": "fbe4a8c5062a973155aaca109e9b1af64e8685d6ef775e1746c36423e83df0df",
+    "firstMtimeLocal": "2026-11-17T20:01:40.039000",
+    "firstGain15": 0.95,
+    "firstGain18": 1,
+    "latestGain15": 1,
+    "latestGain18": 1.5,
+    "cause": "external user save; agent did not save source"
+  },
+  "voltageLimits": {
+    "UFW_V": 241.3324125212636,
+    "Umax_V": 251.493777259001,
+    "Udmax_V": 246.46390171382097,
+    "qLimit": "sqrt(max(Umax^2-Ud^2,0.001))",
+    "remaining_q_at_d_limit_V": 50.04662977663932
+  },
+  "staticIllustrationsNotSimulation": [
+    {
+      "case": "old095",
+      "Id_assumed_A": -330.3225806451613,
+      "wm_rad_s": 832,
+      "qcap_A": 82.13408227358721,
+      "required_Ud_V": -235.87224350810362,
+      "remaining_Uq_at_UFW_V": 51.04525517408267
+    },
+    {
+      "case": "first_snapshot095_Rid",
+      "Id_assumed_A": -330.3225806451613,
+      "wm_rad_s": 832,
+      "qcap_A": 79.8856696602883,
+      "required_Ud_V": -229.59611447584558,
+      "remaining_Uq_at_UFW_V": 74.34351048294502
+    },
+    {
+      "case": "current_snapshot1_1p5Rid",
+      "Id_assumed_A": -330.3225806451613,
+      "wm_rad_s": 832,
+      "qcap_A": 82.90680353014615,
+      "required_Ud_V": -238.02918671481197,
+      "remaining_Uq_at_UFW_V": 39.79245663713822
+    }
+  ],
+  "current_budget_crosses_old095_at_absId_A": 402.22068753543937,
+  "verification": {
+    "frozenSourceUnchangedAfterReadOnlyMATLAB": true,
+    "liveSourceShaAtEnd": "3cf03a8efe3735df760567cf1639a86725bc584b40a12ba4a50655468fa2ee3a",
+    "simulationsRun": false,
+    "modelSavedByAgent": false
+  },
+  "limitations": [
+    "Live unsaved MATLAB workspace not read; snapshot is saved SLX only.",
+    "Current user result not independently simulated.",
+    "FF setting resolved via read-only MATLAB load: default CurrentSetting=1 means FF off."
+  ]
+}

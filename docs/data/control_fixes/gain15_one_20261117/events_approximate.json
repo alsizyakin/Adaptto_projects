@@ -1,0 +1,121 @@
+{
+  "method": "Approximate first detections in held compact samples at 0.25 ms spacing; brackets are display-grid brackets, not exact native event times",
+  "thresholds": "Only descriptive event definitions, not acceptance criteria",
+  "native_peak_times": "Use native_summaries.<id>.windows.<window>.atPeakCurrent.time_s in metrics.json",
+  "cases": [
+    {
+      "id": "gain1_saved",
+      "window_s": [
+        2.0,
+        2.16
+      ],
+      "events": {
+        "physical_current_above_Ismax": {
+          "observed": true,
+          "first_grid_time_s": 2.0605,
+          "already_true_at_window_start": false,
+          "bracket_s": [
+            2.06025,
+            2.0605
+          ]
+        },
+        "reference_current_above_Ismax": {
+          "observed": false
+        },
+        "signed_physical_d_flux_negative": {
+          "observed": true,
+          "first_grid_time_s": 2.0,
+          "already_true_at_window_start": true,
+          "bracket_s": [
+            2.0,
+            2.0
+          ]
+        },
+        "signed_reference_d_flux_negative": {
+          "observed": true,
+          "first_grid_time_s": 2.0,
+          "already_true_at_window_start": true,
+          "bracket_s": [
+            2.0,
+            2.0
+          ]
+        },
+        "final_Iqref_at_least_99pct_external_request": {
+          "observed": true,
+          "first_grid_time_s": 2.084,
+          "already_true_at_window_start": false,
+          "bracket_s": [
+            2.08375,
+            2.084
+          ]
+        },
+        "absolute_Idref_at_most_1A": {
+          "observed": true,
+          "first_grid_time_s": 2.0885,
+          "already_true_at_window_start": false,
+          "bracket_s": [
+            2.08825,
+            2.0885
+          ]
+        }
+      }
+    },
+    {
+      "id": "gain1_other_ff",
+      "window_s": [
+        2.0,
+        2.16
+      ],
+      "events": {
+        "physical_current_above_Ismax": {
+          "observed": true,
+          "first_grid_time_s": 2.0605,
+          "already_true_at_window_start": false,
+          "bracket_s": [
+            2.06025,
+            2.0605
+          ]
+        },
+        "reference_current_above_Ismax": {
+          "observed": false
+        },
+        "signed_physical_d_flux_negative": {
+          "observed": true,
+          "first_grid_time_s": 2.0,
+          "already_true_at_window_start": true,
+          "bracket_s": [
+            2.0,
+            2.0
+          ]
+        },
+        "signed_reference_d_flux_negative": {
+          "observed": true,
+          "first_grid_time_s": 2.0,
+          "already_true_at_window_start": true,
+          "bracket_s": [
+            2.0,
+            2.0
+          ]
+        },
+        "final_Iqref_at_least_99pct_external_request": {
+          "observed": true,
+          "first_grid_time_s": 2.0845,
+          "already_true_at_window_start": false,
+          "bracket_s": [
+            2.08425,
+            2.0845
+          ]
+        },
+        "absolute_Idref_at_most_1A": {
+          "observed": true,
+          "first_grid_time_s": 2.08725,
+          "already_true_at_window_start": false,
+          "bracket_s": [
+            2.0869999999999997,
+            2.08725
+          ]
+        }
+      }
+    }
+  ]
+}

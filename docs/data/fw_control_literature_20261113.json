@@ -12,9 +12,15 @@
       "year": 2011,
       "title": "Control of Electric Machine Drive Systems",
       "url": "https://www.wiley-vch.de/de/fachgebiete/ingenieurwesen/elektrotechnik-und-elektronik-10ee/regelungstechnik-10ee3/control-of-electric-machine-drive-systems-978-0-470-59079-9",
-      "access": "publisher_description_and_toc",
+      "access": "publisher_toc_and_chapter1_sample_pdf",
       "sections": "4.2; 5.4; 7.3; Appendix A",
-      "note": "Полные главы не прочитаны; маршрут для изучения токового контура, ОП и дискретных задержек."
+      "note": "Полные главы не прочитаны; маршрут для изучения токового контура, ОП и дискретных задержек.",
+      "local_files": [
+        "materials/field_weakening/books/B1_Sul_sample.pdf",
+        "materials/field_weakening/web/B1_Wiley_publisher.html"
+      ],
+      "download_status": "partial",
+      "local_access_note": "Только издательский фрагмент главы 1 (35 страниц), не главы 4/5/7; плюс карточка/оглавление."
     },
     {
       "id": "B2",
@@ -26,7 +32,12 @@
       "doi": "10.1007/978-3-030-48977-9_7",
       "access": "publisher_chapter_abstract",
       "sections": "Chapter 7, pp.179–219",
-      "note": "Полный текст главы не получен; явнополюсные и неявнополюсные машины, FOC, ОП, учебные примеры."
+      "note": "Полный текст главы не получен; явнополюсные и неявнополюсные машины, FOC, ОП, учебные примеры.",
+      "local_files": [
+        "materials/field_weakening/web/B2_Springer.html"
+      ],
+      "download_status": "metadata_only",
+      "local_access_note": "Локально только описание главы. Полный текст не получен."
     },
     {
       "id": "M1",
@@ -37,7 +48,12 @@
       "url": "https://publications.lib.chalmers.se/records/fulltext/2386.pdf",
       "access": "full_pdf_selected_sections_read_and_rendered",
       "sections": "2.3, pp.27–36; especially 2.3.2–2.3.3, eqs.2.55–2.64",
-      "note": "Прямое регулирование Id по квадрату напряжения; разные динамические модели внутри и на границе токового круга. Формула усиления с оговорёнными допущениями."
+      "note": "Прямое регулирование Id по квадрату напряжения; разные динамические модели внутри и на границе токового круга. Формула усиления с оговорёнными допущениями.",
+      "local_files": [
+        "materials/field_weakening/papers/M1_Wallmark_2004.pdf"
+      ],
+      "download_status": "downloaded",
+      "local_access_note": "Полный PDF; выборочно прочитаны разделы 2.3 и ключевые страницы настройки, не вся диссертация."
     },
     {
       "id": "L1",
@@ -45,9 +61,59 @@
       "authors": "NPTEL",
       "title": "Module 7, Lecture 26: Flux Weakening Control of PM Machines",
       "url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/3.html",
-      "access": "lecture_page_read",
+      "access": "all_five_lecture_pages_downloaded_with_images",
       "sections": "Page 3",
-      "note": "Учебная схема задания амплитуды и угла тока; не готовая настройка переходных режимов."
+      "note": "Учебная схема задания амплитуды и угла тока; не готовая настройка переходных режимов.",
+      "local_files": [
+        "materials/field_weakening/lectures/NPTEL_L26/1.html",
+        "materials/field_weakening/lectures/NPTEL_L26/2.html",
+        "materials/field_weakening/lectures/NPTEL_L26/3.html",
+        "materials/field_weakening/lectures/NPTEL_L26/4.html",
+        "materials/field_weakening/lectures/NPTEL_L26/5.html",
+        "materials/field_weakening/lectures/NPTEL_L26/images/1.png",
+        "materials/field_weakening/lectures/NPTEL_L26/images/10.png",
+        "materials/field_weakening/lectures/NPTEL_L26/images/11.png",
+        "materials/field_weakening/lectures/NPTEL_L26/images/12.png",
+        "materials/field_weakening/lectures/NPTEL_L26/images/13.JPG",
+        "materials/field_weakening/lectures/NPTEL_L26/images/14.png",
+        "materials/field_weakening/lectures/NPTEL_L26/images/16.JPG",
+        "materials/field_weakening/lectures/NPTEL_L26/images/17.png",
+        "materials/field_weakening/lectures/NPTEL_L26/images/18.JPG",
+        "materials/field_weakening/lectures/NPTEL_L26/images/19.png",
+        "materials/field_weakening/lectures/NPTEL_L26/images/2.png",
+        "materials/field_weakening/lectures/NPTEL_L26/images/20.png",
+        "materials/field_weakening/lectures/NPTEL_L26/images/21.png",
+        "materials/field_weakening/lectures/NPTEL_L26/images/22.png",
+        "materials/field_weakening/lectures/NPTEL_L26/images/23.png",
+        "materials/field_weakening/lectures/NPTEL_L26/images/25.png",
+        "materials/field_weakening/lectures/NPTEL_L26/images/26.png",
+        "materials/field_weakening/lectures/NPTEL_L26/images/27.png",
+        "materials/field_weakening/lectures/NPTEL_L26/images/28.JPG",
+        "materials/field_weakening/lectures/NPTEL_L26/images/29.JPG",
+        "materials/field_weakening/lectures/NPTEL_L26/images/3.png",
+        "materials/field_weakening/lectures/NPTEL_L26/images/30.JPG",
+        "materials/field_weakening/lectures/NPTEL_L26/images/31.JPG",
+        "materials/field_weakening/lectures/NPTEL_L26/images/32.JPG",
+        "materials/field_weakening/lectures/NPTEL_L26/images/33.JPG",
+        "materials/field_weakening/lectures/NPTEL_L26/images/33.png",
+        "materials/field_weakening/lectures/NPTEL_L26/images/34.png",
+        "materials/field_weakening/lectures/NPTEL_L26/images/35.png",
+        "materials/field_weakening/lectures/NPTEL_L26/images/36.png",
+        "materials/field_weakening/lectures/NPTEL_L26/images/37.png",
+        "materials/field_weakening/lectures/NPTEL_L26/images/38.png",
+        "materials/field_weakening/lectures/NPTEL_L26/images/4.png",
+        "materials/field_weakening/lectures/NPTEL_L26/images/42.JPG",
+        "materials/field_weakening/lectures/NPTEL_L26/images/44.png",
+        "materials/field_weakening/lectures/NPTEL_L26/images/45.JPG",
+        "materials/field_weakening/lectures/NPTEL_L26/images/46.JPG",
+        "materials/field_weakening/lectures/NPTEL_L26/images/5.png",
+        "materials/field_weakening/lectures/NPTEL_L26/images/6.png",
+        "materials/field_weakening/lectures/NPTEL_L26/images/7.png",
+        "materials/field_weakening/lectures/NPTEL_L26/images/8.png",
+        "materials/field_weakening/lectures/NPTEL_L26/images/9.png"
+      ],
+      "download_status": "downloaded",
+      "local_access_note": "Все 5 страниц лекции с 41 изображением. Удалены сценарии страницы; установлена UTF-8; содержание и изображения сохранены."
     },
     {
       "id": "R1",
@@ -57,9 +123,14 @@
       "title": "A Review about Flux-Weakening Operating Limits and Control Techniques for Synchronous Motor Drives",
       "url": "https://www.mdpi.com/1996-1073/15/5/1930",
       "doi": "10.3390/en15051930",
-      "access": "full_html_selected_sections_read",
+      "access": "full_pdf_downloaded_selected_sections_read",
       "sections": "Section 4, especially 4.2; figures 10–11",
-      "note": "Классификация FF, feedback, hybrid; различие воздействия на Id и угол тока; ограничения точной линеаризации."
+      "note": "Классификация FF, feedback, hybrid; различие воздействия на Id и угол тока; ограничения точной линеаризации.",
+      "local_files": [
+        "materials/field_weakening/papers/R1_Bianchi_2022.pdf"
+      ],
+      "download_status": "downloaded",
+      "local_access_note": "Полный PDF из официального репозитория университета Падуи; 18 страниц."
     },
     {
       "id": "R2",
@@ -71,7 +142,10 @@
       "doi": "10.3390/vehicles5040091",
       "access": "full_html_selected_sections_read",
       "sections": "Sections 2–7",
-      "note": "Сравнение трёх структур на автомобильном компрессоре; параметры испытанной машины меняются менее 5%. Выводы не переносить как доказательство для нашего стартер-генератора."
+      "note": "Сравнение трёх структур на автомобильном компрессоре; параметры испытанной машины меняются менее 5%. Выводы не переносить как доказательство для нашего стартер-генератора.",
+      "local_files": [],
+      "download_status": "online_only",
+      "local_access_note": "Полный HTML прочитан онлайн. PDF MDPI: HTTP 403/429; университетская загрузка XML вернула HTML проверки доступа и не включена."
     },
     {
       "id": "R3",
@@ -82,7 +156,12 @@
       "url": "https://air.uniud.it/handle/11390/1064184",
       "access": "author_institution_abstract_only",
       "sections": "Abstract; JESTPE 2(2), pp.236–248",
-      "note": "Адаптация регулятора по рабочей точке с учётом нелинейности и дискретности. Полного текста в карточке нет; формулы не проверены."
+      "note": "Адаптация регулятора по рабочей точке с учётом нелинейности и дискретности. Полного текста в карточке нет; формулы не проверены.",
+      "local_files": [
+        "materials/field_weakening/web/R3_Uniud.html"
+      ],
+      "download_status": "abstract_only",
+      "local_access_note": "Локально аннотация учреждения. Полного текста в полученной карточке нет."
     },
     {
       "id": "R4",
@@ -92,9 +171,12 @@
       "title": "Analytical Design and Autotuning of Adaptive Flux-Weakening Voltage Regulation Loop in IPMSM Drives With Accurate Torque Regulation",
       "url": "https://bia.unibz.it/esploro/outputs/journalArticle/Analytical-Design-and-Autotuning-of-Adaptive/991006906253801241",
       "doi": "10.1109/TIA.2019.2942807",
-      "access": "indexed_institutional_abstract_only",
+      "access": "institutional_metadata_and_indexed_fulltext_problem_statement_conclusions_read",
       "sections": "Abstract; TIA 56(1), pp.301–313",
-      "note": "Явное задание момента и адаптация усиления; полная статья помечена Open Access в каталоге, но PDF в этом обзоре не получен. Не считать проверенной реализацией."
+      "note": "Просмотрены постановка и выводы индексированного текста; локальный PDF не получен, формулы настройки не перенесены.",
+      "local_files": [],
+      "download_status": "online_only",
+      "local_access_note": "В каталоге Open Access; просмотрены постановка/выводы индексированного текста. Прямая карточка даёт оболочку приложения, локальный PDF не получен. Временные подписанные ссылки не сохранялись."
     },
     {
       "id": "R5",
@@ -106,7 +188,10 @@
       "doi": "10.1109/TIA.2021.3085535",
       "access": "author_uploaded_fulltext_selected_sections_read",
       "sections": "Introduction; torque disturbance analysis; Conclusions; Table II",
-      "note": "Совместный выбор полосы, фильтров и запаса для разгона, скачка момента и просадки шины. Анализ чувствительности к ошибке параметров оставлен авторами на дальнейшую работу. Формулы таблицы II не переносились из повреждённого HTML."
+      "note": "Совместный выбор полосы, фильтров и запаса для разгона, скачка момента и просадки шины. Анализ чувствительности к ошибке параметров оставлен авторами на дальнейшую работу. Формулы таблицы II не переносились из повреждённого HTML.",
+      "local_files": [],
+      "download_status": "online_only",
+      "local_access_note": "Авторский полный текст доступен через веб-представление. Прямая загрузка PDF: HTTP 403; локального PDF нет."
     },
     {
       "id": "R6",
@@ -119,7 +204,10 @@
       "doi": "10.1109/TIA.2006.880836",
       "access": "paper_abstract_only_via_researchgate",
       "sections": "Abstract; TIA42(5), pp.1293–1300",
-      "note": "По аннотации разность требуемого и ограниченного Uq используется для изменения Id и согласования ОП с anti-windup. Полный текст не получен; SPM, не автоматическое обоснование нашего F07."
+      "note": "По аннотации разность требуемого и ограниченного Uq используется для изменения Id и согласования ОП с anti-windup. Полный текст не получен; SPM, не автоматическое обоснование нашего F07.",
+      "local_files": [],
+      "download_status": "online_only",
+      "local_access_note": "Только аннотация онлайн; полный текст не получен."
     },
     {
       "id": "A1",
@@ -129,7 +217,10 @@
       "url": "https://www.infineon.com/dgdl/Infineon-IRMCF3xx_Series_Controller_Dynamics_and_Tuning-AN-v01_00-EN.pdf?fileId=5546d462533600a401535595acd1103c",
       "access": "full_pdf_fw_text_read",
       "sections": "Field-Weakening Controller, pp.10–11, figs.14–16",
-      "note": "Интегральный контур модуляции, коррекция усиления по скорости. Указанные 0.1–0.4 с относятся к бытовым нагрузкам и не являются нашей настройкой."
+      "note": "Интегральный контур модуляции, коррекция усиления по скорости. Указанные 0.1–0.4 с относятся к бытовым нагрузкам и не являются нашей настройкой.",
+      "local_files": [],
+      "download_status": "online_only",
+      "local_access_note": "Раздел прочитан через веб-индекс. Прямая загрузка с официальных адресов дала HTTP 202 с нулевой длиной; файл не включён."
     },
     {
       "id": "A2",
@@ -141,7 +232,12 @@
       "version": "Rev.1, 06/2020",
       "access": "full_pdf_selected_sections_read_and_figure_rendered",
       "sections": "3.5; 4.3.4; Fig.40, p.42",
-      "note": "В AMCLIB_FW видны UQLim, UQReq и ошибка Iq с учётом направления, фильтр, ПИ и преобразование угла в токи. Схема не тождественна F07 с расчётным Ud."
+      "note": "В AMCLIB_FW видны UQLim, UQReq и ошибка Iq с учётом направления, фильтр, ПИ и преобразование угла в токи. Схема не тождественна F07 с расчётным Ud.",
+      "local_files": [
+        "materials/field_weakening/application_notes/A2_NXP_AN12235.pdf"
+      ],
+      "download_status": "downloaded",
+      "local_access_note": "Полный PDF Rev.1, 06/2020; схема рис.40 проверена визуально."
     },
     {
       "id": "A3",
@@ -149,9 +245,15 @@
       "authors": "Microchip",
       "title": "AN2520: Sensorless FOC Using a PLL Estimator and Equation-based Flux Weakening",
       "url": "https://onlinedocs.microchip.com/oxy/GUID-AAAF8F97-D139-4A93-A154-AA3C6EE6BB22-en-US-1/GUID-007091E0-0021-4359-A50B-127AF65C0B1C.html",
-      "access": "official_full_chapter_read",
+      "access": "official_online_chapter_and_pdf_revC_selected_pages_read_and_rendered",
       "sections": "Chapter 4, equations 4-1–4-4 and Fig.4-1",
-      "note": "Расчёт Id из уравнений, остаточный бюджет Iq и приоритет напряжения d. Полезный пример FF, но не доказательство робастности при неизвестных картах."
+      "note": "Расчёт Id из уравнений, остаточный бюджет Iq и приоритет напряжения d. Полезный пример FF, но не доказательство робастности при неизвестных картах.",
+      "local_files": [
+        "materials/field_weakening/application_notes/A3_Microchip_AN2520C.pdf"
+      ],
+      "download_status": "downloaded",
+      "local_access_note": "Полный PDF DS00002520C, 2017–2018, 16 страниц. Ревизия C не объявляется последней; онлайн-глава имеет другую нумерацию.",
+      "version": "Downloaded PDF DS00002520C, 2017–2018; online chapter version may differ"
     },
     {
       "id": "C1",
@@ -167,7 +269,14 @@
         "https://github.com/TexasInstruments/motor-control-sdk/blob/1f61c0e76d099b2f1c5f793a5ca8e7757568c27f/source/rtlibs/control/pi/include/pi.h",
         "https://github.com/TexasInstruments/motor-control-sdk/blob/1f61c0e76d099b2f1c5f793a5ca8e7757568c27f/source/rtlibs/dcl/pi/dcl_pi.h",
         "https://software-dl.ti.com/processor-industrial-sw/esd/motor_control_sdk/am261x/latest/docs/api_guide_am261x/fwc_8h_source.html"
-      ]
+      ],
+      "local_files": [
+        "materials/field_weakening/code/ti/motor1_drive.c",
+        "materials/field_weakening/code/ti/pi.h",
+        "materials/field_weakening/code/ti/dcl_pi.h"
+      ],
+      "download_status": "downloaded",
+      "local_access_note": "Три оригинальных исходных файла фиксированного коммита. Лицензионные заголовки сохранены; код не собирался."
     },
     {
       "id": "C2",
@@ -175,9 +284,14 @@
       "authors": "Texas Instruments",
       "title": "InstaSPIN Projects and Labs: Lab 9, An Example in Automatic Field Weakening",
       "url": "https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/171/1830.instaspin_5F00_labs.pdf",
-      "access": "indexed_pdf_lab_sections_read",
+      "access": "full_pdf_downloaded_lab9_read_and_figure_rendered",
       "sections": "Lab9, pp.181–183",
-      "note": "Старый учебный пример непосредственной подстройки Id, отличается от современного PI угла. Не считать готовым решением наших быстрых переходов."
+      "note": "Sign(error) × Delta с накоплением и ограничением; фиксированный шаг, не обычный линейный И-регулятор. Отличается от современного PI угла.",
+      "local_files": [
+        "materials/field_weakening/application_notes/C2_TI_InstaSPIN_labs.pdf"
+      ],
+      "download_status": "downloaded",
+      "local_access_note": "Полный сборник на 297 страниц; изучен Lab9, особенно схема Sign(error) × Delta на с.182."
     },
     {
       "id": "F1",
@@ -188,7 +302,12 @@
       "url": "https://community.st.com/stm32-mcus-motor-control-34/flux-weakening-torque-control-mode-122361",
       "access": "question_and_vendor_answer_read",
       "sections": "Answer dated 2023-10-18; MC Workbench6.2",
-      "note": "Обсуждается зависимость данной реализации FW от ограничений скоростного регулятора. Не означает физической невозможности ОП в режиме момента."
+      "note": "Обсуждается зависимость данной реализации FW от ограничений скоростного регулятора. Не означает физической невозможности ОП в режиме момента.",
+      "local_files": [
+        "materials/field_weakening/web/F1_ST_torque.html"
+      ],
+      "download_status": "downloaded",
+      "local_access_note": "Текст основной страницы без вложений/изображений; содержимое вопроса и ответа присутствует."
     },
     {
       "id": "F2",
@@ -199,7 +318,12 @@
       "url": "https://community.st.com/stm32-mcus-motor-control-34/mcsdk-6-4-0-flux-weakening-problem-155428",
       "access": "question_and_replies_read",
       "sections": "2025-08-06–08",
-      "note": "Пользователь сообщает колебания и совместную работу FW/overmodulation; поддержка предлагает проверить порог, исходный эффект полностью не воспроизведён. Подтверждённого общего исправления нет."
+      "note": "Пользователь сообщает колебания и совместную работу FW/overmodulation; поддержка предлагает проверить порог, исходный эффект полностью не воспроизведён. Подтверждённого общего исправления нет.",
+      "local_files": [
+        "materials/field_weakening/web/F2_ST_oscillation.html"
+      ],
+      "download_status": "downloaded",
+      "local_access_note": "Текст основной страницы без вложений/изображений; обсуждение присутствует."
     },
     {
       "id": "F3",
@@ -210,7 +334,10 @@
       "url": "https://community.nxp.com/t5/S12-MagniV-Microcontrollers/About-of-the-application-of-AMCLIB-FW-F16/m-p/1206630",
       "access": "vendor_answer_and_call_example_read",
       "sections": "Reply 2021-01-05",
-      "note": "Точка входа stateRun(), AMCLIB_FW, пример S12ZVM и маршрут к S32K144/FreeMASTER. Полная библиотека не загружалась."
+      "note": "Точка входа stateRun(), AMCLIB_FW, пример S12ZVM и маршрут к S32K144/FreeMASTER. Полная библиотека не загружалась.",
+      "local_files": [],
+      "download_status": "online_only",
+      "local_access_note": "Прочитано онлайн; прямая загрузка HTTP 403. Локальной копии нет."
     },
     {
       "id": "F4",
@@ -220,7 +347,12 @@
       "url": "https://e2e.ti.com/support/microcontrollers/c2000-microcontrollers-group/c2000/f/c2000-microcontrollers-forum/1008687/launchxl-f280049c-sdk-speed-pi-dynamic-update",
       "access": "thread_and_vendor_reply_read",
       "sections": "SDKv2.01 LAB-is07; final vendor reply",
-      "note": "Жалобы пользователя на насыщение не являются диагнозом TI. Ответ TI обозначает InstaSPIN как референс, требующий настройки/доработки. Не используется для выбора закона FW."
+      "note": "Жалобы пользователя на насыщение не являются диагнозом TI. Ответ TI обозначает InstaSPIN как референс, требующий настройки/доработки. Не используется для выбора закона FW.",
+      "local_files": [],
+      "download_status": "online_only",
+      "local_access_note": "Прочитано онлайн; прямая загрузка HTTP 403. Локальной копии нет."
     }
-  ]
+  ],
+  "review_version": "expanded_1.0",
+  "library_manifest": "materials/field_weakening/manifest.json"
 }

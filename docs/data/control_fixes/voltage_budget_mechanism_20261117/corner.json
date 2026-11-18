@@ -1,0 +1,69 @@
+{
+  "scope": "Static algebraic illustration only. No simulation or model modification. Not a result for the updated RsId-budget model.",
+  "parameters": {
+    "R_ohm": 0.02,
+    "Ld_H": 0.00031,
+    "Lq_H": 0.000305,
+    "Psi_Wb": 0.1024,
+    "pole_pairs": 11,
+    "Imax_A": 420.0,
+    "UFW_V": 241.3324125212636,
+    "Umax_V": 251.493777259001,
+    "Udmax_V": 246.46390171382097
+  },
+  "wm_rad_s": 500.0,
+  "we_rad_s": 5500.0,
+  "target_current_A": [
+    -420.0,
+    0.0
+  ],
+  "target_voltage_V": [
+    -8.4,
+    -152.89999999999998
+  ],
+  "held_corner_voltage_V": [
+    -246.46390171382097,
+    -50.04662977663932
+  ],
+  "held_corner_equilibrium_current_A": [
+    -361.3483478138598,
+    142.615162299579
+  ],
+  "held_corner_current_magnitude_A": 388.4735679367921,
+  "errors_reference_minus_current_A": [
+    -58.65165218614021,
+    -142.615162299579
+  ],
+  "ellipse_voltage_residual_max_V": 1.9895196601282805e-13,
+  "critical_wm_for_target_rad_s": {
+    "UFW": 788.705623983417,
+    "Umax": 821.9537485677661
+  },
+  "speed_examples": [
+    {
+      "wm_rad_s": 832.0,
+      "Ud_target_V": -8.4,
+      "Uq_target_V": -254.42560000000006,
+      "U_target_V": 254.56422752492153,
+      "target_feasible_Umax_and_dlimit": false,
+      "target_feasible_UFW": false
+    },
+    {
+      "wm_rad_s": 500.0,
+      "Ud_target_V": -8.4,
+      "Uq_target_V": -152.90000000000003,
+      "U_target_V": 153.13056520499103,
+      "target_feasible_Umax_and_dlimit": true,
+      "target_feasible_UFW": true
+    },
+    {
+      "wm_rad_s": 200.0,
+      "Ud_target_V": -8.4,
+      "Uq_target_V": -61.16000000000001,
+      "U_target_V": 61.73415262235322,
+      "target_feasible_Umax_and_dlimit": true,
+      "target_feasible_UFW": true
+    }
+  ],
+  "arrow_meaning": "Comparison of two static voltage vectors, not a simulated transient or guaranteed recovery trajectory."
+}

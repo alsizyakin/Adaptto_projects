@@ -1,0 +1,42 @@
+{
+  "status": "proposed_only_not_deleted",
+  "scope": "Only six reproducible Simulink cache directories and an accidental duplicate of the inspection cache moved out of permanent artifacts. Preserve all simulation MAT, source copies, reports and interrupted-attempt evidence.",
+  "directories": [
+    {
+      "path": "tmp/control_p0_ce_20261114/c_saved_user/cache_c_saved_user",
+      "files": 195,
+      "bytes": 16287789
+    },
+    {
+      "path": "tmp/control_p0_ce_20261114/c_sg2900_hold_nom/cache_c_sg2900_hold_nom",
+      "files": 195,
+      "bytes": 16377449
+    },
+    {
+      "path": "tmp/control_p0_ce_20261114/c_sg2900_hold_user/cache_c_sg2900_hold_user",
+      "files": 195,
+      "bytes": 16399946
+    },
+    {
+      "path": "tmp/control_p0_ce_20261114/e_saved_user/cache_e_saved_user",
+      "files": 195,
+      "bytes": 16277307
+    },
+    {
+      "path": "tmp/control_p0_ce_20261114/e_sg2900_hold_nom/cache_e_sg2900_hold_nom",
+      "files": 195,
+      "bytes": 16383763
+    },
+    {
+      "path": "tmp/control_p0_ce_20261114/e_sg2900_hold_user/cache_e_sg2900_hold_user",
+      "files": 195,
+      "bytes": 16385973
+    },
+    {
+      "path": "tmp/control_p0_ce_20261114/duplicate_inspection_cache",
+      "files": 40,
+      "bytes": 477116
+    }
+  ],
+  "bytes": 98589343
+}

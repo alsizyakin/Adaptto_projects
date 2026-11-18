@@ -1,0 +1,19 @@
+{
+  "utc": "2026-11-14T18:58:39.431893+00:00",
+  "exitCodes": [
+    143,
+    143
+  ],
+  "signal": "SIGTERM",
+  "cause": "Unknown from available logs; MATLAB batch processes terminated while running second case.",
+  "completedCasesRetained": [
+    "e_sg2900_hold_nom",
+    "c_sg2900_hold_nom"
+  ],
+  "incompleteCasesArchived": [
+    "e_sg2900_hold_user",
+    "c_sg2900_hold_user"
+  ],
+  "rawMatSavedForInterruptedCases": false,
+  "nextAction": "Run remaining cases in independent batch processes, one case per process."
+}

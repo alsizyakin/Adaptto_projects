@@ -1,0 +1,47 @@
+{
+  "status": "proposed_only_not_deleted",
+  "reason": "Reproducible Simulink build caches; deletion requires user confirmation.",
+  "candidates": [
+    {
+      "path": "tmp/control_p0_split_20261114/psie_lqc_sg2900_hold_user/cache_psie_lqc_sg2900_hold_user",
+      "bytes": 16545984
+    },
+    {
+      "path": "tmp/control_p0_split_20261114/psic_lqe_sg2900_hold_user/cache_psic_lqe_sg2900_hold_user",
+      "bytes": 16559866
+    },
+    {
+      "path": "tmp/control_p0_split_20261114/psie_lqc_saved_user/cache_psie_lqc_saved_user",
+      "bytes": 16405319
+    },
+    {
+      "path": "tmp/control_p0_split_20261114/psic_lqe_saved_user/cache_psic_lqe_saved_user",
+      "bytes": 16418903
+    }
+  ],
+  "candidateBytes": 65930072,
+  "preserve": [
+    {
+      "path": "tmp/control_p0_split_20261114/psie_lqc_sg2900_hold_user/aug_psie_lqc_sg2900_hold_user.mat",
+      "bytes": 427364748,
+      "sha256": "469915d18307e6f59e7b8af92fe19d84aea13830b71f1b8c9aea604e83f9e8e0"
+    },
+    {
+      "path": "tmp/control_p0_split_20261114/psic_lqe_sg2900_hold_user/aug_psic_lqe_sg2900_hold_user.mat",
+      "bytes": 425558590,
+      "sha256": "de6fc8bab2077cc822ba8652cc34977eb6547ec6e31bdfebaf151fa93e1ff274"
+    },
+    {
+      "path": "tmp/control_p0_split_20261114/psie_lqc_saved_user/aug_psie_lqc_saved_user.mat",
+      "bytes": 454791079,
+      "sha256": "82f746ab834aa67353065460d0232c4beba834bf7b8dad0bd45c9d4ecb3be938"
+    },
+    {
+      "path": "tmp/control_p0_split_20261114/psic_lqe_saved_user/aug_psic_lqe_saved_user.mat",
+      "bytes": 466703095,
+      "sha256": "08e7ee9708d64090745df45ffd36787b382021cd22af8ae2ff29628c52ac3a15"
+    }
+  ],
+  "rawBytes": 1774417512,
+  "otherTmpFiles": "Keep pending completion and follow-up; no deletion performed."
+}

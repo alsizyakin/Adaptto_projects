@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-14",
+  "sourceModel": "ideal_source_drive_Idff_aug_param_F06.slx",
+  "sourceSha256": "1b651a02493b80e8d162d4c68bd45724190b099da14b6b54a7ace53ece202bed",
+  "frozenModel": "tmp/control_p0_20261114/source_model.slx",
+  "gitHead": "d57576b24fcd787288921df41897e170e9e63b3e",
+  "autosaveFiles": [],
+  "purpose": "P0 frozen saved F06; scenario and diagnostic instrumentation only; no control logic edits",
+  "scenarioSource": "docs/data/control_fixes/f06_sg2900_20261113/cases.json",
+  "createdUtc": "2026-11-13T22:54:12.118893+00:00"
+}

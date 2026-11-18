@@ -1,0 +1,8 @@
+{
+  "sourceSha256": "e5dd09fcb8cd3253f683bba4c71eef2ff2b3b11cb9c043508296e806323dc345",
+  "caseName": "bw3000",
+  "workspace": {
+    "piBandwidth": 3000
+  },
+  "blocks": []
+}

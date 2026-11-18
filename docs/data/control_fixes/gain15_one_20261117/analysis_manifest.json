@@ -1,0 +1,73 @@
+{
+  "source_sha256": "a8a8f3fd1e44e9e3d0b41ac7553b9780b7bdd77f2045988236073330885a8920",
+  "qVoltageGain": 1.0,
+  "qVoltageGain_source": "SLX Gain15 (omitted Gain means default 1), preparation.newGain15 and each run configuration.qVoltageGain",
+  "Kpsi_by_case": {
+    "gain1_saved": 125.0,
+    "gain1_other_ff": 125.0
+  },
+  "profile_time": "[0 0.1 0.15 0.2 1.15 1.5 1.6 2.0 2.1 2.2]",
+  "profile_speed": "[0  0 104 104 240 240 832 832 50 50]",
+  "completed": [
+    "gain1_saved",
+    "gain1_other_ff"
+  ],
+  "pending": [],
+  "failed": [],
+  "issues": [],
+  "comparison_complete": true,
+  "figures": [
+    "01_overview.png",
+    "02_decel_tracking.png",
+    "03_decel_control.png",
+    "04_entry_zoom.png"
+  ],
+  "voltage_limit_contract": {
+    "verified_source": "tmp/gain15_one_20261117/source_gain1.slx",
+    "source_sha256": "a8a8f3fd1e44e9e3d0b41ac7553b9780b7bdd77f2045988236073330885a8920",
+    "raw_Ulim_meaning": "d-axis voltage limit, not total voltage-vector limit",
+    "raw_Ulim_source": "VectorBase/Gain, SID 1963",
+    "d_axis_fraction": 0.98,
+    "fraction_source": "VectorBase/Gain1, SID 2660",
+    "total_limit_source": "VectorBase/UqLimiter/Gain5, SID 2013",
+    "total_limit_formula": "Umax_total = raw Ulim / d_axis_fraction = VDC*mMaxCurrent/sqrt(3)",
+    "q_limit_formula": "sqrt(max(Umax_total^2-Ud^2, 0.001))",
+    "q_limit_floor_V2": 0.001,
+    "plot_aliases": {
+      "Ud_limit": "raw Ulim",
+      "Umax_total": "raw Ulim / d_axis_fraction"
+    },
+    "correction": "Inherited logging-name clarification from the earlier qs_test study: raw Ulim is the d-axis limit, not the voltage-circle radius. Gain15=1 figures use the correct meaning from their first release; no correction to these simulations or native metrics is implied."
+  },
+  "voltage_limit_checks": [
+    {
+      "id": "gain1_saved",
+      "Umax_total_model_V": 251.493777259001,
+      "Ud_limit_model_V": 246.46390171382097,
+      "compact_Ud_limit_model_residual_V": 4.008742848782276e-06,
+      "compact_hypot_Ud_Uq_limit_residual_V": 1.0464093435302857e-05,
+      "representation_check_tolerance_V": 0.001,
+      "check_scope": "compact float32 held values and d-limit bin extrema; not a new drive acceptance threshold"
+    },
+    {
+      "id": "gain1_other_ff",
+      "Umax_total_model_V": 251.493777259001,
+      "Ud_limit_model_V": 246.46390171382097,
+      "compact_Ud_limit_model_residual_V": 4.008742848782276e-06,
+      "compact_hypot_Ud_Uq_limit_residual_V": 1.0514477253309451e-05,
+      "representation_check_tolerance_V": 0.001,
+      "check_scope": "compact float32 held values and d-limit bin extrema; not a new drive acceptance threshold"
+    }
+  ],
+  "plot_method": {
+    "line": "sample-weighted bin mean, 0.25 ms",
+    "band": "min-max of original samples in each bin",
+    "flux": "signed Psi_actual + Ld_actual*Id, a linear display transform; no absolute value",
+    "q_voltage_limit": "archived Iq_voltLim multiplied by configuration.qVoltageGain",
+    "native_metrics": "Native time-weighted windows and native antiwindup diagnostics copied from summary.json",
+    "snapshots": "Runner native snapshots retain requested and actual sample times plus alignmentMethods in metrics.json",
+    "antiwindup": "Diagnostic state increments and clipping only; no clamping pass/fail inferred",
+    "entry_zoom": "Separate time windows: FFoff 1.535-1.543 s; FFon 1.583-1.592 s. Vertical markers come from native negative-PI-saturation intervals >=1 ms; bin curves do not support precise oscillation-frequency estimates",
+    "acceptance": "No drive acceptance criteria introduced"
+  }
+}

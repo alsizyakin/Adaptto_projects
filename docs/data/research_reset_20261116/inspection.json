@@ -1,0 +1,158 @@
+{
+  "date": "2026-11-16",
+  "method": "Offline SLX XML and serialized Model Workspace inspection. No MATLAB, compilation or simulation.",
+  "source": {
+    "source": "ideal_source_drive_Idff_aug_param_F06qs_test.slx",
+    "sha256": "e61d9edc6f2d8b482d490560c0a601ce5f54ed3b770965b82b47494e75c48fd3",
+    "size": 174378,
+    "mtime": 1794844458.302162,
+    "snapshot": "tmp/research_reset_20261116/current_model.slx",
+    "autosave_present": false
+  },
+  "workspace": {
+    "FocDiscrTime": 1e-05,
+    "Is_max": 420.0,
+    "Ld": 0.00031,
+    "Lq": 0.000305,
+    "PolePairs": 11.0,
+    "Psi": 0.1024,
+    "Rs": 0.02,
+    "VDC": 440.0,
+    "compensate_dt": 0.0,
+    "compensate_pwm": 0.0,
+    "deltaLd": 0.2,
+    "deltaLq": 0.2,
+    "deltaPsi": -0.2,
+    "deltaRs": 0.2,
+    "mFW": 0.95,
+    "mMaxCurrent": 0.99,
+    "mMaxPWM": 0.99,
+    "piBandwidth": 50000.0
+  },
+  "active_solver": {
+    "configSet": "configSet1",
+    "name": "QuickStart_50026_1_14_17_21_1960618",
+    "solver": "daessc",
+    "stopTime_s": 2.5,
+    "maxStep_s": 5e-06,
+    "relTol": 0.001,
+    "absTol": "auto"
+  },
+  "speed_profile": {
+    "source": "1-D Lookup Table4",
+    "time_s": [
+      0,
+      0.1,
+      0.5,
+      1,
+      1.05,
+      1.5,
+      1.6,
+      2.0,
+      2.1,
+      2.2
+    ],
+    "wm_rad_s": [
+      0,
+      0,
+      104,
+      104,
+      512,
+      512,
+      832,
+      832,
+      50,
+      50
+    ],
+    "segment_acceleration_rad_s2": [
+      0.0,
+      260.0,
+      0.0,
+      8159.999999999993,
+      0.0,
+      3199.9999999999973,
+      0.0,
+      -7819.999999999993,
+      0.0
+    ],
+    "input_filter_s": 0.001
+  },
+  "sampling": {
+    "FOC_Hz": 99999.99999999999,
+    "SVPWM_call_Hz": 199999.99999999997,
+    "SVPWM_updates_Hz": 99999.99999999999,
+    "max_electrical_Hz": 1456.5860391770261,
+    "updates_per_max_electrical_period": 68.65368561166505,
+    "compiled_rates_checked": false
+  },
+  "FF": {
+    "gain_selected": 0.66,
+    "off_value": 0,
+    "scaled_FF_both_paths_consistent": true,
+    "Kpsi": 25,
+    "gain11": -5,
+    "lower_limit": "max(-5*Psi_used,-Ld*Is_max)",
+    "lower_limit_at_present_parameter_bounds_Wb": -0.1302,
+    "q_request_A": 300,
+    "q_request_is_after_limits": false,
+    "online_switch_bumpless": false,
+    "raw_formula": {
+      "A": "(Ufw/w_sat)^2 - (Lq_used*LPF(Iqreq) - Rs*Idreq/w_sat)^2",
+      "raw": "clip(sqrt(max(A,0))-Rs*Iqreq/w_sat-Psi_used,-Psi_used,0)",
+      "idTorqueController": 0,
+      "final": "gain_selected * raw"
+    }
+  },
+  "findings": [
+    {
+      "type": "static_connection",
+      "block": "From91",
+      "SID": "2589",
+      "issue": "freeze Goto tag has no source; connected to ScopeDemag port6"
+    },
+    {
+      "type": "sampling",
+      "blocks": [
+        "sat_signed1",
+        "sat_signed2",
+        "sat_signed5"
+      ],
+      "sample_time_s": 0.0001,
+      "rest_FOC_s": 1e-05
+    },
+    {
+      "type": "observability",
+      "block": "ScopeDemag2",
+      "connected_ports": [
+        3,
+        4,
+        5,
+        7
+      ],
+      "free_ports": [
+        1,
+        2,
+        6,
+        8
+      ]
+    },
+    {
+      "type": "interpretation",
+      "issue": "FOC rate, gains, filter time constants, acceleration and simultaneous four-parameter plant error all differ; cannot attribute results to PWM only"
+    }
+  ],
+  "user_program_pending": true,
+  "simulations_performed": 0,
+  "model_edits": 0,
+  "q_limit": {
+    "current": "sqrt(max(Is_max^2-Idreq^2,0))",
+    "voltage": "0.95*Ufw/(abs(w_sat)*Lq_used)",
+    "Ufw": "0.95*Vdc_filtered/sqrt(3)",
+    "request": "clip(300,-min(current,voltage),+min(current,voltage))"
+  },
+  "estimator_selection": {
+    "Psi": "estimate",
+    "Lq": "estimate",
+    "evidence": "Connected first input; no saved CurrentSetting override, default 1; archived runtime of same XML supports interpretation, current snapshot not compiled."
+  }
+}

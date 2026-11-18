@@ -1,0 +1,23 @@
+{
+  "name": "saved_user",
+  "estimatedCase": "e_saved_user",
+  "constantCase": "c_saved_user",
+  "sameScenarioAndParameters": true,
+  "sameCurrentMeasurementGrid": true,
+  "comparisonSignalResiduals": {
+    "Iq_request": 0.0,
+    "speed": 9.969923155495053e-06
+  },
+  "comparisonSignalTolerances": {
+    "Iq_request": 1e-07,
+    "speed": 0.0001
+  },
+  "currentPeakReductionCvsE": -192.7896423442897,
+  "qProlongedCountE": 0,
+  "qProlongedCountC": 1,
+  "analysisFingerprint": "e59f1436a6bf9a7602b9182d66714409846c77c43432de432cd3d3b404d46397",
+  "matHashes": [
+    "81a59e88390b6f6898501fb6e6ef893fe6724ded1b0fda90007f775f0d4fc4a5",
+    "1ec1003fbb5e50d82a71784ba0c1d4ae01d240f102633c43bb6111b2abdd15b6"
+  ]
+}

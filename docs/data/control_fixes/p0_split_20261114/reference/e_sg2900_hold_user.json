@@ -1,0 +1,611 @@
+{
+  "maxReferenceCurrent": 420.00000000000006,
+  "maxMeasuredCurrent": 519.3019473273474,
+  "referenceWithinLimit": true,
+  "measuredWithinLimit": false,
+  "dutyWithinLimit": true,
+  "matSha256": "c00ccbea41234e7b5db99bf29b02c271fdfd803519cb4ca123631ca946cb6e6b",
+  "sourceSha256": "36c170ee349f80dc91546ba4f3ec31184e2aeca0f36e7dbf98b191b8f0dd29bc",
+  "userSourceSha256": "09bcaf08a08941f3cf4c5e50e3b4bd5d64566815bc79fd19d89eeb48e0639924",
+  "completed": true,
+  "finite": true,
+  "coverage": true,
+  "fullResolution": true,
+  "signalCount": 63,
+  "elapsed": 321.728788,
+  "finalTime": 25,
+  "referenceObservationResidual": {
+    "d": 0,
+    "q": 0
+  },
+  "fwVerification": {
+    "cmdResidual": 0,
+    "trimResidual": 0,
+    "errorResidual": 0,
+    "nextStateResidual": 0
+  },
+  "id": "e_sg2900_hold_user",
+  "scenario": {
+    "stopTime": 25,
+    "VDC": 440,
+    "Is_max": 420,
+    "deltaLd": 0.05,
+    "deltaLq": 0.2,
+    "deltaPsi": 0.1,
+    "deltaRs": 0,
+    "speedTime": [
+      0,
+      0.5,
+      1,
+      24,
+      25
+    ],
+    "speedValues": [
+      0,
+      200,
+      303.68728984701335,
+      303.68728984701335,
+      0
+    ],
+    "iqTime": [
+      0,
+      1.1,
+      1.11,
+      2.0,
+      2.01,
+      3.0,
+      3.01,
+      4.0,
+      4.01,
+      5.0,
+      5.01,
+      6.0,
+      6.01,
+      7.0,
+      7.01,
+      8.0,
+      8.01,
+      9.0,
+      9.01,
+      10.0,
+      10.01,
+      11.0,
+      11.01,
+      12.0,
+      12.01,
+      13.0,
+      13.01,
+      14.0,
+      14.01,
+      15.0,
+      15.01,
+      16.0,
+      16.01,
+      17.0,
+      17.01,
+      18.0,
+      18.01,
+      19.0,
+      19.01,
+      20.0,
+      20.01,
+      21.0,
+      21.01,
+      23.0,
+      23.01,
+      25.0
+    ],
+    "iqFraction": [
+      0,
+      0,
+      0.1,
+      0.1,
+      0,
+      0,
+      0.3,
+      0.3,
+      0,
+      0,
+      0.5,
+      0.5,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      -0.1,
+      -0.1,
+      0,
+      0,
+      -0.25,
+      -0.25,
+      0,
+      0,
+      1,
+      1,
+      -0.1,
+      -0.1,
+      1,
+      1,
+      -0.25,
+      -0.25,
+      0.1,
+      0.1,
+      -0.1,
+      -0.1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "id": "e_sg2900_hold_user",
+    "profile": "hold",
+    "description": "Hold at 2900 rpm with 10 ms q changes",
+    "speedLimitRadPerSec": 303.68728984701335,
+    "parameterMode": "E",
+    "requireAgreedFluxLimit": true
+  },
+  "parameters": {
+    "Is_max": 420,
+    "FocDiscrTime": 8.333333333333333e-05,
+    "Ld": 0.00031,
+    "Lq": 0.000305,
+    "Psi": 0.1024,
+    "Rs": 0.02,
+    "PolePairs": 11,
+    "VDC": 440,
+    "mMaxPWM": 0.99,
+    "mMaxCurrent": 0.99,
+    "mFW": 0.95,
+    "deltaLd": 0.05,
+    "deltaLq": 0.2,
+    "deltaPsi": 0.1,
+    "deltaRs": 0
+  },
+  "parameterMode": "E",
+  "actualFwPeriod": 8.333333333321313e-05,
+  "peakTime": 23.015416666666667,
+  "peakSpeed": 303.6872898470079,
+  "maxMeasuredSpeed": 303.6872898470079,
+  "dLimitDefinition": "Logged VectorBase/Gain output; Gain1 reserve already included.",
+  "dLimitRange": [
+    246.46390171382095,
+    246.46390171382095
+  ],
+  "fullVoltageLimitRange": [
+    251.493777259001,
+    251.493777259001
+  ],
+  "fwVoltageTargetRange": [
+    241.3324125212636,
+    241.3324125212636
+  ],
+  "agreedFluxLowerBoundResidual": 0.0,
+  "currentBudgetResidual": 0.0,
+  "qLimiterResidual": 0.0,
+  "tracking_d": {
+    "maxAbsoluteError": 347.18697136825654,
+    "prolongedCount": 7,
+    "activeAtEnd": false,
+    "settledTail": 1.7327499999999993,
+    "recoveryObserved": true,
+    "episodeCount": 53,
+    "prolongedOrOpenEvents": [
+      {
+        "start": 6.0263333333333335,
+        "stop": 6.265499999999999,
+        "duration": 0.23916666666666586,
+        "open": false,
+        "prolonged": true
+      },
+      {
+        "start": 8.026,
+        "stop": 8.267833333333334,
+        "duration": 0.241833333333334,
+        "open": false,
+        "prolonged": true
+      },
+      {
+        "start": 11.040333333333333,
+        "stop": 11.137666666666666,
+        "duration": 0.09733333333333327,
+        "open": false,
+        "prolonged": true
+      },
+      {
+        "start": 14.023583333333333,
+        "stop": 14.258583333333332,
+        "duration": 0.23499999999999943,
+        "open": false,
+        "prolonged": true
+      },
+      {
+        "start": 16.02225,
+        "stop": 16.174333333333333,
+        "duration": 0.15208333333333357,
+        "open": false,
+        "prolonged": true
+      },
+      {
+        "start": 20.025916666666667,
+        "stop": 20.269166666666667,
+        "duration": 0.24324999999999974,
+        "open": false,
+        "prolonged": true
+      },
+      {
+        "start": 23.026083333333332,
+        "stop": 23.267083333333332,
+        "duration": 0.24099999999999966,
+        "open": false,
+        "prolonged": true
+      }
+    ]
+  },
+  "tracking_q": {
+    "maxAbsoluteError": 353.5457550523012,
+    "prolongedCount": 7,
+    "activeAtEnd": false,
+    "settledTail": 1.4298333333333346,
+    "recoveryObserved": true,
+    "episodeCount": 136,
+    "prolongedOrOpenEvents": [
+      {
+        "start": 6.02025,
+        "stop": 6.5695,
+        "duration": 0.5492499999999998,
+        "open": false,
+        "prolonged": true
+      },
+      {
+        "start": 8.019916666666667,
+        "stop": 8.571416666666666,
+        "duration": 0.551499999999999,
+        "open": false,
+        "prolonged": true
+      },
+      {
+        "start": 11.1245,
+        "stop": 11.464583333333334,
+        "duration": 0.3400833333333342,
+        "open": false,
+        "prolonged": true
+      },
+      {
+        "start": 14.025,
+        "stop": 14.564416666666666,
+        "duration": 0.539416666666666,
+        "open": false,
+        "prolonged": true
+      },
+      {
+        "start": 16.114,
+        "stop": 16.480916666666666,
+        "duration": 0.3669166666666648,
+        "open": false,
+        "prolonged": true
+      },
+      {
+        "start": 20.01983333333333,
+        "stop": 20.573666666666664,
+        "duration": 0.5538333333333334,
+        "open": false,
+        "prolonged": true
+      },
+      {
+        "start": 23.019916666666667,
+        "stop": 23.570166666666665,
+        "duration": 0.5502499999999984,
+        "open": false,
+        "prolonged": true
+      }
+    ]
+  },
+  "currentExcess": {
+    "totalDuration": 0.017583333333323736,
+    "longestDuration": 0.0007500000000000284,
+    "count": 35,
+    "over20ms": []
+  },
+  "dSaturationPositive": {
+    "totalDuration": 3.6841666666666653,
+    "longestDuration": 0.5580833333333359,
+    "count": 7,
+    "over20ms": [
+      {
+        "start": 6.014916666666666,
+        "end": 6.568416666666667,
+        "duration": 0.5535000000000005,
+        "open": false
+      },
+      {
+        "start": 8.014583333333333,
+        "end": 8.570416666666667,
+        "duration": 0.5558333333333341,
+        "open": false
+      },
+      {
+        "start": 11.023249999999999,
+        "end": 11.464333333333332,
+        "duration": 0.44108333333333327,
+        "open": false
+      },
+      {
+        "start": 14.012166666666666,
+        "end": 14.5635,
+        "duration": 0.5513333333333339,
+        "open": false
+      },
+      {
+        "start": 16.010833333333334,
+        "end": 16.480666666666664,
+        "duration": 0.4698333333333302,
+        "open": false
+      },
+      {
+        "start": 20.014499999999998,
+        "end": 20.572583333333334,
+        "duration": 0.5580833333333359,
+        "open": false
+      },
+      {
+        "start": 23.014583333333334,
+        "end": 23.56908333333333,
+        "duration": 0.5544999999999973,
+        "open": false
+      }
+    ]
+  },
+  "dSaturationNegative": {
+    "totalDuration": 0.16199999999999815,
+    "longestDuration": 0.04591666666666683,
+    "count": 4,
+    "over20ms": [
+      {
+        "start": 5.025083333333333,
+        "end": 5.057166666666666,
+        "duration": 0.032083333333333464,
+        "open": false
+      },
+      {
+        "start": 7.008666666666667,
+        "end": 7.050666666666666,
+        "duration": 0.041999999999999815,
+        "open": false
+      },
+      {
+        "start": 13.011999999999999,
+        "end": 13.057916666666666,
+        "duration": 0.04591666666666683,
+        "open": false
+      },
+      {
+        "start": 21.008666666666667,
+        "end": 21.050666666666665,
+        "duration": 0.04199999999999804,
+        "open": false
+      }
+    ]
+  },
+  "idFinalClamp": {
+    "totalDuration": 0,
+    "longestDuration": 0,
+    "count": 0,
+    "over20ms": []
+  },
+  "maxIdBeforeCurrentLimit": 341.9593032705119,
+  "fwProjectionBelowCurrentLimit": {
+    "totalDuration": 0,
+    "longestDuration": 0,
+    "count": 0,
+    "over20ms": []
+  },
+  "maxQErrorAfter50msSettled": 214.38060164363625,
+  "maxDErrorAfter50msSettled": 180.38316383641637,
+  "settledDuration": 21.621499999999997,
+  "parameterModeVerified": true,
+  "selectedEstimatesMatchOutputs": true,
+  "parameterRanges": {
+    "Psi": {
+      "min": 0.10221430208472614,
+      "max": 0.11061440972604802,
+      "truePlant": 0.11264000000000002,
+      "initial": 0.1024
+    },
+    "Lq": {
+      "min": 6.18279488643932e-05,
+      "max": 0.0004264910216959957,
+      "truePlant": 0.00036599999999999995,
+      "initial": 0.000305
+    }
+  },
+  "estimatorOutputRanges": {
+    "Psi": {
+      "min": 0.10221430208472614,
+      "max": 0.11061440972604802
+    },
+    "Lq": {
+      "min": 6.18279488643932e-05,
+      "max": 0.0004264910216959957
+    }
+  },
+  "regressionPass": false,
+  "lqCurrentDenominatorResidual": 0.0,
+  "lqCurrentDenominatorPeriod": 8.333333333321313e-05,
+  "samples": [
+    {
+      "time": 0.0,
+      "speed": 0.0,
+      "Id": 0.0,
+      "Iq": 0.0,
+      "Idref": 0.0,
+      "Iqref": 0.0,
+      "Iq_request": 0.0,
+      "imeas": 0.0,
+      "iref": 0.0,
+      "Ud": 0.0,
+      "Uq": 0.0,
+      "Uq_limit": 251.49377725900098,
+      "Ud_raw": 0.0,
+      "Uq_raw": 0.0,
+      "integrator_d": 0.0,
+      "integrator_q": 0.0,
+      "integrator_fw": 0.0,
+      "Psi_used": 0.1024,
+      "Lq_used": 0.000305
+    },
+    {
+      "time": 0.005,
+      "speed": 1.6027004411956278,
+      "Id": -9.844181774750025e-05,
+      "Iq": -0.10124736375525657,
+      "Idref": 0.0,
+      "Iqref": 0.0,
+      "Iq_request": 0.0,
+      "imeas": 0.10124741161225172,
+      "iref": 0.0,
+      "Ud": 0.0006306174670535083,
+      "Uq": 2.01822508328225,
+      "Uq_limit": 251.49377725821034,
+      "Ud_raw": 0.0006306174670535083,
+      "Uq_raw": 2.01822508328225,
+      "integrator_d": 1.6335533808932572e-05,
+      "integrator_q": 0.029824314522682773,
+      "integrator_fw": 0.0,
+      "Psi_used": 0.10227730107291837,
+      "Lq_used": 0.00024156276712802589
+    },
+    {
+      "time": 1.0,
+      "speed": 303.4799152673191,
+      "Id": -125.8278835776229,
+      "Iq": 0.0389846517797281,
+      "Idref": -125.8225445490022,
+      "Iqref": 0.0,
+      "Iq_request": 0.0,
+      "imeas": 125.82788961683693,
+      "iref": 125.8225445490022,
+      "Ud": -2.5884112773132033,
+      "Uq": 240.87847122969072,
+      "Uq_limit": 251.4804567497432,
+      "Ud_raw": -2.5884112773132033,
+      "Uq_raw": 240.87847122969072,
+      "integrator_d": -2.5577527925440524,
+      "integrator_q": 14.705078142442623,
+      "integrator_fw": -0.004554997060376993,
+      "Psi_used": 0.10677950842862004,
+      "Lq_used": 0.000311883850689207
+    },
+    {
+      "time": 8.5,
+      "speed": 303.6872898470079,
+      "Id": -296.7953507664417,
+      "Iq": -205.294411383633,
+      "Idref": -275.44625193431756,
+      "Iqref": 0.0,
+      "Iq_request": 0.0,
+      "imeas": 360.8784775820352,
+      "iref": 275.44625193431756,
+      "Ud": 246.46390171382095,
+      "Uq": 50.04662977663932,
+      "Uq_limit": 50.04662977663932,
+      "Ud_raw": 292.05897362478663,
+      "Uq_raw": 430.4428412396684,
+      "integrator_d": -0.14259540842739143,
+      "integrator_q": -0.7887696430084968,
+      "integrator_fw": -0.04898799871315172,
+      "Psi_used": 0.10863336230332163,
+      "Lq_used": 0.00036817272859933305
+    },
+    {
+      "time": 12.5,
+      "speed": 303.6872898470079,
+      "Id": -125.60661109491515,
+      "Iq": 0.012703820527327991,
+      "Idref": -125.60681594579411,
+      "Iqref": 0.0,
+      "Iq_request": 0.0,
+      "imeas": 125.60661173734573,
+      "iref": 125.60681594579411,
+      "Ud": -2.5567763307094546,
+      "Uq": 241.27472757249674,
+      "Uq_limit": 251.48078036858942,
+      "Ud_raw": -2.5567763307094546,
+      "Uq_raw": 241.27472757249674,
+      "integrator_d": -2.550760620906345,
+      "integrator_q": 2.54744205065146,
+      "integrator_fw": -0.0007690367546239057,
+      "Psi_used": 0.11040825804347476,
+      "Lq_used": 0.00013277495374905402
+    },
+    {
+      "time": 23.015083333333333,
+      "speed": 303.6872898470079,
+      "Id": -286.7846233083351,
+      "Iq": -353.5457550523012,
+      "Idref": -111.28587781085884,
+      "Iqref": 0.0,
+      "Iq_request": 0.0,
+      "imeas": 455.2362255814067,
+      "iref": 111.28587781085884,
+      "Ud": 246.46390171382095,
+      "Uq": 50.04662977663932,
+      "Uq_limit": 50.04662977663932,
+      "Ud_raw": 746.900341435478,
+      "Uq_raw": 712.5777210871386,
+      "integrator_d": -0.20570802782952663,
+      "integrator_q": 0.39143272553557784,
+      "integrator_fw": 0.001673860810264896,
+      "Psi_used": 0.10842018635335766,
+      "Lq_used": 0.0003561929075207028
+    },
+    {
+      "time": 23.015416666666667,
+      "speed": 303.6872898470079,
+      "Id": -439.0330354768502,
+      "Iq": -277.3526748707462,
+      "Idref": -111.40114662863726,
+      "Iqref": 0.0,
+      "Iq_request": 0.0,
+      "imeas": 519.3019473273474,
+      "iref": 111.40114662863726,
+      "Ud": 246.46390171382095,
+      "Uq": 50.04662977663932,
+      "Uq_limit": 50.04662977663932,
+      "Ud_raw": 936.811960312798,
+      "Uq_raw": 415.4915216737861,
+      "integrator_d": -0.20570802782952663,
+      "integrator_q": 0.39143272553557784,
+      "integrator_fw": 0.0016389307953574087,
+      "Psi_used": 0.10842365358336589,
+      "Lq_used": 0.00035360782596481963
+    },
+    {
+      "time": 24.5,
+      "speed": 152.1473322133536,
+      "Id": 0.0004973250502399509,
+      "Iq": 0.12180879124625126,
+      "Idref": 0.0,
+      "Iqref": 0.0,
+      "Iq_request": 0.0,
+      "imeas": 0.12180980648978314,
+      "iref": 0.0,
+      "Ud": -0.0784759013821202,
+      "Uq": 188.79737581378262,
+      "Uq_limit": 251.49376501522437,
+      "Ud_raw": -0.0784759013821202,
+      "Uq_raw": 188.79737581378262,
+      "integrator_d": -0.0010683053294703402,
+      "integrator_q": 5.2560259053127965,
+      "integrator_fw": 0.0,
+      "Psi_used": 0.1098002713433198,
+      "Lq_used": 0.0003751688920290844
+    }
+  ],
+  "analysisFingerprint": "e59f1436a6bf9a7602b9182d66714409846c77c43432de432cd3d3b404d46397"
+}

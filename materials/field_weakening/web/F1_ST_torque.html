@@ -1,0 +1,64 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Flux Weakening Torque Control Mode | Community</title><style>body{max-width:950px;margin:2em auto;padding:0 1em;font:17px/1.5 system-ui}pre{white-space:pre-wrap;font:inherit}aside{background:#eef4f8;padding:1em}</style><h1>Flux Weakening Torque Control Mode | Community</h1><aside>Текстовая копия основного содержимого страницы, 13.11.2026. Вложения, удалённые изображения и оформление сайта не сохранены. <a href="https://community.st.com/stm32-mcus-motor-control-34/flux-weakening-torque-control-mode-122361">Оригинал</a></aside><pre>Create topic
+Login
+WATCH ON-DEMAND | STM32 Summit 2026
+28 days ago
+STMicroelectronics Community
+Discussions
+Product forums
+STM32 MCUs
+STM32 MCUs Motor control
+Flux Weakening Torque Control Mode
+SRedd.5
+Senior III
+3 years ago
+Oct 14, 2023 5:11 AM UTC
+I want to use the flux weakening in my project using Workbench 6.2 i generated the code using the below setting
+when i select the speed control mode i can see the tab to select the Flux Weakening regulator.
+But when i select the torque control mode
+The tab for the flux weakening regulator does not appear. I know the flux weakening regulator is used to increase speed. The code for flux weakening does not generate in Torque control mode. So can i use the flux weakening code in torque control mode or not? Can i use the negative Id to increase the speed limit.
+My idea is
+a. generate the code for flux weakening using the speed control mode.
+b. integrate the code.
+c. Use the torque control mode and give negative Id.
+Does it work like this? Please help.
+Like
+Reply
+Follow
+Share
+This topic has been closed for replies.
+Gael A
+Best answer
+ST Employee
+3 years ago
+Oct 18, 2023 2:32 PM UTC
+Hello SRedd.5,
+Using Flux Weakening in Torque Mode can be counterproductive. In fact, when reaching the speed limit for which the Flux Weakening is enabled, the algorithm will set a negative Id value, thus speeding up your motor. However, this can lead to a decreasing of your Iq value, which will overwrite your current reference. In that case, you end up with a Torque Control Mode without any idea of your torque value.
+Moreover, in Speed Mode Flux Weakening, there is a point where your PID Speed is regulated thanks to PID_SetLowerIntegralTermLimit. This is rendered useless in Torque Mode, so the Flux Weakening may be able to increase your Id value to the point of motor demagnetization.
+If you agree with my answer, please consider accepting it by clicking on &#x27;Accept as solution&#x27;.
+View in thread
+Gael A
+Best answer
+ST Employee
+3 years ago
+Oct 18, 2023 2:32 PM UTC
+Hello SRedd.5,
+Using Flux Weakening in Torque Mode can be counterproductive. In fact, when reaching the speed limit for which the Flux Weakening is enabled, the algorithm will set a negative Id value, thus speeding up your motor. However, this can lead to a decreasing of your Iq value, which will overwrite your current reference. In that case, you end up with a Torque Control Mode without any idea of your torque value.
+Moreover, in Speed Mode Flux Weakening, there is a point where your PID Speed is regulated thanks to PID_SetLowerIntegralTermLimit. This is rendered useless in Torque Mode, so the Flux Weakening may be able to increase your Id value to the point of motor demagnetization.
+If you agree with my answer, please consider accepting it by clicking on &#x27;Accept as solution&#x27;.
+Like
+1
+Reply
+WATCH ON-DEMAND | STM32 Summit 2026
+28 days ago
+Powered by Gainsight
+Terms &amp; Conditions
+Accessibility statement
+Sign up
+Already have an account?
+Login
+Click below to sign in
+Login
+Login to the community
+Click below to sign in
+Login
+Enter your E-mail address. We&#x27;ll send you an e-mail with instructions to reset your password.</pre></html>

@@ -1,0 +1,234 @@
+{
+  "files": [
+    {
+      "path": "docs/data/control_fixes/p0_20261114/analysis/sg2900_hold_nom.json",
+      "bytes": 11340,
+      "sha256": "5b55327f419f12df14b12f0b03edfe0a675798661436ea9b3e8e56d5a68d3bbc"
+    },
+    {
+      "path": "docs/data/control_fixes/p0_20261114/analysis/sg2900_hold_user.json",
+      "bytes": 14871,
+      "sha256": "37805e896c65d3892eeae8d9caa46dfbbc6b9014e6d8ff6c5e685def7ebb1379"
+    },
+    {
+      "path": "docs/data/control_fixes/p0_20261114/analysis/summary.json",
+      "bytes": 31600,
+      "sha256": "0eb8ab454e63d7b1a292c14f3266dc0b17067cdf64f56a78173c3a11d6235ed9"
+    },
+    {
+      "path": "docs/data/control_fixes/p0_20261114/cases.json",
+      "bytes": 3095,
+      "sha256": "e10ec957fa1c0933df38130039c1e9f5f60ba0c6749b5f9beee10f4a6e38307d"
+    },
+    {
+      "path": "docs/data/control_fixes/p0_20261114/components/component_tests.json",
+      "bytes": 4788,
+      "sha256": "0b3133515eaaaf7dafa84e105687ee5ca392567ea344d27835fb1e1968561e84"
+    },
+    {
+      "path": "docs/data/control_fixes/p0_20261114/configuration_contract.json",
+      "bytes": 1479,
+      "sha256": "809f597521199750464745d0e4705fb89a2b790ab879fbcb75b67d48b9ea09a1"
+    },
+    {
+      "path": "docs/data/control_fixes/p0_20261114/control_code_checks.json",
+      "bytes": 180,
+      "sha256": "7ab85465b961594ce55a91bf2f1840c45ff60da5dc6c7ab06e49c6a697e1ffb8"
+    },
+    {
+      "path": "docs/data/control_fixes/p0_20261114/inspection/configuration.json",
+      "bytes": 621112,
+      "sha256": "29514185a6a108704689444765b4c25375584a6de080c614bbec131fca71e6aa"
+    },
+    {
+      "path": "docs/data/control_fixes/p0_20261114/inspection/functions/MATLABFunction.m",
+      "bytes": 124,
+      "sha256": "34b5e90476e6ec1ec7102ed3189a02ce914769f835acd651bb0cfc4078442544"
+    },
+    {
+      "path": "docs/data/control_fixes/p0_20261114/inspection/functions/Min_smooth_ab.m",
+      "bytes": 91,
+      "sha256": "9109968a09e796af0814f1a76e7ba49aae1b9179aeb2a1b89273bb9258e14cb4"
+    },
+    {
+      "path": "docs/data/control_fixes/p0_20261114/inspection/functions/SVPWM1.m",
+      "bytes": 5991,
+      "sha256": "12d6b9668027e82ffc0dc819983463ff76161a9060424d4da671925340704bb2"
+    },
+    {
+      "path": "docs/data/control_fixes/p0_20261114/inspection/functions/fw_trim.m",
+      "bytes": 1076,
+      "sha256": "51ec02b29f73ebcbedce7f24f022f5d21e52ed347938d39ae7f63e2968a8f93e"
+    },
+    {
+      "path": "docs/data/control_fixes/p0_20261114/inspection/functions/lim.m",
+      "bytes": 114,
+      "sha256": "964025389bf77507f71a3dbd646b008249a73794d7aee014170486c0a393d0a2"
+    },
+    {
+      "path": "docs/data/control_fixes/p0_20261114/inspection/functions/lim1.m",
+      "bytes": 114,
+      "sha256": "964025389bf77507f71a3dbd646b008249a73794d7aee014170486c0a393d0a2"
+    },
+    {
+      "path": "docs/data/control_fixes/p0_20261114/inspection/functions/sat_signed1.m",
+      "bytes": 113,
+      "sha256": "3161d90289b70445b8a2368c7f1954f184fa9cb6a7eb7b19cb5a1735170aefcd"
+    },
+    {
+      "path": "docs/data/control_fixes/p0_20261114/inspection/functions/sat_signed2.m",
+      "bytes": 113,
+      "sha256": "3161d90289b70445b8a2368c7f1954f184fa9cb6a7eb7b19cb5a1735170aefcd"
+    },
+    {
+      "path": "docs/data/control_fixes/p0_20261114/inspection/functions/sat_signed3.m",
+      "bytes": 114,
+      "sha256": "983885f9df07539b98626aa714a4998a6ef09cf70335ecb8b4869e0fe758d4fd"
+    },
+    {
+      "path": "docs/data/control_fixes/p0_20261114/inspection/functions/sat_signed5.m",
+      "bytes": 114,
+      "sha256": "983885f9df07539b98626aa714a4998a6ef09cf70335ecb8b4869e0fe758d4fd"
+    },
+    {
+      "path": "docs/data/control_fixes/p0_20261114/inspection/fw_trim.m",
+      "bytes": 1076,
+      "sha256": "51ec02b29f73ebcbedce7f24f022f5d21e52ed347938d39ae7f63e2968a8f93e"
+    },
+    {
+      "path": "docs/data/control_fixes/p0_20261114/inspection/inspection.json",
+      "bytes": 2003,
+      "sha256": "bdba8f5c9d390757ba0fc79d8f735d2db1a4cbbfd35d2e76c62ab58aaecb5c25"
+    },
+    {
+      "path": "docs/data/control_fixes/p0_20261114/local_checks.log",
+      "bytes": 1315,
+      "sha256": "0ae9fbb73a770f8149e0d5b6173ddce50bb0875281eb00feb87bbec597555e99"
+    },
+    {
+      "path": "docs/data/control_fixes/p0_20261114/nominal_run.log",
+      "bytes": 1134,
+      "sha256": "15919e964cedf89ec43bca2a8e1ea49bfdb477d3e23ebbe91a9342e253454e66"
+    },
+    {
+      "path": "docs/data/control_fixes/p0_20261114/postprocessing_correction.json",
+      "bytes": 568,
+      "sha256": "5af28520e0881b25f01d0d9e3c2998429fa6614ff0b974c291b3f417756f09b3"
+    },
+    {
+      "path": "docs/data/control_fixes/p0_20261114/sg2900_hold_nom/aug_sg2900_hold_nom.slx",
+      "bytes": 179762,
+      "sha256": "71d1ad896cceaf37e019d6ecabb094ba5a873902a976bef98b6b87100d88adbc"
+    },
+    {
+      "path": "docs/data/control_fixes/p0_20261114/sg2900_hold_nom/baseline_source.slx",
+      "bytes": 168455,
+      "sha256": "aa924bf3cba89a28917e458ab0397d32420cff2178f8f7002697fc932b750d36"
+    },
+    {
+      "path": "docs/data/control_fixes/p0_20261114/sg2900_hold_nom/fw_trim.m",
+      "bytes": 1076,
+      "sha256": "51ec02b29f73ebcbedce7f24f022f5d21e52ed347938d39ae7f63e2968a8f93e"
+    },
+    {
+      "path": "docs/data/control_fixes/p0_20261114/sg2900_hold_nom/inspection.json",
+      "bytes": 1792,
+      "sha256": "2d6cdab1793507b118191ccc129758cabb61cb32f2f337fd12023f8062a02fff"
+    },
+    {
+      "path": "docs/data/control_fixes/p0_20261114/sg2900_hold_nom/parameter_selection.json",
+      "bytes": 279,
+      "sha256": "16ab5e9f48f7c1b0a7f473e9257dd6c37c999393a7ee4ae3492c6c5025edce0e"
+    },
+    {
+      "path": "docs/data/control_fixes/p0_20261114/sg2900_hold_nom/scenario.json",
+      "bytes": 1251,
+      "sha256": "e318005b66e549e9de70ac3cbf063d4c3bebae37e8ca1b63838cf3db5bffa41b"
+    },
+    {
+      "path": "docs/data/control_fixes/p0_20261114/sg2900_hold_nom/summary.json",
+      "bytes": 10911,
+      "sha256": "27d548c24c1b21515d7eae661613f4aa45d2d47159495ebf07912b36ba3130ff"
+    },
+    {
+      "path": "docs/data/control_fixes/p0_20261114/sg2900_hold_user/aug_sg2900_hold_user.slx",
+      "bytes": 179760,
+      "sha256": "e37b785c1f16dbb855b02d859bba25e7da970ea98093fcff45b265bb88f169c1"
+    },
+    {
+      "path": "docs/data/control_fixes/p0_20261114/sg2900_hold_user/baseline_source.slx",
+      "bytes": 168476,
+      "sha256": "1b3f7f7746d227c3469aaa2b0ea54feeb4ca3120c4ed6be06ad6fff82e0adc40"
+    },
+    {
+      "path": "docs/data/control_fixes/p0_20261114/sg2900_hold_user/fw_trim.m",
+      "bytes": 1076,
+      "sha256": "51ec02b29f73ebcbedce7f24f022f5d21e52ed347938d39ae7f63e2968a8f93e"
+    },
+    {
+      "path": "docs/data/control_fixes/p0_20261114/sg2900_hold_user/inspection.json",
+      "bytes": 1800,
+      "sha256": "ac10d1f15c9ea3f87b89981d361e779efe7568fbe11af139cfb2c19aeffc7702"
+    },
+    {
+      "path": "docs/data/control_fixes/p0_20261114/sg2900_hold_user/parameter_selection.json",
+      "bytes": 279,
+      "sha256": "16ab5e9f48f7c1b0a7f473e9257dd6c37c999393a7ee4ae3492c6c5025edce0e"
+    },
+    {
+      "path": "docs/data/control_fixes/p0_20261114/sg2900_hold_user/scenario.json",
+      "bytes": 1259,
+      "sha256": "239589db84c0feedc74119f0b55a904b08dc317d276b6aea84605b0d19a335e3"
+    },
+    {
+      "path": "docs/data/control_fixes/p0_20261114/sg2900_hold_user/summary.json",
+      "bytes": 43190,
+      "sha256": "891bd2d659abd9c3d38420c3b3178bd4b38ef3f7ec0ac736ccb62da2a65b2ed0"
+    },
+    {
+      "path": "docs/data/control_fixes/p0_20261114/source_manifest.json",
+      "bytes": 552,
+      "sha256": "d3290d13ad2a3e63c451578b83c1835cf7aaebbb6d8ee42823728078b97aa62b"
+    },
+    {
+      "path": "docs/data/control_fixes/p0_20261114/source_model.slx",
+      "bytes": 174781,
+      "sha256": "1b651a02493b80e8d162d4c68bd45724190b099da14b6b54a7ace53ece202bed"
+    },
+    {
+      "path": "docs/data/control_fixes/p0_20261114/tool_manifest.json",
+      "bytes": 1198,
+      "sha256": "26678e118c0cb10319f89474fca9050df21d2328cab75129b4c7da1e61e6874c"
+    },
+    {
+      "path": "docs/data/control_fixes/p0_20261114/user_run.log",
+      "bytes": 987,
+      "sha256": "5d48457eee6abb3d774a4b1005fa1d13a4953cb22b2d42ad60a5673b116b7a4e"
+    },
+    {
+      "path": "docs/data/control_fixes/p0_20261114/verification.json",
+      "bytes": 1612,
+      "sha256": "534835fc6264bdba9ce5af9d6bd84b9b8d6f1fe30854887c838cec8054aae652"
+    },
+    {
+      "path": "docs/img/control_fixes/p0_20261114/sg2900_hold_nom_overview.png",
+      "bytes": 301636,
+      "sha256": "fdc627544980ebb802678a65bf5e5cbb8b4394e5e9a191e5325865c82ce4beb9"
+    },
+    {
+      "path": "docs/img/control_fixes/p0_20261114/sg2900_hold_nom_peak.png",
+      "bytes": 227653,
+      "sha256": "18ecfe66357961528d79d11a62aea1ec59ab73f92e5e35c60e4942c0b527f8d8"
+    },
+    {
+      "path": "docs/img/control_fixes/p0_20261114/sg2900_hold_user_overview.png",
+      "bytes": 344765,
+      "sha256": "8a6b90e62a66f7dbc6b4dac2cf4421b09b52d3759afe1a0c4f671b867c63c585"
+    },
+    {
+      "path": "docs/img/control_fixes/p0_20261114/sg2900_hold_user_peak.png",
+      "bytes": 241612,
+      "sha256": "5622c536aa480686508f38c70c143d4f704ddd8cbbfb1d07429f66341e4272ff"
+    }
+  ]
+}

@@ -1,0 +1,666 @@
+{
+  "scenario": "sg2900_hold_user",
+  "sameSourceScenarioParametersAndCurrentTimeGrid": true,
+  "inputResidualsVersusE": {
+    "E": {
+      "Iq_request": 0.0,
+      "speed": 0.0
+    },
+    "PsiE_LqC": {
+      "Iq_request": 0.0,
+      "speed": 1.8775381249724887e-10
+    },
+    "PsiC_LqE": {
+      "Iq_request": 0.0,
+      "speed": 7.2464558797946665e-09
+    },
+    "C": {
+      "Iq_request": 0.0,
+      "speed": 7.229857601487311e-09
+    }
+  },
+  "inputTolerances": {
+    "Iq_request": 1e-07,
+    "speed": 0.0001
+  },
+  "cases": [
+    {
+      "mode": "E",
+      "id": "e_sg2900_hold_user",
+      "label": "Ψ оценка; Lq оценка",
+      "maxMeasuredCurrent": 519.3019473273474,
+      "maxReferenceCurrent": 420.00000000000006,
+      "peakTime": 23.015416666666667,
+      "peakSpeed": 303.6872898470079,
+      "regressionPass": false,
+      "tracking_d": {
+        "maxAbsoluteError": 347.18697136825654,
+        "prolongedCount": 7,
+        "activeAtEnd": false,
+        "settledTail": 1.7327499999999993,
+        "recoveryObserved": true,
+        "episodeCount": 53,
+        "prolongedOrOpenEvents": [
+          {
+            "start": 6.0263333333333335,
+            "stop": 6.265499999999999,
+            "duration": 0.23916666666666586,
+            "open": false,
+            "prolonged": true
+          },
+          {
+            "start": 8.026,
+            "stop": 8.267833333333334,
+            "duration": 0.241833333333334,
+            "open": false,
+            "prolonged": true
+          },
+          {
+            "start": 11.040333333333333,
+            "stop": 11.137666666666666,
+            "duration": 0.09733333333333327,
+            "open": false,
+            "prolonged": true
+          },
+          {
+            "start": 14.023583333333333,
+            "stop": 14.258583333333332,
+            "duration": 0.23499999999999943,
+            "open": false,
+            "prolonged": true
+          },
+          {
+            "start": 16.02225,
+            "stop": 16.174333333333333,
+            "duration": 0.15208333333333357,
+            "open": false,
+            "prolonged": true
+          },
+          {
+            "start": 20.025916666666667,
+            "stop": 20.269166666666667,
+            "duration": 0.24324999999999974,
+            "open": false,
+            "prolonged": true
+          },
+          {
+            "start": 23.026083333333332,
+            "stop": 23.267083333333332,
+            "duration": 0.24099999999999966,
+            "open": false,
+            "prolonged": true
+          }
+        ]
+      },
+      "tracking_q": {
+        "maxAbsoluteError": 353.5457550523012,
+        "prolongedCount": 7,
+        "activeAtEnd": false,
+        "settledTail": 1.4298333333333346,
+        "recoveryObserved": true,
+        "episodeCount": 136,
+        "prolongedOrOpenEvents": [
+          {
+            "start": 6.02025,
+            "stop": 6.5695,
+            "duration": 0.5492499999999998,
+            "open": false,
+            "prolonged": true
+          },
+          {
+            "start": 8.019916666666667,
+            "stop": 8.571416666666666,
+            "duration": 0.551499999999999,
+            "open": false,
+            "prolonged": true
+          },
+          {
+            "start": 11.1245,
+            "stop": 11.464583333333334,
+            "duration": 0.3400833333333342,
+            "open": false,
+            "prolonged": true
+          },
+          {
+            "start": 14.025,
+            "stop": 14.564416666666666,
+            "duration": 0.539416666666666,
+            "open": false,
+            "prolonged": true
+          },
+          {
+            "start": 16.114,
+            "stop": 16.480916666666666,
+            "duration": 0.3669166666666648,
+            "open": false,
+            "prolonged": true
+          },
+          {
+            "start": 20.01983333333333,
+            "stop": 20.573666666666664,
+            "duration": 0.5538333333333334,
+            "open": false,
+            "prolonged": true
+          },
+          {
+            "start": 23.019916666666667,
+            "stop": 23.570166666666665,
+            "duration": 0.5502499999999984,
+            "open": false,
+            "prolonged": true
+          }
+        ]
+      },
+      "maxDErrorAfter50msSettled": 180.38316383641637,
+      "maxQErrorAfter50msSettled": 214.38060164363625,
+      "dSaturationPositive": {
+        "totalDuration": 3.6841666666666653,
+        "longestDuration": 0.5580833333333359,
+        "count": 7,
+        "over20ms": [
+          {
+            "start": 6.014916666666666,
+            "end": 6.568416666666667,
+            "duration": 0.5535000000000005,
+            "open": false
+          },
+          {
+            "start": 8.014583333333333,
+            "end": 8.570416666666667,
+            "duration": 0.5558333333333341,
+            "open": false
+          },
+          {
+            "start": 11.023249999999999,
+            "end": 11.464333333333332,
+            "duration": 0.44108333333333327,
+            "open": false
+          },
+          {
+            "start": 14.012166666666666,
+            "end": 14.5635,
+            "duration": 0.5513333333333339,
+            "open": false
+          },
+          {
+            "start": 16.010833333333334,
+            "end": 16.480666666666664,
+            "duration": 0.4698333333333302,
+            "open": false
+          },
+          {
+            "start": 20.014499999999998,
+            "end": 20.572583333333334,
+            "duration": 0.5580833333333359,
+            "open": false
+          },
+          {
+            "start": 23.014583333333334,
+            "end": 23.56908333333333,
+            "duration": 0.5544999999999973,
+            "open": false
+          }
+        ]
+      },
+      "dSaturationNegative": {
+        "totalDuration": 0.16199999999999815,
+        "longestDuration": 0.04591666666666683,
+        "count": 4,
+        "over20ms": [
+          {
+            "start": 5.025083333333333,
+            "end": 5.057166666666666,
+            "duration": 0.032083333333333464,
+            "open": false
+          },
+          {
+            "start": 7.008666666666667,
+            "end": 7.050666666666666,
+            "duration": 0.041999999999999815,
+            "open": false
+          },
+          {
+            "start": 13.011999999999999,
+            "end": 13.057916666666666,
+            "duration": 0.04591666666666683,
+            "open": false
+          },
+          {
+            "start": 21.008666666666667,
+            "end": 21.050666666666665,
+            "duration": 0.04199999999999804,
+            "open": false
+          }
+        ]
+      },
+      "parameterRanges": {
+        "Psi": {
+          "min": 0.10221430208472614,
+          "max": 0.11061440972604802,
+          "truePlant": 0.11264000000000002,
+          "initial": 0.1024
+        },
+        "Lq": {
+          "min": 6.18279488643932e-05,
+          "max": 0.0004264910216959957,
+          "truePlant": 0.00036599999999999995,
+          "initial": 0.000305
+        }
+      },
+      "matSha256": "c00ccbea41234e7b5db99bf29b02c271fdfd803519cb4ca123631ca946cb6e6b"
+    },
+    {
+      "mode": "PsiE_LqC",
+      "id": "psie_lqc_sg2900_hold_user",
+      "label": "Ψ оценка; Lq постоянная",
+      "maxMeasuredCurrent": 420.1923792611653,
+      "maxReferenceCurrent": 420.00000000000006,
+      "peakTime": 5.421583333333333,
+      "peakSpeed": 303.6872898470079,
+      "regressionPass": true,
+      "tracking_d": {
+        "maxAbsoluteError": 69.30206107959009,
+        "prolongedCount": 0,
+        "activeAtEnd": false,
+        "settledTail": 25,
+        "recoveryObserved": true,
+        "episodeCount": 0,
+        "prolongedOrOpenEvents": []
+      },
+      "tracking_q": {
+        "maxAbsoluteError": 100.8389975191553,
+        "prolongedCount": 0,
+        "activeAtEnd": false,
+        "settledTail": 5.994166666666668,
+        "recoveryObserved": true,
+        "episodeCount": 2,
+        "prolongedOrOpenEvents": []
+      },
+      "maxDErrorAfter50msSettled": 69.30206107959009,
+      "maxQErrorAfter50msSettled": 29.83218194729443,
+      "dSaturationPositive": {
+        "totalDuration": 0,
+        "longestDuration": 0,
+        "count": 0,
+        "over20ms": []
+      },
+      "dSaturationNegative": {
+        "totalDuration": 2.3379166666666595,
+        "longestDuration": 0.40516666666666623,
+        "count": 131,
+        "over20ms": [
+          {
+            "start": 5.1114999999999995,
+            "end": 5.42125,
+            "duration": 0.3097500000000002,
+            "open": false
+          },
+          {
+            "start": 7.0135,
+            "end": 7.417416666666666,
+            "duration": 0.4039166666666665,
+            "open": false
+          },
+          {
+            "start": 13.013583333333333,
+            "end": 13.41875,
+            "duration": 0.40516666666666623,
+            "open": false
+          },
+          {
+            "start": 15.014666666666667,
+            "end": 15.411916666666666,
+            "duration": 0.39724999999999966,
+            "open": false
+          },
+          {
+            "start": 19.014666666666667,
+            "end": 19.412666666666667,
+            "duration": 0.3979999999999997,
+            "open": false
+          },
+          {
+            "start": 21.0135,
+            "end": 21.417416666666664,
+            "duration": 0.4039166666666638,
+            "open": false
+          }
+        ]
+      },
+      "parameterRanges": {
+        "Psi": {
+          "min": 0.10221430206907989,
+          "max": 0.11091292724690381,
+          "truePlant": 0.11264000000000002,
+          "initial": 0.1024
+        },
+        "Lq": {
+          "min": 0.000305,
+          "max": 0.000305,
+          "truePlant": 0.00036599999999999995,
+          "initial": 0.000305
+        }
+      },
+      "matSha256": "469915d18307e6f59e7b8af92fe19d84aea13830b71f1b8c9aea604e83f9e8e0"
+    },
+    {
+      "mode": "PsiC_LqE",
+      "id": "psic_lqe_sg2900_hold_user",
+      "label": "Ψ постоянная; Lq оценка",
+      "maxMeasuredCurrent": 518.8203419577627,
+      "maxReferenceCurrent": 420.00000000000006,
+      "peakTime": 8.0155,
+      "peakSpeed": 303.68728984700783,
+      "regressionPass": false,
+      "tracking_d": {
+        "maxAbsoluteError": 346.3278614864445,
+        "prolongedCount": 7,
+        "activeAtEnd": false,
+        "settledTail": 1.733666666666668,
+        "recoveryObserved": true,
+        "episodeCount": 50,
+        "prolongedOrOpenEvents": [
+          {
+            "start": 6.026583333333333,
+            "stop": 6.26275,
+            "duration": 0.23616666666666664,
+            "open": false,
+            "prolonged": true
+          },
+          {
+            "start": 8.026083333333332,
+            "stop": 8.266333333333334,
+            "duration": 0.2402500000000014,
+            "open": false,
+            "prolonged": true
+          },
+          {
+            "start": 11.030166666666666,
+            "stop": 11.137666666666666,
+            "duration": 0.10749999999999993,
+            "open": false,
+            "prolonged": true
+          },
+          {
+            "start": 14.023666666666665,
+            "stop": 14.255666666666666,
+            "duration": 0.2320000000000011,
+            "open": false,
+            "prolonged": true
+          },
+          {
+            "start": 16.022333333333332,
+            "stop": 16.172916666666666,
+            "duration": 0.1505833333333335,
+            "open": false,
+            "prolonged": true
+          },
+          {
+            "start": 20.026083333333332,
+            "stop": 20.266333333333332,
+            "duration": 0.24024999999999963,
+            "open": false,
+            "prolonged": true
+          },
+          {
+            "start": 23.026083333333332,
+            "stop": 23.266333333333332,
+            "duration": 0.24024999999999963,
+            "open": false,
+            "prolonged": true
+          }
+        ]
+      },
+      "tracking_q": {
+        "maxAbsoluteError": 353.21714732516955,
+        "prolongedCount": 7,
+        "activeAtEnd": false,
+        "settledTail": 1.431000000000001,
+        "recoveryObserved": true,
+        "episodeCount": 136,
+        "prolongedOrOpenEvents": [
+          {
+            "start": 6.0205,
+            "stop": 6.56525,
+            "duration": 0.5447499999999996,
+            "open": false,
+            "prolonged": true
+          },
+          {
+            "start": 8.02,
+            "stop": 8.568916666666667,
+            "duration": 0.5489166666666669,
+            "open": false,
+            "prolonged": true
+          },
+          {
+            "start": 11.116249999999999,
+            "stop": 11.46425,
+            "duration": 0.34800000000000075,
+            "open": false,
+            "prolonged": true
+          },
+          {
+            "start": 14.025083333333333,
+            "stop": 14.559666666666667,
+            "duration": 0.5345833333333339,
+            "open": false,
+            "prolonged": true
+          },
+          {
+            "start": 16.114,
+            "stop": 16.4785,
+            "duration": 0.3644999999999996,
+            "open": false,
+            "prolonged": true
+          },
+          {
+            "start": 20.02,
+            "stop": 20.569,
+            "duration": 0.5489999999999995,
+            "open": false,
+            "prolonged": true
+          },
+          {
+            "start": 23.02,
+            "stop": 23.569,
+            "duration": 0.5489999999999995,
+            "open": false,
+            "prolonged": true
+          }
+        ]
+      },
+      "maxDErrorAfter50msSettled": 179.71176775144855,
+      "maxQErrorAfter50msSettled": 214.37099461123267,
+      "dSaturationPositive": {
+        "totalDuration": 3.6698333333333295,
+        "longestDuration": 0.5532500000000002,
+        "count": 7,
+        "over20ms": [
+          {
+            "start": 6.0151666666666666,
+            "end": 6.564166666666666,
+            "duration": 0.5489999999999995,
+            "open": false
+          },
+          {
+            "start": 8.014666666666667,
+            "end": 8.567916666666667,
+            "duration": 0.5532500000000002,
+            "open": false
+          },
+          {
+            "start": 11.016833333333333,
+            "end": 11.464,
+            "duration": 0.4471666666666678,
+            "open": false
+          },
+          {
+            "start": 14.012166666666666,
+            "end": 14.558666666666666,
+            "duration": 0.5465,
+            "open": false
+          },
+          {
+            "start": 16.010833333333334,
+            "end": 16.47825,
+            "duration": 0.46741666666666504,
+            "open": false
+          },
+          {
+            "start": 20.014666666666667,
+            "end": 20.567916666666665,
+            "duration": 0.5532499999999985,
+            "open": false
+          },
+          {
+            "start": 23.014666666666667,
+            "end": 23.567916666666665,
+            "duration": 0.5532499999999985,
+            "open": false
+          }
+        ]
+      },
+      "dSaturationNegative": {
+        "totalDuration": 0.17625000000000046,
+        "longestDuration": 0.0476666666666663,
+        "count": 7,
+        "over20ms": [
+          {
+            "start": 5.028833333333333,
+            "end": 5.061999999999999,
+            "duration": 0.033166666666666345,
+            "open": false
+          },
+          {
+            "start": 7.0151666666666666,
+            "end": 7.062833333333333,
+            "duration": 0.0476666666666663,
+            "open": false
+          },
+          {
+            "start": 13.01525,
+            "end": 13.06275,
+            "duration": 0.04749999999999943,
+            "open": false
+          },
+          {
+            "start": 21.015249999999998,
+            "end": 21.062833333333334,
+            "duration": 0.04758333333333553,
+            "open": false
+          }
+        ]
+      },
+      "parameterRanges": {
+        "Psi": {
+          "min": 0.1024,
+          "max": 0.1024,
+          "truePlant": 0.11264000000000002,
+          "initial": 0.1024
+        },
+        "Lq": {
+          "min": 3.053064743496388e-05,
+          "max": 0.0004260478311469047,
+          "truePlant": 0.00036599999999999995,
+          "initial": 0.000305
+        }
+      },
+      "matSha256": "de6fc8bab2077cc822ba8652cc34977eb6547ec6e31bdfebaf151fa93e1ff274"
+    },
+    {
+      "mode": "C",
+      "id": "c_sg2900_hold_user",
+      "label": "Ψ постоянная; Lq постоянная",
+      "maxMeasuredCurrent": 420.3447760870839,
+      "maxReferenceCurrent": 420.00000000000006,
+      "peakTime": 5.418416666666666,
+      "peakSpeed": 303.6872898470079,
+      "regressionPass": true,
+      "tracking_d": {
+        "maxAbsoluteError": 69.54930698650622,
+        "prolongedCount": 0,
+        "activeAtEnd": false,
+        "settledTail": 25,
+        "recoveryObserved": true,
+        "episodeCount": 0,
+        "prolongedOrOpenEvents": []
+      },
+      "tracking_q": {
+        "maxAbsoluteError": 100.90059071189748,
+        "prolongedCount": 0,
+        "activeAtEnd": false,
+        "settledTail": 5.994166666666668,
+        "recoveryObserved": true,
+        "episodeCount": 2,
+        "prolongedOrOpenEvents": []
+      },
+      "maxDErrorAfter50msSettled": 69.54930698650622,
+      "maxQErrorAfter50msSettled": 29.8245879747912,
+      "dSaturationPositive": {
+        "totalDuration": 0,
+        "longestDuration": 0,
+        "count": 0,
+        "over20ms": []
+      },
+      "dSaturationNegative": {
+        "totalDuration": 2.322083333333328,
+        "longestDuration": 0.40158333333333296,
+        "count": 129,
+        "over20ms": [
+          {
+            "start": 5.11025,
+            "end": 5.418083333333334,
+            "duration": 0.30783333333333385,
+            "open": false
+          },
+          {
+            "start": 7.013583333333333,
+            "end": 7.415166666666666,
+            "duration": 0.40158333333333296,
+            "open": false
+          },
+          {
+            "start": 13.013583333333333,
+            "end": 13.415166666666666,
+            "duration": 0.40158333333333296,
+            "open": false
+          },
+          {
+            "start": 15.01475,
+            "end": 15.409666666666666,
+            "duration": 0.394916666666667,
+            "open": false
+          },
+          {
+            "start": 19.01475,
+            "end": 19.409666666666666,
+            "duration": 0.394916666666667,
+            "open": false
+          },
+          {
+            "start": 21.013583333333333,
+            "end": 21.415166666666664,
+            "duration": 0.4015833333333312,
+            "open": false
+          }
+        ]
+      },
+      "parameterRanges": {
+        "Psi": {
+          "min": 0.1024,
+          "max": 0.1024,
+          "truePlant": 0.11264000000000002,
+          "initial": 0.1024
+        },
+        "Lq": {
+          "min": 0.000305,
+          "max": 0.000305,
+          "truePlant": 0.00036599999999999995,
+          "initial": 0.000305
+        }
+      },
+      "matSha256": "904d0f072d325f3765d2a6318caa169e9f60027be1984d04313fadce52938b83"
+    }
+  ]
+}

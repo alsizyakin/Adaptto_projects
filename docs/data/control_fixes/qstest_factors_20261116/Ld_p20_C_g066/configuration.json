@@ -1,0 +1,81 @@
+{
+  "workspace": {
+    "FocDiscrTime": 1E-5,
+    "Is_max": 420,
+    "Ld": 0.00031,
+    "Lq": 0.000305,
+    "PolePairs": 11,
+    "Psi": 0.1024,
+    "Rs": 0.02,
+    "VDC": 440,
+    "compensate_dt": 0,
+    "compensate_pwm": 0,
+    "deltaLd": 0.2,
+    "deltaLq": 0,
+    "deltaPsi": 0,
+    "deltaRs": 0,
+    "mFW": 0.95,
+    "mMaxCurrent": 0.99,
+    "mMaxPWM": 0.99,
+    "piBandwidth": 50000
+  },
+  "solver": {
+    "Solver": "daessc",
+    "SolverType": "Variable-step",
+    "FixedStep": "auto",
+    "MaxStep": "5e-6",
+    "RelTol": "1e-3",
+    "AbsTol": "auto",
+    "SimulationMode": "rapid-accelerator",
+    "StartTime": "0.0",
+    "StopTime": "2.5"
+  },
+  "profile": {
+    "path": "1-D Lookup\nTable4",
+    "time": "[0 0.1 0.5 1 1.05 1.5 1.6 2.0 2.1 2.2]",
+    "values": "[0  0 104 104 512 512 832 832 50 50]"
+  },
+  "qRequest": "300",
+  "Kpsi": "25",
+  "limitGain": "-5",
+  "ffGain": "0.66000000000000003",
+  "selection": {
+    "ManualSwitch": "0",
+    "ManualSwitch1": "0",
+    "ManualSwitch2": "0"
+  },
+  "timing": {
+    "sat_signed1": "FocDiscrTime",
+    "sat_signed2": "FocDiscrTime",
+    "sat_signed3": "FocDiscrTime",
+    "sat_signed5": "FocDiscrTime",
+    "SVPWM1": "FocDiscrTime/2",
+    "fw_trim": "-1"
+  },
+  "filters": {
+    "LPF1": {
+      "T": "FocDiscrTime*10",
+      "Ts": "FocDiscrTime"
+    },
+    "LPF3": {
+      "T": "FocDiscrTime*20",
+      "Ts": "FocDiscrTime"
+    },
+    "LPF4": {
+      "T": "FocDiscrTime*10",
+      "Ts": "FocDiscrTime"
+    },
+    "LPF5": {
+      "T": "FocDiscrTime*20",
+      "Ts": "FocDiscrTime"
+    },
+    "LPF7": {
+      "T": "FocDiscrTime*20000",
+      "Ts": "FocDiscrTime"
+    },
+    "LPF9": {
+      "T": "FocDiscrTime*200",
+      "Ts": "FocDiscrTime"
+    }
+  }
+}

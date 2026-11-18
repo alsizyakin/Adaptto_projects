@@ -1,0 +1,45 @@
+PREPARED Kpsi=25 from 125, Gain15=1; SHA=60bbb1f7c5d6fe175ce04ba0ac768057a3ac8cda42f6dc769b733688134ad41d
+START gain1_k25_ffoff FFenabled=0 20261117T181125
+### Searching for referenced models in model 'qst_gain1_k25_ffoff'.
+### Total of 1 models to build.
+### Generating code for Physical Networks associated with solver block 'qst_gain1_k25_ffoff/Solver Configuration' ...
+done.
+### Building the rapid accelerator target for model: qst_gain1_k25_ffoff
+### Successfully built the rapid accelerator target for model: qst_gain1_k25_ffoff
+SIM_COMPLETE gain1_k25_ffoff 57.9s
+EXTRACTED gain1_k25_ffoff 58.3s
+WINDOW gain1_k25_ffoff all done 59.4s
+WINDOW gain1_k25_ffoff slow_ramp done 60.1s
+WINDOW gain1_k25_ffoff hold240 done 60.7s
+WINDOW gain1_k25_ffoff ramp832 done 61.2s
+WINDOW gain1_k25_ffoff hold832 done 61.8s
+WINDOW gain1_k25_ffoff decel done 62.1s
+WINDOW gain1_k25_ffoff recovery done 62.4s
+WINDOW gain1_k25_ffoff hold50 done 63.0s
+SNAPSHOTS gain1_k25_ffoff 63.2s
+COMPACT gain1_k25_ffoff 64.4s
+DONE gain1_k25_ffoff 64.4s
+QSTEST gain1_k25_ffoff complete 57.9s: Ipeak 552.061222A, Tcheck 0.00015892Nm, compact 6.96MB
+FINISH gain1_k25_ffoff 20261117T181234
+START gain1_k25_ffon FFenabled=1 20261117T181234
+### Searching for referenced models in model 'qst_gain1_k25_ffon'.
+### Total of 1 models to build.
+### Generating code for Physical Networks associated with solver block 'qst_gain1_k25_ffon/Solver Configuration' ...
+done.
+### Building the rapid accelerator target for model: qst_gain1_k25_ffon
+### Successfully built the rapid accelerator target for model: qst_gain1_k25_ffon
+SIM_COMPLETE gain1_k25_ffon 46.2s
+EXTRACTED gain1_k25_ffon 46.5s
+WINDOW gain1_k25_ffon all done 47.3s
+WINDOW gain1_k25_ffon slow_ramp done 48.0s
+WINDOW gain1_k25_ffon hold240 done 48.6s
+WINDOW gain1_k25_ffon ramp832 done 49.1s
+WINDOW gain1_k25_ffon hold832 done 49.7s
+WINDOW gain1_k25_ffon decel done 50.0s
+WINDOW gain1_k25_ffon recovery done 50.3s
+WINDOW gain1_k25_ffon hold50 done 50.9s
+SNAPSHOTS gain1_k25_ffon 51.1s
+COMPACT gain1_k25_ffon 52.3s
+DONE gain1_k25_ffon 52.3s
+QSTEST gain1_k25_ffon complete 46.2s: Ipeak 500.393260A, Tcheck 0.00016536Nm, compact 7.48MB
+FINISH gain1_k25_ffon 20261117T181331

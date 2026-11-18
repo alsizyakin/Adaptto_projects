@@ -1,0 +1,12 @@
+{
+  "utc": "2026-11-14T19:01:00.201831+00:00",
+  "correction": "Ulim is the effective d limit after Gain1. Remove repeated multiplication by 0.98 in p0_analysis. FW target is 0.95*Vdc/sqrt(3)=241.3324125 V, not 0.95 times the current-controller vector limit.",
+  "rawSimulationsChanged": false,
+  "currentPeakAndTrackingMetricsChanged": false,
+  "previousDerivedFilesArchived": "tmp/control_p0_ce_20261114/prior_p0_analysis_revision",
+  "affectedDerivedValues": [
+    "d saturation event times",
+    "d limit guide lines",
+    "one FW voltage-target table cell"
+  ]
+}

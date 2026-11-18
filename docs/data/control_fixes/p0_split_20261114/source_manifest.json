@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-14",
+  "createdUtc": "2026-11-14T19:41:45.127356+00:00",
+  "sourceModel": "docs/data/control_fixes/p0_ce_20261114/source_model.slx",
+  "sourceSha256": "09bcaf08a08941f3cf4c5e50e3b4bd5d64566815bc79fd19d89eeb48e0639924",
+  "frozenModel": "tmp/control_p0_split_20261114/source_model.slx",
+  "gitHead": "d57576b24fcd787288921df41897e170e9e63b3e",
+  "referenceRunRoot": "tmp/control_p0_ce_20261114",
+  "purpose": "User authorized independent Psi/Lq selector diagnostics on same frozen source. Live autosave profiles belong to user and are not used or changed.",
+  "modes": {
+    "PsiE_LqC": {
+      "Psi": "estimated",
+      "Lq": "nominal constant"
+    },
+    "PsiC_LqE": {
+      "Psi": "nominal constant",
+      "Lq": "estimated"
+    }
+  },
+  "liveModelsAtStart": {
+    "ideal_source_drive_Idff_aug_param_F06.slx": {
+      "sha256": "09bcaf08a08941f3cf4c5e50e3b4bd5d64566815bc79fd19d89eeb48e0639924",
+      "mtimeUtc": "2026-11-14T18:45:05.556193+00:00"
+    },
+    "ideal_source_drive_Idff_aug_param_F06.slx.autosave": {
+      "sha256": "65dad343c05eb399541fc9b1a694d9da9aca5fe6d7cb248909107d73842a7c4b",
+      "mtimeUtc": "2026-11-14T19:35:52.866664+00:00"
+    },
+    "svpwm_inv_ideal_switch_drive.slx": {
+      "sha256": "695db464c8fd244950fb829bdf75f9fd5cfc7774dd9632061cc246a353c22f55",
+      "mtimeUtc": "2026-08-04T10:19:07.625366+00:00"
+    }
+  }
+}

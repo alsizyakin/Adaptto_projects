@@ -1,4 +1,4 @@
-function run_aug(tag, stopTime, overrides, blockParams, decim, runDir, sourceModel)
+function run_aug(tag, stopTime, overrides, blockParams, decim, runDir, sourceModel, extraSignals)
 % Simulate a copy of ideal_source_drive_Idff_aug_param with the key control
 % signals logged. The original model is not modified.
 %   overrides   struct of model-workspace variables, e.g. struct('deltaLd', 0.2)
@@ -6,11 +6,13 @@ function run_aug(tag, stopTime, overrides, blockParams, decim, runDir, sourceMod
 %   decim       logging decimation
 %   runDir      output folder (default from fwl_dirs)
 %   sourceModel optional frozen source SLX (default: working model)
+%   extraSignals optional N-by-3 observation list, without control changes
 % Result: <runDir>/aug_<tag>.mat, one struct {t, y} per logged signal.
 if nargin < 3, overrides = struct(); end
 if nargin < 4, blockParams = cell(0, 3); end
 if nargin < 5, decim = 10; end
 if nargin < 6, runDir = ''; end
+if nargin < 8, extraSignals = cell(0,3); end
 d = fwl_dirs(runDir);
 if nargin < 7, sourceModel = d.model; end
 sourceModel = char(java.io.File(sourceModel).getCanonicalPath());
@@ -85,6 +87,10 @@ end
 
 % Follow the active tag drivers: the user may replace smoothmin/Min3 while
 % leaving their old blocks disconnected for comparison.
+idRequestGoto = find_system(m, 'SearchDepth', 1, 'BlockType', 'Goto', 'GotoTag', 'Idreq');
+assert(numel(idRequestGoto)==1, 'fwl:idTag', 'Expected one driver for Idreq.');
+idRequestPort = get_param(idRequestGoto{1}, 'PortConnectivity');
+idRequestName = get_param(idRequestPort(1).SrcBlock, 'Name');
 qLimitGoto = find_system(m, 'SearchDepth', 1, 'BlockType', 'Goto', 'GotoTag', 'IqLim');
 qRequestGoto = find_system(m, 'SearchDepth', 1, 'BlockType', 'Goto', 'GotoTag', 'Iqreq');
 assert(numel(qLimitGoto)==1 && numel(qRequestGoto)==1, 'fwl:iqTags', 'Expected one driver per q tag.');
@@ -92,6 +98,14 @@ qLimitPort = get_param(qLimitGoto{1}, 'PortConnectivity');
 qRequestPort = get_param(qRequestGoto{1}, 'PortConnectivity');
 qLimitName = get_param(qLimitPort(1).SrcBlock, 'Name');
 qRequestName = get_param(qRequestPort(1).SrcBlock, 'Name');
+% The quasi-static experiment replaces the old sequence with a constant.
+% Observe the source actually connected to the symmetric q limiter.
+iqRequestName = 'Repeating Sequence'; iqRequestOutput = 1;
+if strcmp(qRequestName, 'lim')
+    requestPorts = get_param(qRequestPort(1).SrcBlock, 'PortConnectivity');
+    iqRequestName = get_param(requestPorts(2).SrcBlock, 'Name');
+    iqRequestOutput = requestPorts(2).SrcPort+1;
+end
 budgetPorts = get_param(qLimitPort(1).SrcBlock, 'PortConnectivity');
 assert(numel(budgetPorts)>=3 && budgetPorts(2).SrcBlock>0, 'fwl:iqBudget', 'Expected two active budget inputs.');
 % Keep Divide4 too, so the reserve gain remains separately verifiable.
@@ -112,17 +126,19 @@ add_line(m, 'Observe_Vabs_feedback/1', 'Observe_Vabs_sink/1');
 
 % Keep the computed legacy gate separate from the signal actually used by
 % Product1. The woFreeze source overrides the freeze tag with a constant.
+if getSimulinkBlockHandle([m '/Product1'])>0
 gatePorts = get_param([m '/Product1'], 'PortConnectivity');
 gateSource = get_param(gatePorts(1).SrcBlock, 'Name');
 add_block('simulink/Math Operations/Gain', [m '/Observe_freeze_used'], 'Gain', '1');
 add_block('simulink/Sinks/Terminator', [m '/Observe_freeze_sink']);
 add_line(m, [gateSource '/' num2str(gatePorts(1).SrcPort + 1)], 'Observe_freeze_used/1');
 add_line(m, 'Observe_freeze_used/1', 'Observe_freeze_sink/1');
+end
 
 sig = { % block, output port, logged name
     'Bus Selector', 1, 'Id'
     'Bus Selector', 2, 'Iq'
-    'Unit Delay1', 1, 'Idreq'
+    idRequestName, idRequestPort(1).SrcPort+1, 'Idreq'
     qRequestName, qRequestPort(1).SrcPort+1, 'Iqreq'
     qLimitName, qLimitPort(1).SrcPort+1, 'IqLim'
     'Low-Pass Filter (Discrete or Continuous)7', 1, 'Psi_est'
@@ -144,7 +160,7 @@ sig = { % block, output port, logged name
     'Divide4', 1, 'Iq_voltLim'
     'Low-Pass Filter (Discrete or Continuous)8', 1, 'Idreq_f'
     'Sqrt', 1, 'Iq_curLim'
-    'Repeating Sequence', 1, 'Iq_request'
+    iqRequestName, iqRequestOutput, 'Iq_request'
     'Gain1', 1, 'Id_preDelay'
     'SVPWM1', 1, 'duty_a'
     'SVPWM1', 2, 'duty_b'
@@ -189,12 +205,33 @@ sig = { % block, output port, logged name
     'VectorBase/Sum7', 1, 'PI_q_upper'
     'VectorBase/Sum8', 1, 'PI_q_lower'
     };
+sig = [sig; extraSignals];
+if ~strcmp(idRequestName, 'Unit Delay1')
+    % P0: the user added an independent Id limiter after the delay.
+    % Keep its input separately; Idreq must mean the final applied reference.
+    sig = [sig; {'Unit Delay1', 1, 'Id_beforeCurrentLimit'}];
+end
 if isF06
     sig(strcmp(sig(:, 3), 'Psi_trim'), 1:2) = {trimName, 1};
     sig(strcmp(sig(:, 3), 'integrator_fw'), 1:2) = {trimName, 2};
     sig = [sig; {trimName, 3, 'fw_psi_cmd'; trimName, 4, 'fw_e_norm'; ...
         'Observe_fw_inputs', 1, 'fw_inputs'}];
 end
+% The saved P0 source removes the disconnected legacy FW/sens/freeze branch.
+% Only these obsolete observations may be absent; all active signals remain
+% mandatory. Preserve their absence explicitly instead of fabricating zeros.
+optionalLegacy = {'freeze','dPsi','sens','sens_raw','sens_filt','reset', ...
+    'fw_input_gated','fw_hold_lower','fw_hold_upper','fw_hold_base','freeze_used'};
+omittedLegacySignals = {};
+keep = true(size(sig,1),1);
+for k=1:size(sig,1)
+    if getSimulinkBlockHandle([m '/' sig{k,1}])<0
+        assert(isF06 && ismember(sig{k,3},optionalLegacy), ...
+            'fwl:missingActiveBlock','Missing active observation: %s',sig{k,1});
+        keep(k)=false; omittedLegacySignals{end+1}=sig{k,3}; %#ok<AGROW>
+    end
+end
+sig=sig(keep,:);
 portsToLog = strcat(string(sig(:, 1)), "/", string(cell2mat(sig(:, 2))));
 assert(numel(unique(portsToLog)) == size(sig, 1), 'fwl:duplicatePort', 'Each port must have one logging name.');
 assert(numel(unique(string(sig(:, 3)))) == size(sig, 1), 'fwl:duplicateName', 'Logging names must be unique.');
@@ -237,6 +274,7 @@ R.parameters = parameters; R.decimation = decim; R.sourceModel = sourceModel;
 R.finalTime = out.tout(end);
 R.completed = abs(R.finalTime - stopTime) <= 1e-9 * max(1, stopTime);
 R.signalMap = sig;
+R.omittedLegacySignals = omittedLegacySignals;
 R.sourceSha256 = sourceSha256; R.modelSha256 = fwl_sha256(dst);
 % Pre-limit voltages including feedforward, on the PI's own sample grid.
 R.Ud_raw = rawVoltage(R.PI_d_raw, R.Ud_decoupling_magnitude, -1);

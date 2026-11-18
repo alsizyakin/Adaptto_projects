@@ -1,0 +1,140 @@
+{
+  "parameters": {
+    "Ld_H": 0.00031,
+    "Lq_H": 0.000305,
+    "Psi_Wb": 0.1024,
+    "Rs_ohm": 0.02,
+    "pole_pairs": 11,
+    "VDC_V": 440.0,
+    "mFW": 0.95,
+    "Imax_A": 420.0,
+    "UFW_V": 241.3324125212636,
+    "Ich_A": 330.3225806451613
+  },
+  "formulas": {
+    "we": "pole_pairs*wm",
+    "Ud": "R*Id-we*Lq*Iq",
+    "Uq": "R*Iq+we*(Psi+Ld*Id)",
+    "UFW": "mFW*VDC/sqrt(3)",
+    "R0_projection": "UFW/(we*Lq)",
+    "ellipse": "i = -inv(A)*[0,we*Psi] + UFW*inv(A)*[cos(theta),sin(theta)]",
+    "A": "[[R,-we*Lq],[we*Ld,R]]",
+    "upper_vertex": "center + UFW*inv(A)*(row_q(inv(A))/norm(row_q(inv(A))))"
+  },
+  "cases": [
+    {
+      "wm_rad_s": 240.0,
+      "we_rad_s": 2640.0,
+      "Iq_projection_R0_A": 299.7173528580025,
+      "R0": {
+        "resistance_ohm": 0.0,
+        "center_A": [
+          -330.32258064516134,
+          0.0
+        ],
+        "top_vertex_A": [
+          -330.32258064516134,
+          299.7173528580025
+        ],
+        "top_vertex_current_magnitude_A": 446.0308272847153,
+        "top_vertex_voltage_magnitude_V": 241.33241252126362,
+        "boundary_voltage_residual_max_V": 1.4210854715202004e-13
+      },
+      "Rs": {
+        "resistance_ohm": 0.02,
+        "center_A": [
+          -330.122195589622,
+          -8.19975647266821
+        ],
+        "top_vertex_A": [
+          -330.24022531358236,
+          291.42520731889556
+        ],
+        "top_vertex_current_magnitude_A": 440.43984592226315,
+        "top_vertex_voltage_magnitude_V": 241.33241252126362,
+        "boundary_voltage_residual_max_V": 1.4210854715202004e-13
+      },
+      "counterexample_Id0_IqProjection": {
+        "id_A": 0.0,
+        "iq_A": 299.7173528580025,
+        "voltage_V": 366.87844586192836,
+        "inside_current_circle": true,
+        "inside_voltage_ellipse": false
+      },
+      "point_IdMinus420_Iq0": {
+        "id_A": -420.0,
+        "iq_A": 0.0,
+        "voltage_V": 73.87114229521568,
+        "voltage_R0_V": 73.39200000000001,
+        "inside_current_circle": true,
+        "inside_voltage_ellipse": true,
+        "Ud_V": -8.4,
+        "Uq_V": -73.39200000000001
+      }
+    },
+    {
+      "wm_rad_s": 832.0,
+      "we_rad_s": 9152.0,
+      "Iq_projection_R0_A": 86.45692870903918,
+      "R0": {
+        "resistance_ohm": 0.0,
+        "center_A": [
+          -330.32258064516134,
+          0.0
+        ],
+        "top_vertex_A": [
+          -330.32258064516134,
+          86.45692870903916
+        ],
+        "top_vertex_current_magnitude_A": 341.44956846638274,
+        "top_vertex_voltage_magnitude_V": 241.33241252126356,
+        "boundary_voltage_residual_max_V": 3.126388037344441e-13
+      },
+      "Rs": {
+        "resistance_ohm": 0.02,
+        "center_A": [
+          -330.3058973142922,
+          -2.366630583760548
+        ],
+        "top_vertex_A": [
+          -330.3157267294568,
+          84.08807957951292
+        ],
+        "top_vertex_current_magnitude_A": 340.8508243384189,
+        "top_vertex_voltage_magnitude_V": 241.33241252126356,
+        "boundary_voltage_residual_max_V": 2.8421709430404007e-13
+      },
+      "counterexample_Id0_IqProjection": {
+        "id_A": 0.0,
+        "iq_A": 86.45692870903918,
+        "voltage_V": 969.4138235163922,
+        "inside_current_circle": true,
+        "inside_voltage_ellipse": false
+      },
+      "point_IdMinus420_Iq0": {
+        "id_A": -420.0,
+        "iq_A": 0.0,
+        "voltage_V": 254.56422752492156,
+        "voltage_R0_V": 254.42560000000006,
+        "inside_current_circle": true,
+        "inside_voltage_ellipse": false,
+        "Ud_V": -8.4,
+        "Uq_V": -254.42560000000006
+      }
+    }
+  ],
+  "independent_audit": {
+    "file": "tmp/iq_limit_derivation_20261117/numeric_audit.json",
+    "available": true,
+    "max_coordinate_difference_A": 5.684341886080802e-14
+  },
+  "figure": "docs/img/control_fixes/iq_voltage_limit_20261117/geometry.png",
+  "plot_method": {
+    "top_panels": "Identical limits Id [-650,450] A, Iq [-15,450] A; equal axis units",
+    "lower_panels": "Separately labelled zooms; equal axis units in every panel",
+    "upper_half_plane": "Only ellipse/current-circle branches with Iq>=0 are plotted; small negative display margin shows zero-current-axis markers",
+    "shading": "Intersection of current circle and R=0.02 voltage ellipse, Iq>=0; grid only for shading",
+    "boundaries_and_numbers": "Analytical affine parametrisation; vertices evaluated analytically",
+    "scope": "Static di/dt=0 calculation using UFW; not a closed-loop simulation or an Umax saturation model"
+  }
+}

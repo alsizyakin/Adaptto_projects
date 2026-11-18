@@ -1,0 +1,22 @@
+[
+  {
+    "case": "sg2900_hold_nom",
+    "maximumSignalResiduals": {
+      "Id": 0.0,
+      "Iq": 0.0,
+      "Iref_dq": 0.0,
+      "Psi_used": 0.0,
+      "Lq_used": 0.0
+    }
+  },
+  {
+    "case": "sg2900_hold_user",
+    "maximumSignalResiduals": {
+      "Id": 0.0,
+      "Iq": 0.0,
+      "Iref_dq": 0.0,
+      "Psi_used": 0.0,
+      "Lq_used": 0.0
+    }
+  }
+]

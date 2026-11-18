@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-13",
+  "document_checks": {
+    "docs/fw_control_literature.md": {
+      "links": 68,
+      "math_blocks": 34,
+      "tables": 6
+    },
+    "docs/fw_control_work_plan.md": {
+      "links": 12,
+      "math_blocks": 0,
+      "tables": 5
+    },
+    "materials/field_weakening/README.md": {
+      "links": 27,
+      "math_blocks": 0,
+      "tables": 2
+    },
+    "materials/field_weakening/code/ti/README.md": {
+      "links": 6,
+      "math_blocks": 0,
+      "tables": 1
+    }
+  },
+  "issues": [],
+  "library_files_verified": 60,
+  "library_counts": {
+    "full_pdfs": 5,
+    "pdf_samples": 1,
+    "source_code_files": 3,
+    "text_snapshots": 5,
+    "lecture_pages": 5,
+    "lecture_images": 41
+  },
+  "model_files_compared": 11,
+  "model_hashes_unchanged": false,
+  "external_model_changes_observed": [
+    "ideal_source_drive_Idff_aug_param_F06.slx",
+    "ideal_source_drive_Idff_aug_param_F06.slx.autosave",
+    "untitled.slx.autosave"
+  ],
+  "assistant_modified_models": false,
+  "models_before": {
+    "svpwm_inv_ideal_switch_drive.slx.original": "ab603cf108ca9709816506d869b9e856dcb1b83e4b6915e432e3b05470030f44",
+    "svpwm_inv_ideal_switch_drive.slx": "695db464c8fd244950fb829bdf75f9fd5cfc7774dd9632061cc246a353c22f55",
+    "ideal_source_drive_Idff_aug_param_F06.slx": "632394ce2cd9ca77674a271e7eff35ae4fcc3d05987c97c826bb7583c866c05b",
+    "ideal_source_drive.slx": "95236fd35f0475fc24c642a392475f3a7c2d40b41d023cd81d232a7eb8843e5c",
+    "ideal_source_drive_Idff.slx": "6ed5af2343b8e39d824380bdf9843abae697394acb793a7cbbe8aeed0e13747b",
+    "ideal_source_drive_Idff_aug_param_woFreeze.slx": "99b07becd6dc212e55a8df2cf89b0837411ddc42671c9fb67e78d33621cd8dc8",
+    "ideal_source_drive_Idff_aug_param_F06.slx.autosave": "8fd4eae469a0f2e751138f65f0a5ca11c50559ea6ce2997d91309d7f0c749cb0",
+    "ideal_source_drive_Idff_aug_param.slx": "b4a938647d12a4e7695ca3e9cee42bd70964739419f6c0c66a922da2bdf6a824",
+    "ideal_source_drive_Idff.slx.original": "61b93f58170e7f7ac4cd2c7f9e5be164726c0c0c29a3573fd5bdf467e3205e52",
+    "ideal_source_drive_Idff_aug_param.slx.original": "abb70022efad44448199755b439f6df1d68da7ba9a3ef564beab3c178ce2c010",
+    "untitled.slx.autosave": "1bc246721fd90a1476a531954089599392c87268e86654f07ac86d040da46917"
+  },
+  "models_after": {
+    "svpwm_inv_ideal_switch_drive.slx.original": "ab603cf108ca9709816506d869b9e856dcb1b83e4b6915e432e3b05470030f44",
+    "svpwm_inv_ideal_switch_drive.slx": "695db464c8fd244950fb829bdf75f9fd5cfc7774dd9632061cc246a353c22f55",
+    "ideal_source_drive_Idff_aug_param_F06.slx": "1b651a02493b80e8d162d4c68bd45724190b099da14b6b54a7ace53ece202bed",
+    "ideal_source_drive.slx": "95236fd35f0475fc24c642a392475f3a7c2d40b41d023cd81d232a7eb8843e5c",
+    "ideal_source_drive_Idff.slx": "6ed5af2343b8e39d824380bdf9843abae697394acb793a7cbbe8aeed0e13747b",
+    "ideal_source_drive_Idff_aug_param_woFreeze.slx": "99b07becd6dc212e55a8df2cf89b0837411ddc42671c9fb67e78d33621cd8dc8",
+    "ideal_source_drive_Idff_aug_param_F06.slx.autosave": null,
+    "ideal_source_drive_Idff_aug_param.slx": "b4a938647d12a4e7695ca3e9cee42bd70964739419f6c0c66a922da2bdf6a824",
+    "ideal_source_drive_Idff.slx.original": "61b93f58170e7f7ac4cd2c7f9e5be164726c0c0c29a3573fd5bdf467e3205e52",
+    "ideal_source_drive_Idff_aug_param.slx.original": "abb70022efad44448199755b439f6df1d68da7ba9a3ef564beab3c178ce2c010",
+    "untitled.slx.autosave": null
+  },
+  "new_simulink_runs": false,
+  "visual_check": "All six original figures inspected; selected relevant PDF pages inspected; no full-document browser layout check",
+  "mathml_conversion": "pandoc --mathml completed with --fail-if-warnings",
+  "analytical_checks_file": "docs/data/fw_literature_analytical_checks.json"
+}

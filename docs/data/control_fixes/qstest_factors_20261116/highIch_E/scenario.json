@@ -1,0 +1,13 @@
+{
+  "deltaLd": -0.2,
+  "deltaLq": 0,
+  "deltaPsi": 0.2,
+  "deltaRs": 0,
+  "parameterMode": "E",
+  "ffGain": 0.66,
+  "ffEnabled": true,
+  "id": "highIch_E",
+  "group": "combo_highIch",
+  "label": "Ld −20%, Ψ +20%; E",
+  "sourceSha256": "8d11a4cd008dabb04177a08c9a6da823e6ce7556bffbf750fdf1056f0f31ad1f"
+}

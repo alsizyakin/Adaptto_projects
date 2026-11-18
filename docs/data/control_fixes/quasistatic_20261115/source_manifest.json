@@ -1,0 +1,9 @@
+{
+  "createdUtc": "2026-11-15T04:17:50.853304+00:00",
+  "source": "ideal_source_drive_Idff_aug_param_F06.slx",
+  "copy": "ideal_source_drive_Idff_aug_param_F06_quasistatic.slx",
+  "sha256": "9f63c35cb80e0ebfc9f6830ffacc5292c08ef3bf99e4d5272777bdc8bac4cec2",
+  "copiedExactly": true,
+  "originalUnchanged": true,
+  "previousBaselineSha256": "09bcaf08a08941f3cf4c5e50e3b4bd5d64566815bc79fd19d89eeb48e0639924"
+}

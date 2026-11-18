@@ -1,0 +1,692 @@
+{
+  "source_manifest": "tmp/qstest_factors_20261116/cases.json",
+  "source_sha256": "8d11a4cd008dabb04177a08c9a6da823e6ce7556bffbf750fdf1056f0f31ad1f",
+  "reference": "ref_C_g066",
+  "expected_cases": 23,
+  "completed_cases": [
+    "ref_C_g066",
+    "Ld_m20_C_g066",
+    "Ld_p20_C_g066",
+    "Lq_m20_C_g066",
+    "Lq_p20_C_g066",
+    "Psi_m20_C_g066",
+    "Psi_p20_C_g066",
+    "Rs_m20_C_g066",
+    "Rs_p20_C_g066",
+    "nom_PsiE",
+    "nom_LqE",
+    "nom_E",
+    "nom_g000",
+    "nom_g033",
+    "nom_g100",
+    "Lqp20_LqE",
+    "Lqp20_E",
+    "Lqp20_g000",
+    "Lqp20_g100",
+    "user_C",
+    "user_E",
+    "highIch_C",
+    "highIch_E"
+  ],
+  "pending_cases": [],
+  "failed_cases": [],
+  "issues": [],
+  "figures": [
+    {
+      "file": "01_reference.png",
+      "kind": "reference",
+      "cases": [
+        "ref_C_g066"
+      ]
+    },
+    {
+      "file": "factor_Ld_overlay.png",
+      "kind": "overlay",
+      "cases": [
+        "ref_C_g066",
+        "Ld_m20_C_g066",
+        "Ld_p20_C_g066"
+      ]
+    },
+    {
+      "file": "factor_Ld_difference.png",
+      "kind": "difference_of_bin_means",
+      "cases": [
+        "ref_C_g066",
+        "Ld_m20_C_g066",
+        "Ld_p20_C_g066"
+      ]
+    },
+    {
+      "file": "factor_Ld_transients.png",
+      "kind": "transient_zoom",
+      "cases": [
+        "ref_C_g066",
+        "Ld_m20_C_g066",
+        "Ld_p20_C_g066"
+      ]
+    },
+    {
+      "file": "factor_Lq_overlay.png",
+      "kind": "overlay",
+      "cases": [
+        "ref_C_g066",
+        "Lq_m20_C_g066",
+        "Lq_p20_C_g066"
+      ]
+    },
+    {
+      "file": "factor_Lq_difference.png",
+      "kind": "difference_of_bin_means",
+      "cases": [
+        "ref_C_g066",
+        "Lq_m20_C_g066",
+        "Lq_p20_C_g066"
+      ]
+    },
+    {
+      "file": "factor_Lq_transients.png",
+      "kind": "transient_zoom",
+      "cases": [
+        "ref_C_g066",
+        "Lq_m20_C_g066",
+        "Lq_p20_C_g066"
+      ]
+    },
+    {
+      "file": "factor_Lq_hold832.png",
+      "kind": "steady_zoom",
+      "window_s": [
+        1.7,
+        1.9
+      ],
+      "cases": [
+        "ref_C_g066",
+        "Lq_m20_C_g066",
+        "Lq_p20_C_g066"
+      ]
+    },
+    {
+      "file": "factor_Psi_overlay.png",
+      "kind": "overlay",
+      "cases": [
+        "ref_C_g066",
+        "Psi_m20_C_g066",
+        "Psi_p20_C_g066"
+      ]
+    },
+    {
+      "file": "factor_Psi_difference.png",
+      "kind": "difference_of_bin_means",
+      "cases": [
+        "ref_C_g066",
+        "Psi_m20_C_g066",
+        "Psi_p20_C_g066"
+      ]
+    },
+    {
+      "file": "factor_Psi_transients.png",
+      "kind": "transient_zoom",
+      "cases": [
+        "ref_C_g066",
+        "Psi_m20_C_g066",
+        "Psi_p20_C_g066"
+      ]
+    },
+    {
+      "file": "factor_Rs_overlay.png",
+      "kind": "overlay",
+      "cases": [
+        "ref_C_g066",
+        "Rs_m20_C_g066",
+        "Rs_p20_C_g066"
+      ]
+    },
+    {
+      "file": "factor_Rs_difference.png",
+      "kind": "difference_of_bin_means",
+      "cases": [
+        "ref_C_g066",
+        "Rs_m20_C_g066",
+        "Rs_p20_C_g066"
+      ]
+    },
+    {
+      "file": "factor_Rs_transients.png",
+      "kind": "transient_zoom",
+      "cases": [
+        "ref_C_g066",
+        "Rs_m20_C_g066",
+        "Rs_p20_C_g066"
+      ]
+    },
+    {
+      "file": "estimator_overlay.png",
+      "kind": "overlay",
+      "cases": [
+        "ref_C_g066",
+        "nom_PsiE",
+        "nom_LqE",
+        "nom_E"
+      ]
+    },
+    {
+      "file": "estimator_difference.png",
+      "kind": "difference_of_bin_means",
+      "cases": [
+        "ref_C_g066",
+        "nom_PsiE",
+        "nom_LqE",
+        "nom_E"
+      ]
+    },
+    {
+      "file": "estimator_transients.png",
+      "kind": "transient_zoom",
+      "cases": [
+        "ref_C_g066",
+        "nom_PsiE",
+        "nom_LqE",
+        "nom_E"
+      ]
+    },
+    {
+      "file": "estimator_controls.png",
+      "kind": "controls",
+      "cases": [
+        "ref_C_g066",
+        "nom_PsiE",
+        "nom_LqE",
+        "nom_E"
+      ]
+    },
+    {
+      "file": "ff_gain_overlay.png",
+      "kind": "overlay",
+      "cases": [
+        "ref_C_g066",
+        "nom_g000",
+        "nom_g033",
+        "nom_g100"
+      ]
+    },
+    {
+      "file": "ff_gain_difference.png",
+      "kind": "difference_of_bin_means",
+      "cases": [
+        "ref_C_g066",
+        "nom_g000",
+        "nom_g033",
+        "nom_g100"
+      ]
+    },
+    {
+      "file": "ff_gain_transients.png",
+      "kind": "transient_zoom",
+      "cases": [
+        "ref_C_g066",
+        "nom_g000",
+        "nom_g033",
+        "nom_g100"
+      ]
+    },
+    {
+      "file": "ff_gain_controls.png",
+      "kind": "controls",
+      "cases": [
+        "ref_C_g066",
+        "nom_g000",
+        "nom_g033",
+        "nom_g100"
+      ]
+    },
+    {
+      "file": "combo_Lq_overlay.png",
+      "kind": "overlay",
+      "cases": [
+        "ref_C_g066",
+        "Lq_p20_C_g066",
+        "Lqp20_LqE",
+        "Lqp20_E"
+      ]
+    },
+    {
+      "file": "combo_Lq_difference.png",
+      "kind": "difference_of_bin_means",
+      "cases": [
+        "ref_C_g066",
+        "Lq_p20_C_g066",
+        "Lqp20_LqE",
+        "Lqp20_E"
+      ]
+    },
+    {
+      "file": "combo_Lq_transients.png",
+      "kind": "transient_zoom",
+      "cases": [
+        "ref_C_g066",
+        "Lq_p20_C_g066",
+        "Lqp20_LqE",
+        "Lqp20_E"
+      ]
+    },
+    {
+      "file": "combo_Lq_hold832.png",
+      "kind": "steady_zoom",
+      "window_s": [
+        1.7,
+        1.9
+      ],
+      "cases": [
+        "ref_C_g066",
+        "Lq_p20_C_g066",
+        "Lqp20_LqE",
+        "Lqp20_E"
+      ]
+    },
+    {
+      "file": "combo_Lq_controls.png",
+      "kind": "controls",
+      "cases": [
+        "ref_C_g066",
+        "Lq_p20_C_g066",
+        "Lqp20_LqE",
+        "Lqp20_E"
+      ]
+    },
+    {
+      "file": "combo_Lq_FF_overlay.png",
+      "kind": "overlay",
+      "cases": [
+        "ref_C_g066",
+        "Lq_p20_C_g066",
+        "Lqp20_g000",
+        "Lqp20_g100"
+      ]
+    },
+    {
+      "file": "combo_Lq_FF_difference.png",
+      "kind": "difference_of_bin_means",
+      "cases": [
+        "ref_C_g066",
+        "Lq_p20_C_g066",
+        "Lqp20_g000",
+        "Lqp20_g100"
+      ]
+    },
+    {
+      "file": "combo_Lq_FF_transients.png",
+      "kind": "transient_zoom",
+      "cases": [
+        "ref_C_g066",
+        "Lq_p20_C_g066",
+        "Lqp20_g000",
+        "Lqp20_g100"
+      ]
+    },
+    {
+      "file": "combo_Lq_FF_hold832.png",
+      "kind": "steady_zoom",
+      "window_s": [
+        1.7,
+        1.9
+      ],
+      "cases": [
+        "ref_C_g066",
+        "Lq_p20_C_g066",
+        "Lqp20_g000",
+        "Lqp20_g100"
+      ]
+    },
+    {
+      "file": "combo_Lq_FF_controls.png",
+      "kind": "controls",
+      "cases": [
+        "ref_C_g066",
+        "Lq_p20_C_g066",
+        "Lqp20_g000",
+        "Lqp20_g100"
+      ]
+    },
+    {
+      "file": "combo_user_overlay.png",
+      "kind": "overlay",
+      "cases": [
+        "ref_C_g066",
+        "user_C",
+        "user_E"
+      ]
+    },
+    {
+      "file": "combo_user_difference.png",
+      "kind": "difference_of_bin_means",
+      "cases": [
+        "ref_C_g066",
+        "user_C",
+        "user_E"
+      ]
+    },
+    {
+      "file": "combo_user_transients.png",
+      "kind": "transient_zoom",
+      "cases": [
+        "ref_C_g066",
+        "user_C",
+        "user_E"
+      ]
+    },
+    {
+      "file": "combo_user_hold832.png",
+      "kind": "steady_zoom",
+      "window_s": [
+        1.7,
+        1.9
+      ],
+      "cases": [
+        "ref_C_g066",
+        "user_C",
+        "user_E"
+      ]
+    },
+    {
+      "file": "combo_user_controls.png",
+      "kind": "controls",
+      "cases": [
+        "ref_C_g066",
+        "user_C",
+        "user_E"
+      ]
+    },
+    {
+      "file": "combo_highIch_overlay.png",
+      "kind": "overlay",
+      "cases": [
+        "ref_C_g066",
+        "highIch_C",
+        "highIch_E"
+      ]
+    },
+    {
+      "file": "combo_highIch_difference.png",
+      "kind": "difference_of_bin_means",
+      "cases": [
+        "ref_C_g066",
+        "highIch_C",
+        "highIch_E"
+      ]
+    },
+    {
+      "file": "combo_highIch_transients.png",
+      "kind": "transient_zoom",
+      "cases": [
+        "ref_C_g066",
+        "highIch_C",
+        "highIch_E"
+      ]
+    },
+    {
+      "file": "combo_highIch_controls.png",
+      "kind": "controls",
+      "cases": [
+        "ref_C_g066",
+        "highIch_C",
+        "highIch_E"
+      ]
+    }
+  ],
+  "voltage_limit_correction": {
+    "verified_source": "tmp/qstest_factors_20261116/source_model.slx",
+    "source_sha256": "8d11a4cd008dabb04177a08c9a6da823e6ce7556bffbf750fdf1056f0f31ad1f",
+    "raw_Ulim_meaning": "d-axis voltage limit, not total voltage-vector limit",
+    "raw_Ulim_source": "VectorBase/Gain, SID 1963",
+    "d_axis_fraction": 0.98,
+    "fraction_source": "VectorBase/Gain1, SID 2660",
+    "total_limit_source": "VectorBase/UqLimiter/Gain5, SID 2013",
+    "total_limit_formula": "Umax_total = raw Ulim / d_axis_fraction = VDC*mMaxCurrent/sqrt(3)",
+    "q_limit_formula": "sqrt(max(Umax_total^2-Ud^2, 0.001))",
+    "q_limit_floor_V2": 0.001,
+    "plot_aliases": {
+      "Ud_limit": "raw Ulim",
+      "Umax_total": "raw Ulim / d_axis_fraction"
+    },
+    "correction": "Earlier plots labelled raw Ulim as the total limit; regenerated plots distinguish Ud_limit and Umax_total. Simulation data and native performance metrics are unchanged."
+  },
+  "voltage_limit_checks": [
+    {
+      "id": "ref_C_g066",
+      "Umax_total_model_V": 251.493777259001,
+      "Ud_limit_model_V": 246.46390171382097,
+      "compact_Ud_limit_model_residual_V": 4.008742848782276e-06,
+      "compact_hypot_Ud_Uq_limit_residual_V": 9.755571340974711e-06,
+      "representation_check_tolerance_V": 0.001,
+      "check_scope": "compact float32 held values and d-limit bin extrema; not a new drive acceptance threshold"
+    },
+    {
+      "id": "Ld_m20_C_g066",
+      "Umax_total_model_V": 251.493777259001,
+      "Ud_limit_model_V": 246.46390171382097,
+      "compact_Ud_limit_model_residual_V": 4.008742848782276e-06,
+      "compact_hypot_Ud_Uq_limit_residual_V": 1.0119272900510623e-05,
+      "representation_check_tolerance_V": 0.001,
+      "check_scope": "compact float32 held values and d-limit bin extrema; not a new drive acceptance threshold"
+    },
+    {
+      "id": "Ld_p20_C_g066",
+      "Umax_total_model_V": 251.493777259001,
+      "Ud_limit_model_V": 246.46390171382097,
+      "compact_Ud_limit_model_residual_V": 4.008742848782276e-06,
+      "compact_hypot_Ud_Uq_limit_residual_V": 1.0210641505636886e-05,
+      "representation_check_tolerance_V": 0.001,
+      "check_scope": "compact float32 held values and d-limit bin extrema; not a new drive acceptance threshold"
+    },
+    {
+      "id": "Lq_m20_C_g066",
+      "Umax_total_model_V": 251.493777259001,
+      "Ud_limit_model_V": 246.46390171382097,
+      "compact_Ud_limit_model_residual_V": 4.008742848782276e-06,
+      "compact_hypot_Ud_Uq_limit_residual_V": 1.0619173565373785e-05,
+      "representation_check_tolerance_V": 0.001,
+      "check_scope": "compact float32 held values and d-limit bin extrema; not a new drive acceptance threshold"
+    },
+    {
+      "id": "Lq_p20_C_g066",
+      "Umax_total_model_V": 251.493777259001,
+      "Ud_limit_model_V": 246.46390171382097,
+      "compact_Ud_limit_model_residual_V": 4.008742848782276e-06,
+      "compact_hypot_Ud_Uq_limit_residual_V": 1.0304656029802572e-05,
+      "representation_check_tolerance_V": 0.001,
+      "check_scope": "compact float32 held values and d-limit bin extrema; not a new drive acceptance threshold"
+    },
+    {
+      "id": "Psi_m20_C_g066",
+      "Umax_total_model_V": 251.493777259001,
+      "Ud_limit_model_V": 246.46390171382097,
+      "compact_Ud_limit_model_residual_V": 4.008742848782276e-06,
+      "compact_hypot_Ud_Uq_limit_residual_V": 9.107702368282844e-06,
+      "representation_check_tolerance_V": 0.001,
+      "check_scope": "compact float32 held values and d-limit bin extrema; not a new drive acceptance threshold"
+    },
+    {
+      "id": "Psi_p20_C_g066",
+      "Umax_total_model_V": 251.493777259001,
+      "Ud_limit_model_V": 246.46390171382097,
+      "compact_Ud_limit_model_residual_V": 4.008742848782276e-06,
+      "compact_hypot_Ud_Uq_limit_residual_V": 9.896824309407748e-06,
+      "representation_check_tolerance_V": 0.001,
+      "check_scope": "compact float32 held values and d-limit bin extrema; not a new drive acceptance threshold"
+    },
+    {
+      "id": "Rs_m20_C_g066",
+      "Umax_total_model_V": 251.493777259001,
+      "Ud_limit_model_V": 246.46390171382097,
+      "compact_Ud_limit_model_residual_V": 4.008742848782276e-06,
+      "compact_hypot_Ud_Uq_limit_residual_V": 1.0434213976395768e-05,
+      "representation_check_tolerance_V": 0.001,
+      "check_scope": "compact float32 held values and d-limit bin extrema; not a new drive acceptance threshold"
+    },
+    {
+      "id": "Rs_p20_C_g066",
+      "Umax_total_model_V": 251.493777259001,
+      "Ud_limit_model_V": 246.46390171382097,
+      "compact_Ud_limit_model_residual_V": 4.008742848782276e-06,
+      "compact_hypot_Ud_Uq_limit_residual_V": 1.016266935494059e-05,
+      "representation_check_tolerance_V": 0.001,
+      "check_scope": "compact float32 held values and d-limit bin extrema; not a new drive acceptance threshold"
+    },
+    {
+      "id": "nom_PsiE",
+      "Umax_total_model_V": 251.493777259001,
+      "Ud_limit_model_V": 246.46390171382097,
+      "compact_Ud_limit_model_residual_V": 4.008742848782276e-06,
+      "compact_hypot_Ud_Uq_limit_residual_V": 9.524846660724506e-06,
+      "representation_check_tolerance_V": 0.001,
+      "check_scope": "compact float32 held values and d-limit bin extrema; not a new drive acceptance threshold"
+    },
+    {
+      "id": "nom_LqE",
+      "Umax_total_model_V": 251.493777259001,
+      "Ud_limit_model_V": 246.46390171382097,
+      "compact_Ud_limit_model_residual_V": 4.008742848782276e-06,
+      "compact_hypot_Ud_Uq_limit_residual_V": 1.0566722920657412e-05,
+      "representation_check_tolerance_V": 0.001,
+      "check_scope": "compact float32 held values and d-limit bin extrema; not a new drive acceptance threshold"
+    },
+    {
+      "id": "nom_E",
+      "Umax_total_model_V": 251.493777259001,
+      "Ud_limit_model_V": 246.46390171382097,
+      "compact_Ud_limit_model_residual_V": 4.008742848782276e-06,
+      "compact_hypot_Ud_Uq_limit_residual_V": 1.047988050117965e-05,
+      "representation_check_tolerance_V": 0.001,
+      "check_scope": "compact float32 held values and d-limit bin extrema; not a new drive acceptance threshold"
+    },
+    {
+      "id": "nom_g000",
+      "Umax_total_model_V": 251.493777259001,
+      "Ud_limit_model_V": 246.46390171382097,
+      "compact_Ud_limit_model_residual_V": 4.008742848782276e-06,
+      "compact_hypot_Ud_Uq_limit_residual_V": 1.0276704557554694e-05,
+      "representation_check_tolerance_V": 0.001,
+      "check_scope": "compact float32 held values and d-limit bin extrema; not a new drive acceptance threshold"
+    },
+    {
+      "id": "nom_g033",
+      "Umax_total_model_V": 251.493777259001,
+      "Ud_limit_model_V": 246.46390171382097,
+      "compact_Ud_limit_model_residual_V": 4.008742848782276e-06,
+      "compact_hypot_Ud_Uq_limit_residual_V": 1.0119538131903028e-05,
+      "representation_check_tolerance_V": 0.001,
+      "check_scope": "compact float32 held values and d-limit bin extrema; not a new drive acceptance threshold"
+    },
+    {
+      "id": "nom_g100",
+      "Umax_total_model_V": 251.493777259001,
+      "Ud_limit_model_V": 246.46390171382097,
+      "compact_Ud_limit_model_residual_V": 4.008742848782276e-06,
+      "compact_hypot_Ud_Uq_limit_residual_V": 9.217331353283953e-06,
+      "representation_check_tolerance_V": 0.001,
+      "check_scope": "compact float32 held values and d-limit bin extrema; not a new drive acceptance threshold"
+    },
+    {
+      "id": "Lqp20_LqE",
+      "Umax_total_model_V": 251.493777259001,
+      "Ud_limit_model_V": 246.46390171382097,
+      "compact_Ud_limit_model_residual_V": 4.008742848782276e-06,
+      "compact_hypot_Ud_Uq_limit_residual_V": 9.84449815177868e-06,
+      "representation_check_tolerance_V": 0.001,
+      "check_scope": "compact float32 held values and d-limit bin extrema; not a new drive acceptance threshold"
+    },
+    {
+      "id": "Lqp20_E",
+      "Umax_total_model_V": 251.493777259001,
+      "Ud_limit_model_V": 246.46390171382097,
+      "compact_Ud_limit_model_residual_V": 4.008742848782276e-06,
+      "compact_hypot_Ud_Uq_limit_residual_V": 1.021059892991616e-05,
+      "representation_check_tolerance_V": 0.001,
+      "check_scope": "compact float32 held values and d-limit bin extrema; not a new drive acceptance threshold"
+    },
+    {
+      "id": "Lqp20_g000",
+      "Umax_total_model_V": 251.493777259001,
+      "Ud_limit_model_V": 246.46390171382097,
+      "compact_Ud_limit_model_residual_V": 4.008742848782276e-06,
+      "compact_hypot_Ud_Uq_limit_residual_V": 9.167410325972014e-06,
+      "representation_check_tolerance_V": 0.001,
+      "check_scope": "compact float32 held values and d-limit bin extrema; not a new drive acceptance threshold"
+    },
+    {
+      "id": "Lqp20_g100",
+      "Umax_total_model_V": 251.493777259001,
+      "Ud_limit_model_V": 246.46390171382097,
+      "compact_Ud_limit_model_residual_V": 4.008742848782276e-06,
+      "compact_hypot_Ud_Uq_limit_residual_V": 9.411427981831366e-06,
+      "representation_check_tolerance_V": 0.001,
+      "check_scope": "compact float32 held values and d-limit bin extrema; not a new drive acceptance threshold"
+    },
+    {
+      "id": "user_C",
+      "Umax_total_model_V": 251.493777259001,
+      "Ud_limit_model_V": 246.46390171382097,
+      "compact_Ud_limit_model_residual_V": 4.008742848782276e-06,
+      "compact_hypot_Ud_Uq_limit_residual_V": 8.658889214530063e-06,
+      "representation_check_tolerance_V": 0.001,
+      "check_scope": "compact float32 held values and d-limit bin extrema; not a new drive acceptance threshold"
+    },
+    {
+      "id": "user_E",
+      "Umax_total_model_V": 251.493777259001,
+      "Ud_limit_model_V": 246.46390171382097,
+      "compact_Ud_limit_model_residual_V": 4.008742848782276e-06,
+      "compact_hypot_Ud_Uq_limit_residual_V": 9.315367918816264e-06,
+      "representation_check_tolerance_V": 0.001,
+      "check_scope": "compact float32 held values and d-limit bin extrema; not a new drive acceptance threshold"
+    },
+    {
+      "id": "highIch_C",
+      "Umax_total_model_V": 251.493777259001,
+      "Ud_limit_model_V": 246.46390171382097,
+      "compact_Ud_limit_model_residual_V": 4.008742848782276e-06,
+      "compact_hypot_Ud_Uq_limit_residual_V": 1.0582862643104818e-05,
+      "representation_check_tolerance_V": 0.001,
+      "check_scope": "compact float32 held values and d-limit bin extrema; not a new drive acceptance threshold"
+    },
+    {
+      "id": "highIch_E",
+      "Umax_total_model_V": 251.493777259001,
+      "Ud_limit_model_V": 246.46390171382097,
+      "compact_Ud_limit_model_residual_V": 4.008742848782276e-06,
+      "compact_hypot_Ud_Uq_limit_residual_V": 1.0637126479196013e-05,
+      "representation_check_tolerance_V": 0.001,
+      "check_scope": "compact float32 held values and d-limit bin extrema; not a new drive acceptance threshold"
+    }
+  ],
+  "plot_method": {
+    "line": "sample-weighted mean within each stored 0.25 ms bin",
+    "envelope": "minimum and maximum of native samples in the bin",
+    "difference": "difference of displayed bin means; not native extrema of differences",
+    "metrics": "native-resolution, time-weighted statistics from summary.json only",
+    "mean_current_columns": "Idmean_A and Iqmean_A use controller-sampled Id/Iq; peak current and per-window RMS/maxAbs tracking-error columns use physical phase-current reconstruction",
+    "tracking_duration_columns": "Durations ed/eq_over10 and over100 use controller-sampled tracking errors, exactly as recorded by the runner",
+    "duration_definitions": {
+      "saturation": "abs(PI_raw - PI_limited) > 0.001 V, split by sign",
+      "q_reference_limited": "abs(final Iqreq - external Iq_request) > 1e-6 A",
+      "negative_iq": "physical Iq < -1 A",
+      "current_over420": "physical current magnitude > configured Is_max (420 A)",
+      "current_over441": "physical current magnitude > 1.05 * Is_max; diagnostic level only"
+    },
+    "energy": "signed native integral of P_mech and P_elec within each window; no efficiency is inferred from transient energy ratios",
+    "torque_error": "measured torque minus formula using final current references and true parameters of each case",
+    "acceptance": "No new pass/fail requirements or acceptance tolerances introduced",
+    "steady_zoom_selection": "Lq factor group or a group with hold832 q-error RMS above 10 A; this only selects extra charts and is not an acceptance threshold",
+    "dynamic_phase_markers_s": [
+      0.1,
+      0.5,
+      1,
+      1.05,
+      1.5,
+      1.6,
+      2,
+      2.1
+    ]
+  }
+}

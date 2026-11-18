@@ -1,0 +1,67 @@
+[
+  {
+    "path": "tmp/control_d06_20261112/hold204/aug_nom.mat",
+    "readable_metadata": true,
+    "metadata": {
+      "stopTime": 25,
+      "decimation": 1,
+      "finalTime": 25,
+      "completed": 1,
+      "sourceSha256": "faad7668dea5743fa492214bd1dd6f8046a759a7838ec049042adf4d823570e4",
+      "modelSha256": "627166b7aeb7b63b183dcc573040d2af2c239375858b61468b799b8a208dee81"
+    }
+  },
+  {
+    "path": "tmp/control_d06_20261112/full/hold204/aug_nom.mat",
+    "readable_metadata": true,
+    "metadata": {
+      "stopTime": 25,
+      "decimation": 1,
+      "finalTime": 25,
+      "completed": 1,
+      "sourceSha256": "fa91e8de6e46070cb03c1fe65941595f9d5fd1dc4090bd15a8093dc05290aa5f",
+      "modelSha256": "35a9a60052e1d68badf3a5f142ffd19338b2223bb9a86cd27c2702890608dac5"
+    }
+  },
+  {
+    "path": "tmp/control_d06_20261112/sweep738/aug_nom.mat",
+    "readable_metadata": true,
+    "metadata": {
+      "stopTime": 25,
+      "decimation": 1,
+      "finalTime": 25,
+      "completed": 1,
+      "sourceSha256": "b4a938647d12a4e7695ca3e9cee42bd70964739419f6c0c66a922da2bdf6a824",
+      "modelSha256": "fe18b8d4d0e6e6a661658c9657c36dc19cadd6cd4c61808cc3feae156700cf90"
+    }
+  },
+  {
+    "path": "tmp/control_d06_20261112/full/sweep738/aug_nom.mat",
+    "readable_metadata": true,
+    "metadata": {
+      "stopTime": 25,
+      "decimation": 1,
+      "finalTime": 25,
+      "completed": 1,
+      "sourceSha256": "b4a938647d12a4e7695ca3e9cee42bd70964739419f6c0c66a922da2bdf6a824",
+      "modelSha256": "454108d88e4be7d20c0c18cc552d66403013494c73e0e2e4114ebacbd27b9356"
+    }
+  },
+  {
+    "path": "tmp/f06_release450_20261113/incomplete_r450_cycles_nom_first_attempt/aug_r450_cycles_nom.mat",
+    "readable_metadata": false,
+    "error": "Did not read any bytes"
+  },
+  {
+    "path": "tmp/f06_release450_20261113/r450_cycles_nom/aug_r450_cycles_nom.mat",
+    "readable_metadata": true,
+    "metadata": {
+      "stopTime": 25,
+      "decimation": 1,
+      "finalTime": 25,
+      "completed": 1,
+      "sourceSha256": "deab515924f6637b9d309c412734a0ee36a5e1521f228f30a86f66db70a92035",
+      "modelSha256": "2e4fef7c1805cf9afc80c3d6c124dc2f46a970d4e1e6a295b6322137c14748da"
+    }
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "gains": {
+    "Gain15": "0.95",
+    "Gain17": "Rs",
+    "Gain18": "1"
+  },
+  "switches": {
+    "ManualSwitch": "0",
+    "ManualSwitch1": "1",
+    "ManualSwitch2": "0"
+  },
+  "constants": {
+    "Constant17": "25",
+    "Constant24": "1",
+    "Constant22": "300"
+  },
+  "workspace": {
+    "Ld": 0.00031,
+    "Lq": 0.000305,
+    "Psi": 0.1024,
+    "Rs": 0.02,
+    "Is_max": 420,
+    "VDC": 440,
+    "mFW": 0.95,
+    "mMaxCurrent": 0.99,
+    "FocDiscrTime": 1E-5,
+    "deltaLd": 0,
+    "deltaLq": 0,
+    "deltaPsi": 0,
+    "deltaRs": 0
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "Ulim": "Legacy archive name: separate d-axis limit from VectorBase/Gain, 0.98*0.99*VDC/sqrt(3)=246.463902 V. Not the total voltage limit.",
+  "Umax": "Postprocessing-only name: total circle radius reconstructed as Ulim/0.98=251.493777 V; verified from source wiring and hypot(Ud,Uq_limit).",
+  "Iq_voltLim": "Signal at Divide4: Ufw/(abs(w_el_sat)*Lq_used), BEFORE Gain15=0.95. Effective q voltage cap entering Min2 is 0.95*Iq_voltLim.",
+  "plot_lines": "Sample means in bins0.25ms, envelopes native min/max. Scalar quantitative windows use time-weighted native samples.",
+  "error_d_physical/error_q_physical": "Actual physical Park transform of phase current minus final current-controller reference. error_d/error_q use controller current samples."
+}

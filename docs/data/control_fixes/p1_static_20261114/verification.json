@@ -1,0 +1,61 @@
+{
+  "createdUtc": "2026-11-14T20:23:25.366343+00:00",
+  "simulationsCompleted": 4,
+  "simulationsDurationSecondsEach": 25,
+  "fullSignalCountEach": 63,
+  "rawFiles": [
+    {
+      "path": "tmp/control_p1_static_20261114/p1_static_150_nom_c/aug_p1_static_150_nom_c.mat",
+      "bytes": 408390686,
+      "sha256": "9201d9f03ab5c4d609947b95874f86d72cc38314ea7c0b436067e4d1beab9886"
+    },
+    {
+      "path": "tmp/control_p1_static_20261114/p1_static_200_nom_c/aug_p1_static_200_nom_c.mat",
+      "bytes": 414750971,
+      "sha256": "035fa9668f447f9d05535b407c9a965b01e74bf783b0e2f569e135231f703867"
+    },
+    {
+      "path": "tmp/control_p1_static_20261114/p1_static_250_nom_c/aug_p1_static_250_nom_c.mat",
+      "bytes": 421189015,
+      "sha256": "403dec9d3ce1f401c5accabcad32ce744ceb6f9d0e7ca1b639d0da6c9619fa43"
+    },
+    {
+      "path": "tmp/control_p1_static_20261114/p1_static_2900_nom_c/aug_p1_static_2900_nom_c.mat",
+      "bytes": 418347834,
+      "sha256": "e3c2cdac5ff8388d985814051237b4dd5285734759155f1d7d6dc52e853d255b"
+    }
+  ],
+  "sourceModelSha256": "09bcaf08a08941f3cf4c5e50e3b4bd5d64566815bc79fd19d89eeb48e0639924",
+  "profilesIdenticalToProposed": true,
+  "liveModelsAtEnd": {
+    "ideal_source_drive_Idff_aug_param_F06.slx": {
+      "sha256": "09bcaf08a08941f3cf4c5e50e3b4bd5d64566815bc79fd19d89eeb48e0639924",
+      "matchesStart": true
+    },
+    "ideal_source_drive_Idff_aug_param_F06.slx.autosave": {
+      "sha256": "65dad343c05eb399541fc9b1a694d9da9aca5fe6d7cb248909107d73842a7c4b",
+      "matchesStart": true
+    },
+    "svpwm_inv_ideal_switch_drive.slx": {
+      "sha256": "695db464c8fd244950fb829bdf75f9fd5cfc7774dd9632061cc246a353c22f55",
+      "matchesStart": true
+    }
+  },
+  "userModelsModifiedByAssistant": false,
+  "embeddedFunctionsUnchangedPerCase": 11,
+  "resultFiguresVisuallyInspected": 4,
+  "plateausAnalyzed": 36,
+  "diagnosticCriteriaPass": 4,
+  "scope": "Nominal plant, fixed nominal Psi/Lq. No hard-saturation recovery tested; no E runs.",
+  "finalChecksPending": false,
+  "releaseAcceptance": false,
+  "cleanupPerformed": false,
+  "markdownLinksChecked": 309,
+  "brokenLinks": [],
+  "reportTableRowsChecked": 42,
+  "pythonSyntax": "passed",
+  "analysisExecutionExitCode": 0,
+  "feasibilityExecutionExitCode": 0,
+  "gitDiffWhitespaceCheck": "passed",
+  "archivedJsonParse": "passed"
+}

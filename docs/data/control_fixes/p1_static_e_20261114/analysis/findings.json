@@ -1,0 +1,157 @@
+[
+  {
+    "id": "P1-01",
+    "status": "confirmed_open",
+    "priority": "P0-2 first",
+    "problem": "Lq estimate is used despite near-zero Iq and lack of informative excitation; voltage q limit becomes inflated.",
+    "evidence": [
+      {
+        "speed": 150,
+        "LqZeroMean": 3.075352243976169e-05,
+        "qVoltageLimitC": 455.5703763441772,
+        "qVoltageLimitE": 4518.151103870627
+      },
+      {
+        "speed": 200,
+        "LqZeroMean": 3.050000000000034e-05,
+        "qVoltageLimitC": 341.6777822581308,
+        "qVoltageLimitE": 3416.777822581272
+      },
+      {
+        "speed": 250,
+        "LqZeroMean": 4.754986577074475e-05,
+        "qVoltageLimitC": 273.34222580650106,
+        "qVoltageLimitE": 1753.3268628078606
+      },
+      {
+        "speed": 303.68728984701335,
+        "LqZeroMean": 6.644465024281789e-05,
+        "qVoltageLimitC": 225.0194813423066,
+        "qVoltageLimitE": 1033.088255325561
+      }
+    ],
+    "limitation": "Requests remain at or below 63 A and are not clipped; no current-limit violation occurred in this series.",
+    "correction": "Not implemented. Define trustworthy update conditions; validate on the same C/E cases and earlier dynamic regressions."
+  },
+  {
+    "id": "P1-02",
+    "status": "confirmed_effect_open",
+    "priority": "with P1-01",
+    "problem": "Enabling both estimates increases transient d-current tracking error on return from zero q.",
+    "evidence": [
+      {
+        "speed": 150,
+        "maxDErrorC": 0.020056068391060222,
+        "maxDErrorE": 0.39283376627010447,
+        "returnSampleE": {
+          "time": 20.009666666666664,
+          "Id": 0.39283376627010447,
+          "Iq": 3.990208444793075,
+          "Idref": 0.0,
+          "Iqref": 4.059999999998936,
+          "de": 0.39283376627010447,
+          "qe": -0.06979155520586078,
+          "Lq_est": 0.00014880787741642284,
+          "Psi_est": 0.10256364095304187,
+          "FF_A": 0.0,
+          "trim_A": 0.0,
+          "Iq_voltLim_used": 933.7473741134033,
+          "Ud": -2.027171240343297,
+          "Uq": 169.64016841324909,
+          "Vabs_f": 169.6414775607646
+        }
+      },
+      {
+        "speed": 200,
+        "maxDErrorC": 0.026794236684418493,
+        "maxDErrorE": 0.5290132625001713,
+        "returnSampleE": {
+          "time": 20.00958333333333,
+          "Id": 0.5290132625001713,
+          "Iq": 3.95520684814433,
+          "Idref": 0.0,
+          "Iqref": 4.024999999999267,
+          "de": 0.5290132625001713,
+          "qe": -0.06979315185493684,
+          "Lq_est": 0.00014746153672116728,
+          "Psi_est": 0.10269105057119572,
+          "FF_A": 0.0,
+          "trim_A": 0.0,
+          "Iq_voltLim_used": 706.7044458229284,
+          "Ud": -2.683440633706491,
+          "Uq": 226.4905150109378,
+          "Vabs_f": 226.4919452949628
+        }
+      },
+      {
+        "speed": 250,
+        "maxDErrorC": 0.10124528953470957,
+        "maxDErrorE": 0.6516480384395891,
+        "returnSampleE": {
+          "time": 20.008,
+          "Id": -48.02380176869433,
+          "Iq": 3.302772698312502,
+          "Idref": -48.675449807133916,
+          "Iqref": 3.359999999999582,
+          "de": 0.6516480384395891,
+          "qe": -0.0572273016870799,
+          "Lq_est": 0.00014825623907678822,
+          "Psi_est": 0.10278589996129055,
+          "FF_A": -48.570142731416,
+          "trim_A": -0.10756150899976077,
+          "Iq_voltLim_used": 562.3330214642926,
+          "Ud": -3.9274522012875206,
+          "Uq": 241.8953976647971,
+          "Vabs_f": 241.91090807094147
+        }
+      },
+      {
+        "speed": 303.68728984701335,
+        "maxDErrorC": 0.1337318168569368,
+        "maxDErrorE": 0.736417964036491,
+        "returnSampleE": {
+          "time": 20.010583333333333,
+          "Id": -98.37871096628255,
+          "Iq": 4.393089918245421,
+          "Idref": -99.11512893031905,
+          "Iqref": 4.444999999999774,
+          "de": 0.736417964036491,
+          "qe": -0.051910081754352966,
+          "Lq_est": 0.0001824662235289791,
+          "Psi_est": 0.10286835002608431,
+          "FF_A": -98.91711432458652,
+          "trim_A": -0.2008945950265055,
+          "Iq_voltLim_used": 376.1295678841274,
+          "Ud": -6.6947974602497435,
+          "Uq": 241.94835665237977,
+          "Vabs_f": 242.04481022382214
+        }
+      }
+    ],
+    "limitation": "This is a paired C/E effect, not isolated proof that Lq alone accounts for all of it. Tracking remains within 1 A.",
+    "correction": "Not implemented. Recheck after estimator-validity correction without retuning the current PIs."
+  },
+  {
+    "id": "P1-03",
+    "status": "observation_open",
+    "priority": "after estimator validity",
+    "problem": "Small residual current ripple remains on the plateaus.",
+    "evidence": {
+      "maxIdPeakToPeakE": 0.13771567209477098,
+      "maxIqPeakToPeakE": 0.049741077386400434
+    },
+    "limitation": "No separate numerical-convergence experiment; not established as a control instability.",
+    "correction": "None. Retain observations; investigate numerical and sampling dependence if relevant to subsequent decisions."
+  },
+  {
+    "id": "P1-04",
+    "status": "observation_open",
+    "priority": "model consistency",
+    "problem": "The continuous stationary voltage calculation differs from nominal-C steady Id by up to 1.538 A.",
+    "evidence": {
+      "maxDifferenceAFromCReport": 1.5377502083483137
+    },
+    "limitation": "Terminal fundamental voltage was not independently logged; the calculation uses the controller voltage-command target.",
+    "correction": "None. Separate command/applied-voltage and discretization effects before interpreting this as a parameter error."
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "createdUtc": "2026-11-15T19:57:19.049997+00:00",
+  "source": "ideal_source_drive_Idff_aug_param_F06qs2.slx",
+  "sourceSha256": "e5dd09fcb8cd3253f683bba4c71eef2ff2b3b11cb9c043508296e806323dc345",
+  "frozenCopy": "tmp/control_rates_qs2_20261115/source_qs2.slx",
+  "liveModels": {
+    "ideal_source_drive_Idff_aug_param_F06_quasistatic.slx": "9f63c35cb80e0ebfc9f6830ffacc5292c08ef3bf99e4d5272777bdc8bac4cec2",
+    "svpwm_inv_ideal_switch_drive.slx": "695db464c8fd244950fb829bdf75f9fd5cfc7774dd9632061cc246a353c22f55",
+    "ideal_source_drive_Idff_aug_param_F06.slx": "9f63c35cb80e0ebfc9f6830ffacc5292c08ef3bf99e4d5272777bdc8bac4cec2",
+    "ideal_source_drive_Idff_aug_param_F06qs2.slx": "e5dd09fcb8cd3253f683bba4c71eef2ff2b3b11cb9c043508296e806323dc345"
+  },
+  "scope": "Audit actual loop rates, reproduce saved qs2, research and tune parameter-only candidates on isolated copies."
+}

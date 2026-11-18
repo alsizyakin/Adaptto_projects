@@ -1,0 +1,1089 @@
+{
+  "id": "p1_static_150_nom_c",
+  "speedTarget": 150,
+  "scenarioChecks": {
+    "qProfileMaxResidual": 1.2612133559741778e-13,
+    "speedTableMatches": true,
+    "speedMeasuredVsIdealTableMaxResidual": 0.07500000000253237,
+    "speedPlateauMaxResidual": 4.433786671143025e-12
+  },
+  "diagnosticTrackingBandA": 1.0,
+  "diagnosticFwBandV": 0.5,
+  "plateauTailSeconds": 0.5,
+  "plateaus": [
+    {
+      "start": 2.0,
+      "endExclusive": 4.0,
+      "qRequest": 42.0,
+      "tailStart": 3.5,
+      "tailSamples": 6000,
+      "fieldWeakeningActiveInTail": false,
+      "stationaryExpectedId": 0.0,
+      "meanIdMinusStationaryExpected": -2.332506947807264e-07,
+      "maxDErrorTail": 0.001119853394739856,
+      "maxQErrorTail": 0.0007282888972710566,
+      "maxQRequestClippingTail": 0.0,
+      "trackingRecovery1AAfterRamp": 0.0,
+      "fwRecoveryHalfVoltAfterRamp": null,
+      "tail": {
+        "Id": {
+          "mean": -2.332506947807264e-07,
+          "min": -0.001119853394739856,
+          "max": 0.0006857776200952515,
+          "peakToPeak": 0.0018056310148351074,
+          "driftPerSecond": -3.0945755041703733e-07
+        },
+        "Iq": {
+          "mean": 42.00000005001005,
+          "min": 41.99981084517668,
+          "max": 42.00072828889727,
+          "peakToPeak": 0.0009174437205885511,
+          "driftPerSecond": -9.361299425710715e-07
+        },
+        "Idref": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "Iqref": {
+          "mean": 42.0,
+          "min": 42.0,
+          "max": 42.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "Vabs_f": {
+          "mean": 171.38351429564378,
+          "min": 171.38321609278918,
+          "max": 171.38363100451312,
+          "peakToPeak": 0.0004149117239364841,
+          "driftPerSecond": 1.0002394423177452e-06
+        },
+        "Vmag": {
+          "mean": 171.3835139301409,
+          "min": 171.38227721984626,
+          "max": 171.383883331454,
+          "peakToPeak": 0.0016061116077423776,
+          "driftPerSecond": 3.826006749068227e-07
+        },
+        "fwerr_V": {
+          "mean": -69.9488982256198,
+          "min": -69.94919642847441,
+          "max": -69.94878151675047,
+          "peakToPeak": 0.0004149117239364841,
+          "driftPerSecond": 1.0002394423177452e-06
+        },
+        "FF_A": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "trim_A": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "integrator_fw": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "net_d_flux": {
+          "mean": 0.10239999992769229,
+          "min": 0.10239965284544764,
+          "max": 0.10240021259106223,
+          "peakToPeak": 5.597456145950419e-07,
+          "driftPerSecond": -9.593184127759846e-11
+        },
+        "steadySensitivity": {
+          "mean": 0.5051121181063998,
+          "min": 0.5051119523278536,
+          "max": 0.5051121658166644,
+          "peakToPeak": 2.1348881085181404e-07,
+          "driftPerSecond": 2.1325817110608876e-10
+        },
+        "Psi_est": {
+          "mean": 0.1024429473691521,
+          "min": 0.10242391259171814,
+          "max": 0.10246017246486892,
+          "peakToPeak": 3.6259873150784605e-05,
+          "driftPerSecond": 7.242334858089355e-05
+        },
+        "Lq_est": {
+          "mean": 0.0003055604041560965,
+          "min": 0.00030556004462825484,
+          "max": 0.00030556069336814493,
+          "peakToPeak": 6.487398900956003e-10,
+          "driftPerSecond": -1.347933592215049e-10
+        }
+      }
+    },
+    {
+      "start": 4.05,
+      "endExclusive": 6.0,
+      "qRequest": 63.0,
+      "tailStart": 5.5,
+      "tailSamples": 6000,
+      "fieldWeakeningActiveInTail": false,
+      "stationaryExpectedId": 0.0,
+      "meanIdMinusStationaryExpected": -7.488541759983168e-08,
+      "maxDErrorTail": 5.234600470060968e-05,
+      "maxQErrorTail": 0.0003694304623209632,
+      "maxQRequestClippingTail": 0.0,
+      "trackingRecovery1AAfterRamp": 0.0,
+      "fwRecoveryHalfVoltAfterRamp": null,
+      "tail": {
+        "Id": {
+          "mean": -7.488541759983168e-08,
+          "min": -5.234600470060968e-05,
+          "max": 2.29630020456284e-05,
+          "peakToPeak": 7.530900674623808e-05,
+          "driftPerSecond": -2.1539099189739405e-07
+        },
+        "Iq": {
+          "mean": 63.00000024160859,
+          "min": 62.999852309762915,
+          "max": 63.00036943046232,
+          "peakToPeak": 0.0005171206994063482,
+          "driftPerSecond": 7.005632469470893e-07
+        },
+        "Idref": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "Iqref": {
+          "mean": 63.0,
+          "min": 63.0,
+          "max": 63.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "Vabs_f": {
+          "mean": 173.42377876828647,
+          "min": 173.42362003884767,
+          "max": 173.42388428691973,
+          "peakToPeak": 0.0002642480720567164,
+          "driftPerSecond": -1.0844172925764713e-06
+        },
+        "Vmag": {
+          "mean": 173.42377839165073,
+          "min": 173.4231085211595,
+          "max": 173.42402475722753,
+          "peakToPeak": 0.000916236068036369,
+          "driftPerSecond": -1.8567938749524358e-06
+        },
+        "fwerr_V": {
+          "mean": -67.90863375297715,
+          "min": -67.90879248241592,
+          "max": -67.90852823434386,
+          "peakToPeak": 0.0002642480720567164,
+          "driftPerSecond": -1.084417292576471e-06
+        },
+        "FF_A": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "trim_A": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "integrator_fw": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "net_d_flux": {
+          "mean": 0.10239999997678555,
+          "min": 0.10239998377273855,
+          "max": 0.10240000711853064,
+          "peakToPeak": 2.3345792091178375e-08,
+          "driftPerSecond": -6.677120762304497e-11
+        },
+        "steadySensitivity": {
+          "mean": 0.49918976454263353,
+          "min": 0.499189642317518,
+          "max": 0.499189812012349,
+          "peakToPeak": 1.6969483102036165e-07,
+          "driftPerSecond": -2.41138249789435e-10
+        },
+        "Psi_est": {
+          "mean": 0.10252840310742803,
+          "min": 0.1025227897425201,
+          "max": 0.10253348276702735,
+          "peakToPeak": 1.0693024507249516e-05,
+          "driftPerSecond": 2.1357748937275717e-05
+        },
+        "Lq_est": {
+          "mean": 0.0003055368993940336,
+          "min": 0.00030553687074903616,
+          "max": 0.00030553692706890273,
+          "peakToPeak": 5.631986657638269e-11,
+          "driftPerSecond": -1.665650106268296e-12
+        }
+      }
+    },
+    {
+      "start": 6.05,
+      "endExclusive": 8.0,
+      "qRequest": 42.0,
+      "tailStart": 7.5,
+      "tailSamples": 6000,
+      "fieldWeakeningActiveInTail": false,
+      "stationaryExpectedId": 0.0,
+      "meanIdMinusStationaryExpected": -1.506670959918765e-07,
+      "maxDErrorTail": 0.0012762829968790967,
+      "maxQErrorTail": 0.0007317727989288869,
+      "maxQRequestClippingTail": 0.0,
+      "trackingRecovery1AAfterRamp": 0.0,
+      "fwRecoveryHalfVoltAfterRamp": null,
+      "tail": {
+        "Id": {
+          "mean": -1.506670959918765e-07,
+          "min": -0.0012762829968790967,
+          "max": 0.0009387955281878746,
+          "peakToPeak": 0.0022150785250669713,
+          "driftPerSecond": 2.1647692924553734e-06
+        },
+        "Iq": {
+          "mean": 42.0000002327866,
+          "min": 41.99979475655644,
+          "max": 42.00073177279893,
+          "peakToPeak": 0.000937016242488653,
+          "driftPerSecond": -4.246190127946772e-08
+        },
+        "Idref": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "Iqref": {
+          "mean": 42.0,
+          "min": 42.0,
+          "max": 42.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "Vabs_f": {
+          "mean": 171.3835137247678,
+          "min": 171.383254961453,
+          "max": 171.38363387423422,
+          "peakToPeak": 0.00037891278122970107,
+          "driftPerSecond": 7.906086557041455e-06
+        },
+        "Vmag": {
+          "mean": 171.38351349065044,
+          "min": 171.38241309927875,
+          "max": 171.38390202913342,
+          "peakToPeak": 0.0014889298546734153,
+          "driftPerSecond": 8.473503810523133e-06
+        },
+        "fwerr_V": {
+          "mean": -69.94889879649581,
+          "min": -69.9491575598106,
+          "max": -69.94877864702937,
+          "peakToPeak": 0.00037891278122970107,
+          "driftPerSecond": 7.906086557041457e-06
+        },
+        "FF_A": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "trim_A": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "integrator_fw": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "net_d_flux": {
+          "mean": 0.10239999995329321,
+          "min": 0.10239960435227097,
+          "max": 0.10240029102661374,
+          "peakToPeak": 6.86674342775806e-07,
+          "driftPerSecond": 6.710784806125618e-10
+        },
+        "steadySensitivity": {
+          "mean": 0.5051121180656541,
+          "min": 0.5051119718300089,
+          "max": 0.5051121697829417,
+          "peakToPeak": 1.9795293282331983e-07,
+          "driftPerSecond": 9.745923522907773e-11
+        },
+        "Psi_est": {
+          "mean": 0.10255233372389262,
+          "min": 0.10255052344978578,
+          "max": 0.10255397200694404,
+          "peakToPeak": 3.448557158253207e-06,
+          "driftPerSecond": 6.888276608378578e-06
+        },
+        "Lq_est": {
+          "mean": 0.0003055604011834242,
+          "min": 0.0003055598300098949,
+          "max": 0.0003055606899657936,
+          "peakToPeak": 8.599558987002279e-10,
+          "driftPerSecond": -1.9974159464907356e-10
+        }
+      }
+    },
+    {
+      "start": 8.1,
+      "endExclusive": 10.0,
+      "qRequest": -42.0,
+      "tailStart": 9.5,
+      "tailSamples": 6000,
+      "fieldWeakeningActiveInTail": false,
+      "stationaryExpectedId": 0.0,
+      "meanIdMinusStationaryExpected": 5.514809505640381e-08,
+      "maxDErrorTail": 0.000126584954725395,
+      "maxQErrorTail": 0.0002783933827572582,
+      "maxQRequestClippingTail": 0.0,
+      "trackingRecovery1AAfterRamp": 0.0,
+      "fwRecoveryHalfVoltAfterRamp": null,
+      "tail": {
+        "Id": {
+          "mean": 5.514809505640381e-08,
+          "min": -0.00011327883969514119,
+          "max": 0.000126584954725395,
+          "peakToPeak": 0.00023986379442053618,
+          "driftPerSecond": -3.267824193802673e-07
+        },
+        "Iq": {
+          "mean": -41.99999975946397,
+          "min": -42.000105645253036,
+          "max": -41.99972160661724,
+          "peakToPeak": 0.0003840386357936154,
+          "driftPerSecond": -5.273969122323719e-07
+        },
+        "Idref": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "Iqref": {
+          "mean": -42.0,
+          "min": -42.0,
+          "max": -42.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "Vabs_f": {
+          "mean": 169.71383182150117,
+          "min": 169.7136958257226,
+          "max": 169.71392615997541,
+          "peakToPeak": 0.00023033425281937525,
+          "driftPerSecond": -4.370762173421976e-07
+        },
+        "Vmag": {
+          "mean": 169.71383171332923,
+          "min": 169.71329551884773,
+          "max": 169.7140618314786,
+          "peakToPeak": 0.0007663126308727897,
+          "driftPerSecond": 6.296416384836892e-07
+        },
+        "fwerr_V": {
+          "mean": -71.61858069976243,
+          "min": -71.618716695541,
+          "max": -71.61848636128818,
+          "peakToPeak": 0.00023033425281937525,
+          "driftPerSecond": -4.3707621734219796e-07
+        },
+        "FF_A": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "trim_A": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "integrator_fw": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "net_d_flux": {
+          "mean": 0.1024000000170959,
+          "min": 0.1023999648835597,
+          "max": 0.10240003924133596,
+          "peakToPeak": 7.435777626962903e-08,
+          "driftPerSecond": -1.01302549962753e-10
+        },
+        "steadySensitivity": {
+          "mean": 0.5099996787288403,
+          "min": 0.5099996650314056,
+          "max": 0.5099997152369858,
+          "peakToPeak": 5.0205580248707804e-08,
+          "driftPerSecond": -7.239025085844583e-11
+        },
+        "Psi_est": {
+          "mean": 0.10255635640458441,
+          "min": 0.10255532829604919,
+          "max": 0.10255728676823593,
+          "peakToPeak": 1.9584721867443866e-06,
+          "driftPerSecond": 3.911902917579578e-06
+        },
+        "Lq_est": {
+          "mean": 0.000305429165338115,
+          "min": 0.0003054291293903744,
+          "max": 0.0003054292007614577,
+          "peakToPeak": 7.137108330550201e-11,
+          "driftPerSecond": -7.934298585632045e-13
+        }
+      }
+    },
+    {
+      "start": 10.05,
+      "endExclusive": 12.0,
+      "qRequest": -63.0,
+      "tailStart": 11.5,
+      "tailSamples": 6000,
+      "fieldWeakeningActiveInTail": false,
+      "stationaryExpectedId": 0.0,
+      "meanIdMinusStationaryExpected": 4.1488562975766233e-08,
+      "maxDErrorTail": 0.0001675662377866871,
+      "maxQErrorTail": 0.0003604786821824746,
+      "maxQRequestClippingTail": 0.0,
+      "trackingRecovery1AAfterRamp": 0.0,
+      "fwRecoveryHalfVoltAfterRamp": null,
+      "tail": {
+        "Id": {
+          "mean": 4.1488562975766233e-08,
+          "min": -0.00015026546393670515,
+          "max": 0.0001675662377866871,
+          "peakToPeak": 0.00031783170172339226,
+          "driftPerSecond": -4.855898839734301e-07
+        },
+        "Iq": {
+          "mean": -62.999999836901495,
+          "min": -63.00016669214651,
+          "max": -62.99963952131782,
+          "peakToPeak": 0.0005271708286898047,
+          "driftPerSecond": -7.944902715327775e-07
+        },
+        "Idref": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "Iqref": {
+          "mean": -63.0,
+          "min": -63.0,
+          "max": -63.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "Vabs_f": {
+          "mean": 170.9430898729599,
+          "min": 170.94294621920164,
+          "max": 170.94318864287905,
+          "peakToPeak": 0.0002424236774061228,
+          "driftPerSecond": 3.310883365785913e-07
+        },
+        "Vmag": {
+          "mean": 170.94308990679917,
+          "min": 170.94239913039044,
+          "max": 170.94343385090883,
+          "peakToPeak": 0.0010347205183904862,
+          "driftPerSecond": 1.4948066654087944e-06
+        },
+        "fwerr_V": {
+          "mean": -70.38932264830372,
+          "min": -70.38946630206195,
+          "max": -70.38922387838454,
+          "peakToPeak": 0.0002424236774061228,
+          "driftPerSecond": 3.310883365785914e-07
+        },
+        "FF_A": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "trim_A": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "integrator_fw": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "net_d_flux": {
+          "mean": 0.10240000001286147,
+          "min": 0.10239995341770619,
+          "max": 0.10240005194553371,
+          "peakToPeak": 9.852782752173272e-08,
+          "driftPerSecond": -1.5053286406414607e-10
+        },
+        "steadySensitivity": {
+          "mean": 0.506312184188201,
+          "min": 0.50631214867854,
+          "max": 0.5063122642827672,
+          "peakToPeak": 1.1560422719103514e-07,
+          "driftPerSecond": -1.9095312312849671e-10
+        },
+        "Psi_est": {
+          "mean": 0.10255992414548548,
+          "min": 0.1025594960028708,
+          "max": 0.10256031159804578,
+          "peakToPeak": 8.155951749799772e-07,
+          "driftPerSecond": 1.6291538167533187e-06
+        },
+        "Lq_est": {
+          "mean": 0.0003054515300952382,
+          "min": 0.0003054514957298039,
+          "max": 0.00030545156397536086,
+          "peakToPeak": 6.824555693783416e-11,
+          "driftPerSecond": 7.030803350899027e-14
+        }
+      }
+    },
+    {
+      "start": 12.05,
+      "endExclusive": 14.0,
+      "qRequest": -42.0,
+      "tailStart": 13.5,
+      "tailSamples": 6000,
+      "fieldWeakeningActiveInTail": false,
+      "stationaryExpectedId": 0.0,
+      "meanIdMinusStationaryExpected": -2.0888475271556497e-08,
+      "maxDErrorTail": 0.000126865266466325,
+      "maxQErrorTail": 0.0002784195700300529,
+      "maxQRequestClippingTail": 0.0,
+      "trackingRecovery1AAfterRamp": 0.0,
+      "fwRecoveryHalfVoltAfterRamp": null,
+      "tail": {
+        "Id": {
+          "mean": -2.0888475271556497e-08,
+          "min": -0.00011301293466559059,
+          "max": 0.000126865266466325,
+          "peakToPeak": 0.0002398782011319156,
+          "driftPerSecond": -2.1615593482920737e-07
+        },
+        "Iq": {
+          "mean": -42.00000001704886,
+          "min": -42.000105527799235,
+          "max": -41.99972158042997,
+          "peakToPeak": 0.00038394736926505857,
+          "driftPerSecond": -3.8533667137269373e-07
+        },
+        "Idref": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "Iqref": {
+          "mean": -42.0,
+          "min": -42.0,
+          "max": -42.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "Vabs_f": {
+          "mean": 169.713831913652,
+          "min": 169.71369600015055,
+          "max": 169.7139261289809,
+          "peakToPeak": 0.0002301288303385718,
+          "driftPerSecond": 6.912045568522521e-07
+        },
+        "Vmag": {
+          "mean": 169.71383215311954,
+          "min": 169.7132942416998,
+          "max": 169.7140618832847,
+          "peakToPeak": 0.0007676415849005025,
+          "driftPerSecond": 6.895254143846788e-07
+        },
+        "fwerr_V": {
+          "mean": -71.61858060761156,
+          "min": -71.61871652111304,
+          "max": -71.6184863922827,
+          "peakToPeak": 0.0002301288303385718,
+          "driftPerSecond": 6.912045568522528e-07
+        },
+        "FF_A": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "trim_A": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "integrator_fw": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "net_d_flux": {
+          "mean": 0.10239999999352459,
+          "min": 0.10239996496599026,
+          "max": 0.1024000393282326,
+          "peakToPeak": 7.43622423499124e-08,
+          "driftPerSecond": -6.700833981287415e-11
+        },
+        "steadySensitivity": {
+          "mean": 0.5099996786944377,
+          "min": 0.5099996650232668,
+          "max": 0.5099997152282267,
+          "peakToPeak": 5.0204959967103946e-08,
+          "driftPerSecond": -5.2633560594512074e-11
+        },
+        "Psi_est": {
+          "mean": 0.10256281958386468,
+          "min": 0.10256280913677782,
+          "max": 0.10256282903248325,
+          "peakToPeak": 1.989570543037278e-08,
+          "driftPerSecond": 3.9702795007368074e-08
+        },
+        "Lq_est": {
+          "mean": 0.0003054291652253448,
+          "min": 0.00030542912927571195,
+          "max": 0.00030542920073624774,
+          "peakToPeak": 7.146053578521369e-11,
+          "driftPerSecond": -1.686961010581907e-13
+        }
+      }
+    },
+    {
+      "start": 14.1,
+      "endExclusive": 16.0,
+      "qRequest": 42.0,
+      "tailStart": 15.5,
+      "tailSamples": 6000,
+      "fieldWeakeningActiveInTail": false,
+      "stationaryExpectedId": 0.0,
+      "meanIdMinusStationaryExpected": 6.037523683758032e-08,
+      "maxDErrorTail": 0.0011727016003897361,
+      "maxQErrorTail": 0.0006643806761772453,
+      "maxQRequestClippingTail": 0.0,
+      "trackingRecovery1AAfterRamp": 0.0,
+      "fwRecoveryHalfVoltAfterRamp": null,
+      "tail": {
+        "Id": {
+          "mean": 6.037523683758032e-08,
+          "min": -0.0011727016003897361,
+          "max": 0.0008505349324714473,
+          "peakToPeak": 0.0020232365328611834,
+          "driftPerSecond": 2.037005389904812e-06
+        },
+        "Iq": {
+          "mean": 41.999999769716396,
+          "min": 41.999807635313914,
+          "max": 42.00066438067618,
+          "peakToPeak": 0.0008567453622632115,
+          "driftPerSecond": -4.2366816365668674e-07
+        },
+        "Idref": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "Iqref": {
+          "mean": 42.0,
+          "min": 42.0,
+          "max": 42.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "Vabs_f": {
+          "mean": 171.38351457823808,
+          "min": 171.38325571423746,
+          "max": 171.38363351339,
+          "peakToPeak": 0.0003777991525453217,
+          "driftPerSecond": 1.8020179274333793e-06
+        },
+        "Vmag": {
+          "mean": 171.3835149682814,
+          "min": 171.38238549083897,
+          "max": 171.38389274207938,
+          "peakToPeak": 0.0015072512404117333,
+          "driftPerSecond": 1.5955207655800904e-06
+        },
+        "fwerr_V": {
+          "mean": -69.9488979430255,
+          "min": -69.94915680702613,
+          "max": -69.94877900787358,
+          "peakToPeak": 0.0003777991525453217,
+          "driftPerSecond": 1.8020179274333789e-06
+        },
+        "FF_A": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "trim_A": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "integrator_fw": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "net_d_flux": {
+          "mean": 0.10240000001871634,
+          "min": 0.10239963646250388,
+          "max": 0.10240026366582908,
+          "peakToPeak": 6.272033251930598e-07,
+          "driftPerSecond": 6.314716709910147e-10
+        },
+        "steadySensitivity": {
+          "mean": 0.5051121181858168,
+          "min": 0.5051119689993001,
+          "max": 0.5051121668017217,
+          "peakToPeak": 1.9780242155320593e-07,
+          "driftPerSecond": 1.842296891861812e-10
+        },
+        "Psi_est": {
+          "mean": 0.1025668749268364,
+          "min": 0.10256644126388907,
+          "max": 0.10256735415009209,
+          "peakToPeak": 9.128862030194362e-07,
+          "driftPerSecond": -1.8235020181571637e-06
+        },
+        "Lq_est": {
+          "mean": 0.0003055603667065183,
+          "min": 0.00030555984829824914,
+          "max": 0.00030556070006509305,
+          "peakToPeak": 8.51766843905713e-10,
+          "driftPerSecond": 1.2612333010210625e-11
+        }
+      }
+    },
+    {
+      "start": 16.1,
+      "endExclusive": 20.0,
+      "qRequest": 0.0,
+      "tailStart": 19.5,
+      "tailSamples": 6000,
+      "fieldWeakeningActiveInTail": false,
+      "stationaryExpectedId": 0.0,
+      "meanIdMinusStationaryExpected": 7.141843604375819e-07,
+      "maxDErrorTail": 0.002815200729928436,
+      "maxQErrorTail": 0.00028801751369668713,
+      "maxQRequestClippingTail": 0.0,
+      "trackingRecovery1AAfterRamp": 0.0,
+      "fwRecoveryHalfVoltAfterRamp": null,
+      "tail": {
+        "Id": {
+          "mean": 7.141843604375819e-07,
+          "min": -0.002815200729928436,
+          "max": 0.0007809026452257261,
+          "peakToPeak": 0.0035961033751541623,
+          "driftPerSecond": 1.0385351139632206e-05
+        },
+        "Iq": {
+          "mean": -1.8087476436325506e-07,
+          "min": -0.00028801751369668713,
+          "max": 0.0002165432330496792,
+          "peakToPeak": 0.0005045607467463664,
+          "driftPerSecond": 1.5741456013575572e-06
+        },
+        "Idref": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "Iqref": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "Vabs_f": {
+          "mean": 169.22951794863542,
+          "min": 169.2292298453997,
+          "max": 169.22965514985867,
+          "peakToPeak": 0.00042530445898592006,
+          "driftPerSecond": -3.86308014527077e-07
+        },
+        "Vmag": {
+          "mean": 169.2295180671459,
+          "min": 169.22824503421495,
+          "max": 169.2301260169681,
+          "peakToPeak": 0.0018809827531356405,
+          "driftPerSecond": -4.673075598414696e-07
+        },
+        "fwerr_V": {
+          "mean": -72.10289457262817,
+          "min": -72.1031826758639,
+          "max": -72.10275737140492,
+          "peakToPeak": 0.00042530445898592006,
+          "driftPerSecond": -3.86308014527077e-07
+        },
+        "FF_A": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "trim_A": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "integrator_fw": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "net_d_flux": {
+          "mean": 0.10240000022139717,
+          "min": 0.10239912728777373,
+          "max": 0.10240024207982003,
+          "peakToPeak": 1.1147920463000505e-06,
+          "driftPerSecond": 3.2194588527458538e-09
+        },
+        "steadySensitivity": {
+          "mean": 0.51150000001244,
+          "min": 0.5114999880630119,
+          "max": 0.5115000175257438,
+          "peakToPeak": 2.946273192083737e-08,
+          "driftPerSecond": -6.918517264825102e-11
+        },
+        "Psi_est": {
+          "mean": 0.10256315893560769,
+          "min": 0.10256312975093157,
+          "max": 0.10256318526872711,
+          "peakToPeak": 5.551779554135994e-08,
+          "driftPerSecond": 1.1058185521749389e-07
+        },
+        "Lq_est": {
+          "mean": 3.075911859316457e-05,
+          "min": 3.068780194895399e-05,
+          "max": 3.085680361951877e-05,
+          "peakToPeak": 1.6900167056477353e-07,
+          "driftPerSecond": 4.664016700577223e-08
+        }
+      }
+    },
+    {
+      "start": 20.1,
+      "endExclusive": 25.0,
+      "qRequest": 42.0,
+      "tailStart": 24.5,
+      "tailSamples": 6000,
+      "fieldWeakeningActiveInTail": false,
+      "stationaryExpectedId": 0.0,
+      "meanIdMinusStationaryExpected": -1.6720902034039998e-07,
+      "maxDErrorTail": 0.0011741660343851379,
+      "maxQErrorTail": 0.0005923158446492494,
+      "maxQRequestClippingTail": 0.0,
+      "trackingRecovery1AAfterRamp": 0.0,
+      "fwRecoveryHalfVoltAfterRamp": null,
+      "tail": {
+        "Id": {
+          "mean": -1.6720902034039998e-07,
+          "min": -0.0011741660343851379,
+          "max": 0.00094012016126932,
+          "peakToPeak": 0.002114286195654458,
+          "driftPerSecond": 4.272417533980005e-07
+        },
+        "Iq": {
+          "mean": 42.0000001558198,
+          "min": 41.99979709190225,
+          "max": 42.00059231584465,
+          "peakToPeak": 0.0007952239423971719,
+          "driftPerSecond": -5.501686261839659e-07
+        },
+        "Idref": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "Iqref": {
+          "mean": 42.0,
+          "min": 42.0,
+          "max": 42.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "Vabs_f": {
+          "mean": 171.3835148924009,
+          "min": 171.3832237255872,
+          "max": 171.38363636122762,
+          "peakToPeak": 0.00041263564042992584,
+          "driftPerSecond": 1.1578137700474736e-06
+        },
+        "Vmag": {
+          "mean": 171.38351450889368,
+          "min": 171.3824178535192,
+          "max": 171.38390610380293,
+          "peakToPeak": 0.0014882502837281208,
+          "driftPerSecond": 5.992502940043712e-07
+        },
+        "fwerr_V": {
+          "mean": -69.9488976288627,
+          "min": -69.9491887956764,
+          "max": -69.94877616003598,
+          "peakToPeak": 0.00041263564042992584,
+          "driftPerSecond": 1.1578137700474738e-06
+        },
+        "FF_A": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "trim_A": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "integrator_fw": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "peakToPeak": 0.0,
+          "driftPerSecond": 0.0
+        },
+        "net_d_flux": {
+          "mean": 0.1023999999481652,
+          "min": 0.10239963600852935,
+          "max": 0.10240029143725,
+          "peakToPeak": 6.554287206583798e-07,
+          "driftPerSecond": 1.3244494289815812e-10
+        },
+        "steadySensitivity": {
+          "mean": 0.5051121180835466,
+          "min": 0.505111986876422,
+          "max": 0.5051121695243617,
+          "peakToPeak": 1.8264793966160653e-07,
+          "driftPerSecond": 1.498752952153518e-10
+        },
+        "Psi_est": {
+          "mean": 0.10256407374842166,
+          "min": 0.10256403923011302,
+          "max": 0.102564111900688,
+          "peakToPeak": 7.26705749742873e-08,
+          "driftPerSecond": -1.4493701742219159e-07
+        },
+        "Lq_est": {
+          "mean": 0.00030556035084511345,
+          "min": 0.0003055596929125294,
+          "max": 0.0003055606136388737,
+          "peakToPeak": 9.207263442878415e-10,
+          "driftPerSecond": 2.4026971384816754e-11
+        }
+      }
+    }
+  ],
+  "maxDErrorDuringSpeedPlateau": 0.020056068391060222,
+  "maxQErrorDuringSpeedPlateau": 0.14924208280162077,
+  "maxTailDError": 0.002815200729928436,
+  "maxTailQError": 0.0007317727989288869,
+  "maxTailIdPeakToPeak": 0.0035961033751541623,
+  "maxTailIqPeakToPeak": 0.000937016242488653,
+  "qVoltageSaturation": {
+    "totalDuration": 0,
+    "longestDuration": 0,
+    "count": 0,
+    "over20ms": []
+  },
+  "qCommandClipping": {
+    "totalDuration": 0,
+    "longestDuration": 0,
+    "count": 0,
+    "over20ms": []
+  },
+  "qCommandClippingAfter50ms": {
+    "totalDuration": 0,
+    "longestDuration": 0,
+    "count": 0,
+    "over20ms": []
+  },
+  "negativeNetDFlux": {
+    "totalDuration": 0,
+    "longestDuration": 0,
+    "count": 0,
+    "over20ms": []
+  },
+  "negativeSteadySensitivityAfterRamp": {
+    "totalDuration": 0,
+    "longestDuration": 0,
+    "count": 0,
+    "over20ms": []
+  },
+  "maxRequestedVoltage": 173.54804286951446,
+  "maxAppliedVoltage": 173.54804286951446,
+  "unusedEstimatorNote": "Both estimators compute, but C uses exact nominal constants. These outputs do not affect this run."
+}

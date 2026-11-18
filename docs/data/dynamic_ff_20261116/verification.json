@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-16",
+  "modelsUnchanged": {
+    "ideal_source_drive_Idff_aug_param_F06qs2_rates.slx": true,
+    "ideal_source_drive_Idff_aug_param_F06_quasistatic.slx": true,
+    "svpwm_inv_ideal_switch_drive.slx": true,
+    "ideal_source_drive_Idff_aug_param_F06.slx": true,
+    "ideal_source_drive_Idff_aug_param_F06qs2.slx": true
+  },
+  "sourceFwTrimMatchesQS2Archive": true,
+  "newSimulinkRuns": 0,
+  "figureVisuallyChecked": true,
+  "temporaryBytes": 414539,
+  "deletionPerformed": false,
+  "checkedDocumentCount": 4,
+  "checkedLocalLinks": 258,
+  "missingLocalLinks": []
+}

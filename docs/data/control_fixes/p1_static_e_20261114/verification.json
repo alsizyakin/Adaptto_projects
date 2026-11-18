@@ -1,0 +1,71 @@
+{
+  "createdUtc": "2026-11-14T20:57:56.500692+00:00",
+  "simulationsCompleted": 4,
+  "referenceSimulationsReused": 4,
+  "simulationsDurationSecondsEach": 25,
+  "fullSignalCountEach": 63,
+  "rawFiles": [
+    {
+      "path": "tmp/control_p1_static_e_20261114/p1_static_150_nom_e/aug_p1_static_150_nom_e.mat",
+      "bytes": 418102700,
+      "sha256": "c9fc6d57257d3f04429f247063cebdb6f150c44fa67311f096f829257c14d4c0"
+    },
+    {
+      "path": "tmp/control_p1_static_e_20261114/p1_static_200_nom_e/aug_p1_static_200_nom_e.mat",
+      "bytes": 424699325,
+      "sha256": "d4de04570168a52700493e4efeabebd9937b5cc6375e3bbe1489e0fc0b2ab3a0"
+    },
+    {
+      "path": "tmp/control_p1_static_e_20261114/p1_static_250_nom_e/aug_p1_static_250_nom_e.mat",
+      "bytes": 435228171,
+      "sha256": "1e39c7893c0fc5f234552112a6f51f98b3abaf8386a58f54d8cec75bd6f922d2"
+    },
+    {
+      "path": "tmp/control_p1_static_e_20261114/p1_static_2900_nom_e/aug_p1_static_2900_nom_e.mat",
+      "bytes": 431956330,
+      "sha256": "3761f3af1e4e0054ff9b06ae0cb6944cc3b7ef32078a653738c02b11e34f3176"
+    }
+  ],
+  "sourceModelSha256": "09bcaf08a08941f3cf4c5e50e3b4bd5d64566815bc79fd19d89eeb48e0639924",
+  "liveModelsAtEnd": {
+    "ideal_source_drive_Idff_aug_param_F06.slx": {
+      "sha256": "09bcaf08a08941f3cf4c5e50e3b4bd5d64566815bc79fd19d89eeb48e0639924",
+      "matchesStart": true
+    },
+    "ideal_source_drive_Idff_aug_param_F06.slx.autosave": {
+      "sha256": "65dad343c05eb399541fc9b1a694d9da9aca5fe6d7cb248909107d73842a7c4b",
+      "matchesStart": true
+    },
+    "svpwm_inv_ideal_switch_drive.slx": {
+      "sha256": "695db464c8fd244950fb829bdf75f9fd5cfc7774dd9632061cc246a353c22f55",
+      "matchesStart": true
+    }
+  },
+  "userModelsModifiedByAssistant": false,
+  "embeddedFunctionsUnchangedPerCase": 11,
+  "resultFiguresVisuallyInspected": 5,
+  "matchedPairsVerified": 4,
+  "estimatedModePlateausAnalyzed": 36,
+  "referenceCAnalysisSourcePreserved": "reference_tools/p1_static_analysis_C.py",
+  "finalChecksPending": false,
+  "releaseAcceptance": false,
+  "cleanupPerformed": false,
+  "verifiedUtc": "2026-11-14T20:59:17.110197+00:00",
+  "checks": {
+    "jsonFilesParsed": 46,
+    "toolHashesMatched": 12,
+    "previousCArtifactHashesMatched": 54,
+    "oldCAnalyzerHashMatched": true,
+    "pythonAstFiles": [
+      "tools/fw_limiter/p1_static_analysis.py",
+      "tools/fw_limiter/p1_static_ce_analysis.py"
+    ],
+    "localLinksChecked": 322,
+    "markdownTablesChecked": 51,
+    "gitDiffCheckPassed": true,
+    "projectTmpIgnored": true,
+    "modelHashesStillMatchStart": true,
+    "numericalConvergenceTestPerformed": false
+  },
+  "visualInspectionNote": "Five C/E figures inspected. Startup near-zero-speed q-budget omitted only from the estimates detail plot (2.05–25 s) so its plateau-scale changes are readable; raw data and overview retained."
+}

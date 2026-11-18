@@ -1,0 +1,80 @@
+{
+  "source": "/home/alexey/Git/Matlab/Adaptto/tmp/control_p1_static_20261114/p1_static_150_nom_c/baseline_source.slx",
+  "sha256": "5a63c77085cabd267ecdd4cfe9ea7af45a328606139ce054be9e03e2fc366196",
+  "parameters": {
+    "Is_max": 420,
+    "FocDiscrTime": 8.3333333333333331E-5,
+    "Ld": 0.00031,
+    "Lq": 0.000305,
+    "Psi": 0.1024,
+    "Rs": 0.02,
+    "PolePairs": 11,
+    "VDC": 440,
+    "mMaxPWM": 0.99,
+    "mMaxCurrent": 0.99,
+    "mFW": 0.95,
+    "deltaLd": 0,
+    "deltaLq": 0,
+    "deltaPsi": 0,
+    "deltaRs": 0
+  },
+  "fwBlock": "fw_trim",
+  "updateMethod": "Discrete",
+  "sampleTimeExpression": "FocDiscrTime",
+  "configuredFunctionSampleTime": 8.3333333333333331E-5,
+  "subsystemSampleTimeExpression": "-1",
+  "subsystemSampleTime": -1,
+  "directFeedthrough": true,
+  "legacyPIDCommented": "absent",
+  "idReferenceDelay": 4.1666666666666665E-5,
+  "timeDataScope": "Parameter",
+  "timeDataTunable": true,
+  "codeMatchesReferenceIgnoringComments": true,
+  "ffConnectionsConsistent": true,
+  "finalSumFFSource": "From58",
+  "projectionFFSource": "From58",
+  "inputs": {
+    "psi_ff": {
+      "block": "From58",
+      "port": 1
+    },
+    "eU": {
+      "block": "Sum11",
+      "port": 1
+    },
+    "Ufw": {
+      "block": "From65",
+      "port": 1
+    },
+    "psi_min": {
+      "block": "Max1",
+      "port": 1
+    },
+    "psi_max": {
+      "block": "Constant16",
+      "port": 1,
+      "value": 0
+    },
+    "Kpsi": {
+      "block": "Constant17",
+      "port": 1,
+      "value": 2.5
+    }
+  },
+  "dLimitGain": 0.98,
+  "qBudgetGain": 0.95,
+  "speedProfile": {
+    "block": "1-D Lookup Table5",
+    "time": [
+      0,
+      2,
+      25
+    ],
+    "speed": [
+      0,
+      150,
+      150
+    ]
+  },
+  "stopTime": 25
+}

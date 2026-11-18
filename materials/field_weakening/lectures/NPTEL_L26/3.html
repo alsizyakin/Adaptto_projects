@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+
+<!-- paulirish.com/2008/conditional-stylesheets-vs-css-hacks-answer-neither/ -->
+<!--[if lt IE 7]> <html class="no-js lt-ie9 lt-ie8 lt-ie7" lang="en"> <![endif]-->
+<!--[if IE 7]>    <html class="no-js lt-ie9 lt-ie8" lang="en"> <![endif]-->
+<!--[if IE 8]>    <html class="no-js lt-ie9" lang="en"> <![endif]-->
+<!-- Consider adding a manifest.appcache: h5bp.com/d/Offline -->
+<!--[if gt IE 8]><!--> <html class="no-js" lang="en"> <!--<![endif]-->
+<head><meta charset="utf-8"/>
+
+<!-- Use the .htaccess and remove these lines to avoid edge case issues.
+       More info: h5bp.com/i/378 -->
+<meta content="IE=edge,chrome=1" http-equiv="X-UA-Compatible"/>
+<title></title>
+<meta content="C-N Bond, Substitution, Acylation, Peptide, Amino Acid" name="keywords"/>
+<!-- Mobile viewport optimized: h5bp.com/viewport -->
+<meta content="width=device-width" name="viewport">
+<!-- Place favicon.ico and apple-touch-icon.png in the root directory: mathiasbynens.be/notes/touch-icons -->
+<link href="../../css/style.css" rel="stylesheet" type="text/css"/>
+<!-- More ideas for your <head> here: h5bp.com/d/head-Tips -->
+<!-- All JavaScript at the bottom, except this Modernizr build.
+       Modernizr enables HTML5 elements & feature detects for optimal performance.
+       Create your own custom Modernizr build: www.modernizr.com/download/ -->
+<style type="text/css">
+<!--
+.style1 {
+	font-family: "Times New Roman", Times, serif;
+	font-style: italic;
+}
+-->
+</style>
+</meta></head>
+<body>
+<!-- Prompt IE 6 users to install Chrome Frame. Remove this if you support IE 6.
+       chromium.org/developers/how-tos/chrome-frame-getting-started -->
+<!--[if lt IE 7]><p class=chromeframe>Your browser is <em>ancient!</em> <a href="http://browsehappy.com/">Upgrade to a different browser</a> or <a href="http://www.google.com/chromeframe/?redirect=true">install Google Chrome Frame</a> to experience this site.</p><![endif]-->
+<header>
+<p id="top">Module 7 : Permanent Magnet Machines for Hybrid and Electric Vehicles </p>
+<p id="second">Lecture 26 : Flux Weakening Control of PM machines</p>
+</header><nav>
+<ul id="pagin">
+<li><a href="1.html">1</a></li>
+<li><a href="2.html">2</a></li>
+<li><a class="current" href="3.html">3</a></li>
+<li><a href="4.html">4</a></li>
+<li><a href="5.html">5</a></li>
+</ul>
+<br/>
+</nav>
+<div id="main">
+<p><strong>The  Implementation of Flux Weakening</strong><br/>
+An implementation of the flux weakening control strategy is shown in <strong>Figure 1 </strong>. From <strong>Figure 1 </strong> it can be seen that there are two distinct blocks namely: </p>
+<ol type="i">
+<li> Constant torque mode controller </li>
+<li> Flux weakening controller </li>
+</ol>
+<p>The working of the control strategy is as follows:</p>
+<ol>
+<li>Based  on the error between the reference speed (<span class="style1">ω<sup>*</sup><sub>m</sub></span>) and the measured speed (<span class="style1">ω<sub>rn</sub></span>), the required torque<span class="style1"> T<sub>ereq</sub> </span>is calculated in the <strong><em>Speed Controller</em></strong>.</li>
+<li>As  long as the measured speed of the motor is less than the <strong><em>base speed</em></strong> (<span class="style1">ω<sub>base</sub></span>), the <strong><em>Constant Torque Mode Controller </em></strong>operates.  Once the measured speed exceeds the base speed, the <strong><em>Flux Weakening Controller </em></strong>comes  into action.</li>
+<li>The  output of the two controllers explained in <strong><em>step ii</em></strong> is the required magnitude of  the stator current (<span class="style1">I<sup>*</sup><sub>mn</sub></span>) and the load angle (<span class="style1">δ<sup>*</sup></span>). </li>
+<li>Having  known the values of <span class="style1">I<sup>*</sup><sub>mn</sub> </span>and <span class="style1">δ<sup>*</sup></span>, the <span class="style1">q</span> and<span class="style1"> d</span> axis currents<img alt="" height="27" src="images/28.JPG" width="61"/> are calculated using <strong><em>equation 2</em></strong><em> in <strong>Lecture 25</strong></em>. From the  calculated values of <img alt="" height="25" src="images/29.JPG" width="74"/> the values of three  phase currents <img alt="" height="25" src="images/30.JPG" width="84"/> are calculated using <strong>equation  12</strong> or <strong>13</strong>. These thee phase  currents are in turn multiplied by base value of the current (<span class="style1">I<sub>b</sub></span>) and  the required values of the currents <img alt="" height="27" src="images/31.JPG" width="73"/> are obtained. All these calculations are done in the <strong><em>Transformation  Block</em></strong>.</li>
+<li>The  error between <img alt="" height="26" src="images/32.JPG" width="57"/>and the measured three phase currents <img alt="" height="24" src="images/33.JPG" width="69"/> is then fed to the <strong><em>DC-AC Controller</em></strong> and the switching  logics for the gates are calculated using PWM technique (refer <strong><em>Lecture  16</em></strong>).</li>
+<li>      These switching logic are fed to the DC-AC  converter and this produced the required voltage to motor.
+      </li>
+</ol>
+<div align="center"><img height="371" src="images/33.png" width="612"/></div>
+<p>The  detailed explanation of the <strong><em>Constant Torque Mode Controller</em></strong> and <strong><em>Flux  Weakening Controller</em></strong> are given in the subsequent sections.<strong></strong></p>
+<p><strong><em>The  Constant Torque Mode Controller</em></strong><br/>
+  In this block the <strong>Optimum  torque per ampere control</strong> (refer <strong><em>Lecture 25</em></strong>) is implemented. Here,  based on <span class="style1">T<sub>ereq</sub> </span>the values of <span class="style1">I<sup>*</sup><sub>mn</sub></span> and <span class="style1">δ<sup>*</sup></span> are calculated. This is done by using curve fitting the  characteristics for online computation or programming it in the memory of the  microcontroller. To understand this consider the PM machine whose parameters  are given in <strong>Table I</strong>. For this machine the Torque (<span class="style1">T<sub>e</sub></span>) versus <span class="style1">I<sub>mn</sub></span> and<span class="style1"> δ</span> characteristics are calculated using <strong><em>equation 3a </em></strong>and <strong><em>equation  32</em></strong> given in <strong><em>Lecture 26</em></strong> and in <strong>Figure  2</strong>.The characteristics curves are approximated by third order polynomial and  are written as</p>
+<table border="0" width="100%">
+<tr>
+<td width="93%"><p><img alt="" height="56" src="images/34.png" width="265"/></p></td>
+<td width="7%"><p>(17)</p></td>
+</tr>
+</table>
+<p>The <strong>equations 17</strong>and <strong>18</strong> are implemented  in form of look-up table in the microcontrollers and their implementation is  shown <strong>Figure 3</strong>.</p>
+<div align="center"><img alt="" height="338" src="images/35.png" width="567"/></div>
+</div>
+<footer>
+<nav>
+<ul id="pagin">
+<li><a href="1.html">1</a></li>
+<li><a href="2.html">2</a></li>
+<li><a class="current" href="3.html">3</a></li>
+<li><a href="4.html">4</a></li>
+<li><a href="5.html">5</a></li>
+</ul>
+</nav>
+</footer>
+<!-- JavaScript at the bottom for fast page loading -->
+<!-- Grab Google CDN's jQuery, with a protocol relative URL; fall back to local if offline -->
+<!-- end scripts -->
+<!-- Asynchronous Google Analytics snippet. Change UA-XXXXX-X to be your site's ID.
+       mathiasbynens.be/notes/async-analytics-snippet -->
+</body>
+</html>

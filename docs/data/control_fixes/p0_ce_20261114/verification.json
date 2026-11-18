@@ -1,0 +1,79 @@
+{
+  "verifiedUtc": "2026-11-14T19:24:43.634523+00:00",
+  "rootModelsUnchangedDuringThisTask": {
+    "ideal_source_drive_Idff_aug_param_F06.slx": "09bcaf08a08941f3cf4c5e50e3b4bd5d64566815bc79fd19d89eeb48e0639924",
+    "svpwm_inv_ideal_switch_drive.slx": "695db464c8fd244950fb829bdf75f9fd5cfc7774dd9632061cc246a353c22f55"
+  },
+  "workingModelLogicEdited": false,
+  "dynamicCasesCompleted": 6,
+  "dynamicCasesPassedDiagnosticCriteria": 3,
+  "rawLogs": [
+    {
+      "case": "e_sg2900_hold_nom",
+      "path": "tmp/control_p0_ce_20261114/e_sg2900_hold_nom/aug_e_sg2900_hold_nom.mat",
+      "bytes": 436234537,
+      "sha256": "6daf887746e331191b750ea7250d431b551bc63e756fe5a2714fd40a6d73ce4e",
+      "completedSeconds": 25,
+      "signalCount": 63
+    },
+    {
+      "case": "e_sg2900_hold_user",
+      "path": "tmp/control_p0_ce_20261114/e_sg2900_hold_user/aug_e_sg2900_hold_user.mat",
+      "bytes": 430374072,
+      "sha256": "c00ccbea41234e7b5db99bf29b02c271fdfd803519cb4ca123631ca946cb6e6b",
+      "completedSeconds": 25,
+      "signalCount": 63
+    },
+    {
+      "case": "c_sg2900_hold_nom",
+      "path": "tmp/control_p0_ce_20261114/c_sg2900_hold_nom/aug_c_sg2900_hold_nom.mat",
+      "bytes": 421534104,
+      "sha256": "4b6314983981e9be8d0a116dea802cfee131eb1ee44340574c1920ff2d479ac2",
+      "completedSeconds": 25,
+      "signalCount": 63
+    },
+    {
+      "case": "c_sg2900_hold_user",
+      "path": "tmp/control_p0_ce_20261114/c_sg2900_hold_user/aug_c_sg2900_hold_user.mat",
+      "bytes": 421379087,
+      "sha256": "904d0f072d325f3765d2a6318caa169e9f60027be1984d04313fadce52938b83",
+      "completedSeconds": 25,
+      "signalCount": 63
+    },
+    {
+      "case": "e_saved_user",
+      "path": "tmp/control_p0_ce_20261114/e_saved_user/aug_e_saved_user.mat",
+      "bytes": 471896648,
+      "sha256": "81a59e88390b6f6898501fb6e6ef893fe6724ded1b0fda90007f775f0d4fc4a5",
+      "completedSeconds": 25,
+      "signalCount": 63
+    },
+    {
+      "case": "c_saved_user",
+      "path": "tmp/control_p0_ce_20261114/c_saved_user/aug_c_saved_user.mat",
+      "bytes": 456371242,
+      "sha256": "1ec1003fbb5e50d82a71784ba0c1d4ae01d240f102633c43bb6111b2abdd15b6",
+      "completedSeconds": 25,
+      "signalCount": 63
+    }
+  ],
+  "newRawLogBytes": 2637789690,
+  "selectedParametersVerifiedAllCases": true,
+  "embeddedControlCodeUnchangedAllCases": true,
+  "agreedFluxBoundaryVerifiedAllCases": true,
+  "figureCount": 6,
+  "figuresVisuallyInspected": true,
+  "finalDocumentationChecksPending": false,
+  "p0_1Closed": true,
+  "p0_2Closed": false,
+  "releaseAccepted": false,
+  "deletionsDuringThisTask": false,
+  "figureReview": "All six comparison contents reviewed; after margin correction, saved transition and error-hold overview reviewed again. Final comparison files are byte-identical to that revision.",
+  "finalPairedFiguresUnchangedFromReviewedRevision": true,
+  "laterAutosaveScenarioSimulated": false,
+  "laterAutosaveObservation": "autosave_observation.json",
+  "markdownLocalLinksValid": true,
+  "markdownLocalLinksChecked": 292,
+  "pythonSyntaxPassed": true,
+  "gitDiffWhitespaceCheckPassed": true
+}

@@ -11,6 +11,15 @@ R = load(fullfile(d.runs, ['aug_' tag '.mat']));
 A = fwl_assess(R);
 assert(all(isfield(R, R.signalMap(:, 3))));
 assert(A.completed && A.finite && A.coverage && A.fullResolution && A.jointReferenceLog);
+% Check tag observations against the exact two controller input ports.
+for entry={'d','q'}
+    axis=entry{1}; signal=R.(['I' axis 'req']);
+    [st,si]=unique(signal.t,'last');
+    held=interp1(st,signal.y(si),R.Iref_dq.t,'previous');
+    residual=max(abs(held-R.Iref_dq.y(:,1+strcmp(axis,'q'))));
+    assert(residual<1e-9,'f06:referenceObservation','Reference tag/port mismatch.');
+    A.referenceObservationResidual.(axis)=residual;
+end
 assert(strcmp(R.sourceSha256, fwl_sha256(frozen)));
 assert(strcmp(R.modelSha256, fwl_sha256(fullfile(d.runs, ['aug_' tag '.slx']))));
 assert(max(abs(R.Ud.y - R.PI_d_limited.y + R.Ud_decoupling_magnitude.y)) < 1e-9);

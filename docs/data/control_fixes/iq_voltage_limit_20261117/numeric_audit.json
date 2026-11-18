@@ -1,0 +1,203 @@
+{
+  "parameters": {
+    "Rs": 0.02,
+    "Ld": 0.00031,
+    "Lq": 0.000305,
+    "Psi": 0.1024,
+    "PolePairs": 11,
+    "UFW": 241.3324125212636
+  },
+  "cases": [
+    {
+      "wm": 240,
+      "we": 2640,
+      "ideal_qbound": 299.7173528580025,
+      "ellipse_center_id": -330.12219558962204,
+      "ellipse_center_iq": -8.19975647266821,
+      "max_q_fullRs": 291.4252073188955,
+      "id_at_maxq": -330.2402253135824,
+      "ud_at_maxq": -241.26038143944626,
+      "uq_at_maxq": 5.895903749742089,
+      "I_at_maxq": 440.43984592226315,
+      "slices": [
+        {
+          "name": "id_zero",
+          "id": 0,
+          "a": 0.6487470399999998,
+          "b": 5.406720000000001,
+          "c": 14840.219562666665,
+          "discriminant": -9598.31589307169,
+          "iq_interval": null,
+          "R0_iq_max": null,
+          "U_at_simple_qbound": 366.87844586192836,
+          "Ud_at_simple_qbound": -241.33241252126362,
+          "Uq_at_simple_qbound": 276.33034705716005,
+          "minimum_voltage_over_iq": 270.25264619130115,
+          "iq_at_minimum_voltage": -8.334095828784054
+        },
+        {
+          "name": "id_minus_Ich",
+          "id": -330.3225806451613,
+          "a": 0.6487470399999998,
+          "b": 5.319514838709678,
+          "c": -58197.68813041971,
+          "discriminant": 37783.875147572166,
+          "iq_interval": [
+            -307.82454548348363,
+            291.42519562684413
+          ],
+          "R0_iq_max": 299.7173528580025,
+          "U_at_simple_qbound": 248.0113153563412,
+          "Ud_at_simple_qbound": -247.93886413416683,
+          "Uq_at_simple_qbound": 5.994347057160087,
+          "root_voltage_residuals": [
+            -2.842170943040401e-14,
+            2.842170943040401e-14
+          ]
+        },
+        {
+          "name": "id_minus_420",
+          "id": -420,
+          "a": 0.6487470399999998,
+          "b": 5.29584,
+          "c": -52784.387669333344,
+          "discriminant": 34271.7611799981,
+          "iq_interval": [
+            -293.52300155180285,
+            277.1966380434622
+          ],
+          "R0_iq_max": 285.52165833234113,
+          "U_at_simple_qbound": 258.6672021843784,
+          "Ud_at_simple_qbound": -249.73241252126363,
+          "Uq_at_simple_qbound": -67.39765294283995,
+          "root_voltage_residuals": [
+            2.842170943040401e-14,
+            5.684341886080802e-14
+          ]
+        },
+        {
+          "name": "id_at_global_qmax",
+          "id": -330.2402253135824,
+          "a": 0.6487470399999998,
+          "b": 5.319536580517215,
+          "c": -58197.70534806074,
+          "discriminant": 37783.88654877803,
+          "iq_interval": [
+            -307.82462420260794,
+            291.4252073188955
+          ],
+          "R0_iq_max": 299.71734116932777,
+          "U_at_simple_qbound": 248.0113069195344,
+          "Ud_at_simple_qbound": -247.93721702753527,
+          "Uq_at_simple_qbound": 6.061746660524218,
+          "root_voltage_residuals": [
+            5.684341886080802e-14,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "wm": 832,
+      "we": 9152,
+      "ideal_qbound": 86.45692870903918,
+      "ellipse_center_id": -330.3058973142922,
+      "ellipse_center_iq": -2.3666305837605486,
+      "max_q_fullRs": 84.08807957951294,
+      "id_at_maxq": -330.3157267294568,
+      "ud_at_maxq": -241.3264163496583,
+      "uq_at_maxq": 1.7012069729137882,
+      "I_at_maxq": 340.8508243384189,
+      "slices": [
+        {
+          "name": "id_zero",
+          "id": 0,
+          "a": 7.7920906496,
+          "b": 18.743296,
+          "c": 820036.5290257067,
+          "discriminant": -6389447.6590067055,
+          "iq_interval": null,
+          "R0_iq_max": null,
+          "U_at_simple_qbound": 969.4138235163922,
+          "Ud_at_simple_qbound": -241.3324125212636,
+          "Uq_at_simple_qbound": 938.8939385741808,
+          "minimum_voltage_over_iq": 937.1407454331429,
+          "iq_at_minimum_voltage": -2.4054258148244427
+        },
+        {
+          "name": "id_minus_Ich",
+          "id": -330.3225806451613,
+          "a": 7.7920906496,
+          "b": 18.44098477419355,
+          "c": -58197.68813041971,
+          "discriminant": 453821.7314288224,
+          "iq_interval": [
+            -88.82133654737757,
+            84.08807929885205
+          ],
+          "R0_iq_max": 86.45692870903918,
+          "U_at_simple_qbound": 247.94489361216847,
+          "Ud_at_simple_qbound": -247.9388641341668,
+          "Uq_at_simple_qbound": 1.7291385741809107,
+          "root_voltage_residuals": [
+            -2.842170943040401e-14,
+            -2.842170943040401e-14
+          ]
+        },
+        {
+          "name": "id_minus_420",
+          "id": -420,
+          "a": 7.7920906496,
+          "b": 18.358912,
+          "c": 6561.612602026682,
+          "discriminant": -50791.630552725896,
+          "iq_interval": null,
+          "R0_iq_max": null,
+          "U_at_simple_qbound": 355.2770460933568,
+          "Ud_at_simple_qbound": -249.7324125212636,
+          "Uq_at_simple_qbound": -252.69646142581928,
+          "minimum_voltage_over_iq": 254.47925373206462,
+          "iq_at_minimum_voltage": -2.356095793231363
+        },
+        {
+          "name": "id_at_global_qmax",
+          "id": -330.3157267294568,
+          "a": 7.7920906496,
+          "b": 18.4409910468972,
+          "c": -58197.68956348056,
+          "discriminant": 453821.74282671214,
+          "iq_interval": [
+            -88.82133843805659,
+            84.08807957951292
+          ],
+          "R0_iq_max": 86.45692842838504,
+          "U_at_simple_qbound": 247.9448929095457,
+          "Ud_at_simple_qbound": -247.93872705585272,
+          "Uq_at_simple_qbound": 1.7485839555043903,
+          "root_voltage_residuals": [
+            0.0,
+            -2.842170943040401e-14
+          ]
+        }
+      ]
+    }
+  ],
+  "nonzero_only_slice_example": {
+    "wm": 832,
+    "leftmost_id": -415.3662465279161,
+    "id": -415.3652465279161,
+    "iq_interval": [
+      -2.7758570706251784,
+      -1.9374232419749593
+    ],
+    "U_at_iq0": 241.4192189425005,
+    "note": "Only negative iq feasible in this fixed-id slice; zero is outside ellipse. This is geometric illustration, not a simulated operating point."
+  },
+  "verification": {
+    "full_voltage_circle_1000001_points_maxq_error_A": [
+      7.538005775131751e-10,
+      8.711253940418828e-12
+    ],
+    "quadratic_roots_voltage_residual_max_V": 5.684341886080802e-14
+  }
+}

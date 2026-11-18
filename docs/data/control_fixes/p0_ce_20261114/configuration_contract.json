@@ -1,0 +1,50 @@
+{
+  "sourceSha256": "09bcaf08a08941f3cf4c5e50e3b4bd5d64566815bc79fd19d89eeb48e0639924",
+  "boundConnectionsVerified": true,
+  "sharedBoundDriver": "Max1",
+  "currentBound": -0.1302,
+  "defaultMode": "E",
+  "workspaceUnchangedFromPriorP0": true,
+  "savedSpeedProfile": {
+    "block": "1-D Lookup Table5",
+    "time": [
+      0,
+      0.3,
+      1,
+      1.3,
+      2,
+      2.3,
+      3,
+      3.3,
+      4,
+      4.3,
+      5,
+      5.3,
+      6,
+      6.3,
+      7,
+      14,
+      24
+    ],
+    "speed": [
+      0,
+      104,
+      104,
+      208,
+      208,
+      312,
+      312,
+      416,
+      416,
+      420,
+      420,
+      424,
+      424,
+      438,
+      438,
+      156,
+      21
+    ]
+  },
+  "currentFunctionScriptsUnchanged": true
+}

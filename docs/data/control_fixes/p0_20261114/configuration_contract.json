@@ -1,0 +1,45 @@
+{
+  "sourceSha256": "1b651a02493b80e8d162d4c68bd45724190b099da14b6b54a7ace53ece202bed",
+  "graphAssertionsPassed": true,
+  "currentLimit": 420,
+  "fluxBoundaryForCurrentLimit": -0.1302,
+  "estimatorPsiWhereFluxProjectionExceedsCurrentLimit": 0.10850000000000001,
+  "fluxLowerAtEstimatorUpper": -0.172032,
+  "unlimitedIdAtEstimatorUpper": -554.9419354838709,
+  "fixedParameterConfiguration": {
+    "Psi": {
+      "block": "Manual Switch",
+      "CurrentSetting": "0",
+      "inputPort": 2,
+      "source": "Constant6",
+      "value": 0.1024
+    },
+    "Lq": {
+      "block": "Manual Switch2",
+      "CurrentSetting": "0",
+      "inputPort": 2,
+      "source": "Constant12",
+      "value": 0.000305
+    }
+  },
+  "activeEstimatorConfiguration": {
+    "Psi": {
+      "block": "Manual Switch",
+      "CurrentSetting": "1",
+      "inputPort": 1,
+      "source": "Low-Pass Filter (Discrete or Continuous)7"
+    },
+    "Lq": {
+      "block": "Manual Switch2",
+      "CurrentSetting": "1",
+      "inputPort": 1,
+      "source": "Low-Pass Filter (Discrete or Continuous)9"
+    }
+  },
+  "fixedConfigurationExecuted": false,
+  "notes": [
+    "Diagnostic configuration routes, not changes to the working SLX. Switch convention verified in per-case parameter_selection.json.",
+    "Current electrical bound is not a verified magnet demagnetization limit."
+  ],
+  "switchConventionEvidence": "sg2900_hold_nom/parameter_selection.json: setting=1; logs later verify selected estimator outputs"
+}

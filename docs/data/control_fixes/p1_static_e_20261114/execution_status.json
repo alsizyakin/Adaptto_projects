@@ -1,0 +1,59 @@
+{
+  "cases": [
+    {
+      "id": "p1_static_150_nom_e",
+      "index": 1,
+      "exitCode": 0,
+      "attemptCount": 2,
+      "simulationElapsedSeconds": 266.41399,
+      "finalTime": 25,
+      "completed": true,
+      "finite": true,
+      "coverage": true,
+      "fullResolution": true,
+      "signalCount": 63
+    },
+    {
+      "id": "p1_static_200_nom_e",
+      "index": 2,
+      "exitCode": 0,
+      "attemptCount": 1,
+      "simulationElapsedSeconds": 370.060932,
+      "finalTime": 25,
+      "completed": true,
+      "finite": true,
+      "coverage": true,
+      "fullResolution": true,
+      "signalCount": 63
+    },
+    {
+      "id": "p1_static_250_nom_e",
+      "index": 3,
+      "exitCode": 0,
+      "attemptCount": 2,
+      "simulationElapsedSeconds": 253.886587,
+      "finalTime": 25,
+      "completed": true,
+      "finite": true,
+      "coverage": true,
+      "fullResolution": true,
+      "signalCount": 63
+    },
+    {
+      "id": "p1_static_2900_nom_e",
+      "index": 4,
+      "exitCode": 0,
+      "attemptCount": 2,
+      "simulationElapsedSeconds": 252.327799,
+      "finalTime": 25,
+      "completed": true,
+      "finite": true,
+      "coverage": true,
+      "fullResolution": true,
+      "signalCount": 63
+    }
+  ],
+  "interruptedAttempts": "interrupted_attempts.json",
+  "controllerChanges": false,
+  "successfulRetryConcurrencyMaximum": 2
+}

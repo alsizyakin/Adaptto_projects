@@ -1,0 +1,29 @@
+{
+  "attempt_1": {
+    "mode": "two parallel MATLAB batches",
+    "exitCodeBoth": 143,
+    "stageLastObserved": "rapid accelerator build succeeded",
+    "completedResults": false,
+    "cause": "not established"
+  },
+  "attempt_2": {
+    "mode": "single MATLAB batch, old cache",
+    "exitCode": 1,
+    "stage": "rapid accelerator build",
+    "error": "minfo.mat permission denied despite file mode0666 and matching uid",
+    "result": "no completed simulation; cache preserved under attempts/initial"
+  },
+  "final": {
+    "mode": "sequential fresh case caches",
+    "cases": {
+      "gain1_saved": {
+        "exitCode": 0,
+        "simulationCompleted": true
+      },
+      "gain1_other_ff": {
+        "exitCode": 0,
+        "simulationCompleted": true
+      }
+    }
+  }
+}

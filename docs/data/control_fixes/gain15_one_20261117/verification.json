@@ -1,0 +1,60 @@
+{
+  "date": "2026-11-17",
+  "rootModelsUnchanged": {
+    "ideal_source_drive_Idff_aug_param_F06qs2_rates.slx": true,
+    "ideal_source_drive_Idff_aug_param_F06_quasistatic.slx": true,
+    "svpwm_inv_ideal_switch_drive.slx": true,
+    "ideal_source_drive_Idff_aug_param_F06.slx": true,
+    "ideal_source_drive_Idff_aug_param_F06qs_test.slx": true,
+    "ideal_source_drive_Idff_aug_param_F06qs2.slx": true
+  },
+  "copiedMATLABFunctionScriptCount": 11,
+  "savedToGain1ScriptsUnchanged": true,
+  "onlyFFSelectionDiffersBetweenCaseConfigurations": true,
+  "cases": {
+    "gain1_saved": {
+      "completed": true,
+      "finite": true,
+      "finalTime_s": 2.5,
+      "nativeSignalCount": 70,
+      "nativePeakCurrent_A": 552.20208568924,
+      "invariants": {
+        "nonFactorConfigurationUnchanged": true,
+        "ffPathsConsistent": true,
+        "sourceUnchanged": true
+      },
+      "qVoltageGain": "1",
+      "Kpsi": "125",
+      "MATLABFunctionScriptsUnchanged": true,
+      "sourceSha256": "a8a8f3fd1e44e9e3d0b41ac7553b9780b7bdd77f2045988236073330885a8920",
+      "modelSha256": "8cf909c03eb0e952b79c8ee283a31f8eeb5e3fc314f28658c6a1678d9b6f1afe"
+    },
+    "gain1_other_ff": {
+      "completed": true,
+      "finite": true,
+      "finalTime_s": 2.5,
+      "nativeSignalCount": 70,
+      "nativePeakCurrent_A": 551.913029333906,
+      "invariants": {
+        "nonFactorConfigurationUnchanged": true,
+        "ffPathsConsistent": true,
+        "sourceUnchanged": true
+      },
+      "qVoltageGain": "1",
+      "Kpsi": "125",
+      "MATLABFunctionScriptsUnchanged": true,
+      "sourceSha256": "a8a8f3fd1e44e9e3d0b41ac7553b9780b7bdd77f2045988236073330885a8920",
+      "modelSha256": "76f40d728ccaa99c1c9e23a00bc89d5dfb676f3c3f6046f3e7284fe7a40f6097"
+    }
+  },
+  "sourceFilesSha256": {
+    "source_saved.slx": "14ec0086a51d8a85cccedd518afbd6f29dc3f136f7d83d8833906ce516c995ab",
+    "source_gain1.slx": "a8a8f3fd1e44e9e3d0b41ac7553b9780b7bdd77f2045988236073330885a8920"
+  },
+  "toolFilesSha256": {
+    "tools/fw_limiter/run_qstest_case.m": "452ae8460e14b4394c17927259249639f7440aa9b482901ec5ab9a43bffaa08e",
+    "tools/fw_limiter/gain1_analysis.py": "ef4931116fb91e7083e2c2fabb0d898667dc305331da89c865e02c7c08b59cfa",
+    "tools/fw_limiter/qstest_analysis.py": "0def9d59d27a10f24ba20b26bc8aae3727290ebd73163561df0cb5a569ba5467"
+  },
+  "archivePolicy": "Compact bins and native summary/snapshots only; full SimulationOutput not saved. Failed caches remain in project tmp pending user approval."
+}

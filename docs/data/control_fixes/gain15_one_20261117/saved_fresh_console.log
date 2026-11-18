@@ -1,0 +1,22 @@
+START gain1_saved FFenabled=0 20261117T155949
+### Searching for referenced models in model 'qst_gain1_saved'.
+### Total of 1 models to build.
+### Generating code for Physical Networks associated with solver block 'qst_gain1_saved/Solver Configuration' ...
+done.
+### Building the rapid accelerator target for model: qst_gain1_saved
+### Successfully built the rapid accelerator target for model: qst_gain1_saved
+SIM_COMPLETE gain1_saved 56.4s
+EXTRACTED gain1_saved 56.8s
+WINDOW gain1_saved all done 58.1s
+WINDOW gain1_saved slow_ramp done 58.9s
+WINDOW gain1_saved hold240 done 59.5s
+WINDOW gain1_saved ramp832 done 60.1s
+WINDOW gain1_saved hold832 done 60.7s
+WINDOW gain1_saved decel done 61.0s
+WINDOW gain1_saved recovery done 61.3s
+WINDOW gain1_saved hold50 done 61.9s
+SNAPSHOTS gain1_saved 62.1s
+COMPACT gain1_saved 63.4s
+DONE gain1_saved 63.4s
+QSTEST gain1_saved complete 56.4s: Ipeak 552.202086A, Tcheck 0.00016446Nm, compact 6.98MB
+FINISH gain1_saved 20261117T160130

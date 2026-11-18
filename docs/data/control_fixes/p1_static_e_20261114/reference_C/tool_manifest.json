@@ -1,0 +1,48 @@
+{
+  "tools": [
+    {
+      "path": "tools/fw_limiter/run_release450_case.m",
+      "sha256": "8b8071040b66186ce2e44efec33d39a5abadd75f860da9ddd7e41238f3fc1e46"
+    },
+    {
+      "path": "tools/fw_limiter/run_release450_suite.m",
+      "sha256": "4ecdc439f48a966b71be9060968116a321efd4e9cad4563a63727052b492a00f"
+    },
+    {
+      "path": "tools/fw_limiter/run_aug.m",
+      "sha256": "cd6494960c4e868d5d048120d47263154257fcf93be086d51989f1115dd9d7f0"
+    },
+    {
+      "path": "tools/fw_limiter/verify_f06_case.m",
+      "sha256": "42f87efa69695f52c719ca7c751af58b7d0114e178eb540ae2526c20095f992d"
+    },
+    {
+      "path": "tools/fw_limiter/inspect_f06_model.m",
+      "sha256": "36e4eba25a0ad34d00aa5de2c042c28cdd86ba62ae8c8cbe3c5ee8155ea167a3"
+    },
+    {
+      "path": "tools/fw_limiter/p0_analysis.py",
+      "sha256": "50e9179bf329b9d531365668557bc4647324d097b044f4f2d63eff5384853368"
+    },
+    {
+      "path": "tools/fw_limiter/p1_static_analysis.py",
+      "sha256": "db3c7b3e5a53904d9c770d55caa002387b00fcbb6980820121f7c292dad5acde"
+    },
+    {
+      "path": "tools/fw_limiter/p0_ce_analysis.py",
+      "sha256": "10123484ef84d6e61e8979c5b45cb0c7b6093ee5c52107cc8622fe2356c764b9"
+    },
+    {
+      "path": "tools/fw_limiter/p0_ce_feasibility.py",
+      "sha256": "3f900cee085f70cb0998d4f22af8cf7dcbce1c8ffdc37e8b18ed3842c5d36745"
+    },
+    {
+      "path": "tools/fw_limiter/f02_figures.py",
+      "sha256": "82e660b2c170ad4439323d1210855a23f86d507b9464c2bac251dffaaf274a3e"
+    },
+    {
+      "path": "tools/fw_limiter/baseline_comparison.py",
+      "sha256": "d78edff12cdc87a51cec82d2bc3f777eeae8c907360e6fa6a05615fef4c4c44c"
+    }
+  ]
+}

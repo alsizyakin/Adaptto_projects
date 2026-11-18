@@ -1,0 +1,56 @@
+{
+  "cases": [
+    {
+      "id": "p1_static_150_nom_c",
+      "exitCode": 0,
+      "simulationElapsedSeconds": 226.355283,
+      "finalTime": 25,
+      "completed": true,
+      "finite": true,
+      "coverage": true,
+      "fullResolution": true,
+      "signalCount": 63
+    },
+    {
+      "id": "p1_static_200_nom_c",
+      "exitCode": 0,
+      "simulationElapsedSeconds": 267.810907,
+      "finalTime": 25,
+      "completed": true,
+      "finite": true,
+      "coverage": true,
+      "fullResolution": true,
+      "signalCount": 63
+    },
+    {
+      "id": "p1_static_250_nom_c",
+      "exitCode": 0,
+      "simulationElapsedSeconds": 223.197539,
+      "finalTime": 25,
+      "completed": true,
+      "finite": true,
+      "coverage": true,
+      "fullResolution": true,
+      "signalCount": 63
+    },
+    {
+      "id": "p1_static_2900_nom_c",
+      "exitCode": 0,
+      "simulationElapsedSeconds": 237.430176,
+      "finalTime": 25,
+      "completed": true,
+      "finite": true,
+      "coverage": true,
+      "fullResolution": true,
+      "signalCount": 63
+    }
+  ],
+  "consoleDiagnostics": [
+    {
+      "case": "p1_static_2900_nom_c",
+      "message": "fl::CDefaultTerminationHandler::process_is_running. error code: 10 error message: No child processes what: waitpid: No child processes [generic:10]",
+      "matlabExitCode": 0,
+      "note": "Message appeared on console, not in MATLAB logfile. Simulation and native-log verification completed successfully; recorded here without attributing an unverified cause."
+    }
+  ]
+}

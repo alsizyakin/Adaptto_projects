@@ -1,0 +1,609 @@
+{
+  "scope": "Stationary voltage feasibility of logged current commands, using true plant parameters.\n\nThis is not a transient voltage predictor: di/dt terms are deliberately absent.\nUmin(Iq) minimizes steady |U| over unrestricted Id, so Umin>Umax is a\nnecessary impossibility test even before imposing the current circle.\n",
+  "cases": [
+    {
+      "id": "e_sg2900_hold_nom",
+      "maxSteadyReferenceVoltage": 403.98710623441497,
+      "maxMinimumVoltageAtGivenIq": 381.11237297041333,
+      "referencePairOutsideVoltageCircle": {
+        "totalDuration": 0.17266666666666275,
+        "longestDuration": 0.038583333333333414,
+        "count": 9,
+        "over20ms": [
+          {
+            "start": 5.003833333333334,
+            "end": 5.0325,
+            "duration": 0.028666666666666174,
+            "open": false
+          },
+          {
+            "start": 7.001833333333333,
+            "end": 7.04,
+            "duration": 0.038166666666667126,
+            "open": false
+          },
+          {
+            "start": 13.001833333333332,
+            "end": 13.040416666666665,
+            "duration": 0.038583333333333414,
+            "open": false
+          },
+          {
+            "start": 21.001833333333334,
+            "end": 21.039833333333334,
+            "duration": 0.038000000000000256,
+            "open": false
+          }
+        ]
+      },
+      "requestedIqImpossibleAtAnyId": {
+        "totalDuration": 0.097833333333333,
+        "longestDuration": 0.03291666666666693,
+        "count": 3,
+        "over20ms": [
+          {
+            "start": 7.00575,
+            "end": 7.03825,
+            "duration": 0.03249999999999975,
+            "open": false
+          },
+          {
+            "start": 13.005749999999999,
+            "end": 13.038666666666666,
+            "duration": 0.03291666666666693,
+            "open": false
+          },
+          {
+            "start": 21.00575,
+            "end": 21.038166666666665,
+            "duration": 0.032416666666666316,
+            "open": false
+          }
+        ]
+      },
+      "requestedIqImpossibleAfter50msSettled": {
+        "totalDuration": 0,
+        "longestDuration": 0,
+        "count": 0,
+        "over20ms": []
+      },
+      "worstSettledQFeasibilitySample": {
+        "time": 13.060083333333333,
+        "speed": 303.687289847008,
+        "Idref": -301.7225468690097,
+        "Iqref": 227.78265538354702,
+        "minimumVoltage": 238.73102611609877,
+        "availableVoltage": 251.493777259001,
+        "unconstrainedOptimalId": -330.2703470540436
+      }
+    },
+    {
+      "id": "e_sg2900_hold_user",
+      "maxSteadyReferenceVoltage": 405.6840446507281,
+      "maxMinimumVoltageAtGivenIq": 390.85817700474263,
+      "referencePairOutsideVoltageCircle": {
+        "totalDuration": 0.24849999999999595,
+        "longestDuration": 0.03566666666666585,
+        "count": 14,
+        "over20ms": [
+          {
+            "start": 5.0032499999999995,
+            "end": 5.0361666666666665,
+            "duration": 0.03291666666666693,
+            "open": false
+          },
+          {
+            "start": 7.0015833333333335,
+            "end": 7.031083333333333,
+            "duration": 0.029499999999999638,
+            "open": false
+          },
+          {
+            "start": 13.0015,
+            "end": 13.037166666666666,
+            "duration": 0.03566666666666585,
+            "open": false
+          },
+          {
+            "start": 21.001583333333333,
+            "end": 21.03108333333333,
+            "duration": 0.02949999999999875,
+            "open": false
+          }
+        ]
+      },
+      "requestedIqImpossibleAtAnyId": {
+        "totalDuration": 0.1087499999999979,
+        "longestDuration": 0.03175000000000061,
+        "count": 4,
+        "over20ms": [
+          {
+            "start": 5.0095833333333335,
+            "end": 5.035583333333333,
+            "duration": 0.0259999999999998,
+            "open": false
+          },
+          {
+            "start": 7.004833333333333,
+            "end": 7.030333333333333,
+            "duration": 0.025500000000000078,
+            "open": false
+          },
+          {
+            "start": 13.004833333333332,
+            "end": 13.036583333333333,
+            "duration": 0.03175000000000061,
+            "open": false
+          },
+          {
+            "start": 21.004833333333334,
+            "end": 21.03033333333333,
+            "duration": 0.025499999999997414,
+            "open": false
+          }
+        ]
+      },
+      "requestedIqImpossibleAfter50msSettled": {
+        "totalDuration": 0,
+        "longestDuration": 0,
+        "count": 0,
+        "over20ms": []
+      },
+      "worstSettledQFeasibilitySample": {
+        "time": 13.060083333333333,
+        "speed": 303.6872898470079,
+        "Idref": -332.7445653600175,
+        "Iqref": 188.96948896563242,
+        "minimumVoltage": 237.9929115965685,
+        "availableVoltage": 251.493777259001,
+        "unconstrainedOptimalId": -345.50286960047384
+      }
+    },
+    {
+      "id": "c_sg2900_hold_nom",
+      "maxSteadyReferenceVoltage": 274.63619251943584,
+      "maxMinimumVoltageAtGivenIq": 235.91516640544697,
+      "referencePairOutsideVoltageCircle": {
+        "totalDuration": 0.023333333333335204,
+        "longestDuration": 0.004000000000001336,
+        "count": 7,
+        "over20ms": []
+      },
+      "requestedIqImpossibleAtAnyId": {
+        "totalDuration": 0,
+        "longestDuration": 0,
+        "count": 0,
+        "over20ms": []
+      },
+      "requestedIqImpossibleAfter50msSettled": {
+        "totalDuration": 0,
+        "longestDuration": 0,
+        "count": 0,
+        "over20ms": []
+      },
+      "worstSettledQFeasibilitySample": {
+        "time": 7.060083333333333,
+        "speed": 303.6872898470083,
+        "Idref": -286.023112526269,
+        "Iqref": 225.0194813423067,
+        "minimumVoltage": 235.91516640544697,
+        "availableVoltage": 251.493777259001,
+        "unconstrainedOptimalId": -330.2694866477193
+      }
+    },
+    {
+      "id": "c_sg2900_hold_user",
+      "maxSteadyReferenceVoltage": 311.29194758467764,
+      "maxMinimumVoltageAtGivenIq": 282.0750609727637,
+      "referencePairOutsideVoltageCircle": {
+        "totalDuration": 2.1473333333333366,
+        "longestDuration": 0.3589166666666692,
+        "count": 8,
+        "over20ms": [
+          {
+            "start": 5.004083333333333,
+            "end": 5.3607499999999995,
+            "duration": 0.35666666666666647,
+            "open": false
+          },
+          {
+            "start": 7.001666666666666,
+            "end": 7.3605833333333335,
+            "duration": 0.35891666666666744,
+            "open": false
+          },
+          {
+            "start": 13.001666666666667,
+            "end": 13.360583333333333,
+            "duration": 0.35891666666666566,
+            "open": false
+          },
+          {
+            "start": 15.0025,
+            "end": 15.356666666666666,
+            "duration": 0.3541666666666661,
+            "open": false
+          },
+          {
+            "start": 19.002499999999998,
+            "end": 19.356666666666666,
+            "duration": 0.35416666666666785,
+            "open": false
+          },
+          {
+            "start": 21.001666666666665,
+            "end": 21.360583333333334,
+            "duration": 0.3589166666666692,
+            "open": false
+          }
+        ]
+      },
+      "requestedIqImpossibleAtAnyId": {
+        "totalDuration": 2.0746666666666655,
+        "longestDuration": 0.34800000000000075,
+        "count": 6,
+        "over20ms": [
+          {
+            "start": 5.0095833333333335,
+            "end": 5.352916666666666,
+            "duration": 0.3433333333333328,
+            "open": false
+          },
+          {
+            "start": 7.004833333333333,
+            "end": 7.352833333333333,
+            "duration": 0.34799999999999986,
+            "open": false
+          },
+          {
+            "start": 13.004833333333332,
+            "end": 13.352833333333333,
+            "duration": 0.34800000000000075,
+            "open": false
+          },
+          {
+            "start": 15.00525,
+            "end": 15.348916666666666,
+            "duration": 0.3436666666666657,
+            "open": false
+          },
+          {
+            "start": 19.00525,
+            "end": 19.348916666666668,
+            "duration": 0.34366666666666745,
+            "open": false
+          },
+          {
+            "start": 21.004833333333334,
+            "end": 21.352833333333333,
+            "duration": 0.347999999999999,
+            "open": false
+          }
+        ]
+      },
+      "requestedIqImpossibleAfter50msSettled": {
+        "totalDuration": 1.748916666666669,
+        "longestDuration": 0.29283333333333417,
+        "count": 6,
+        "over20ms": [
+          {
+            "start": 5.060083333333333,
+            "end": 5.352916666666666,
+            "duration": 0.2928333333333333,
+            "open": false
+          },
+          {
+            "start": 7.060083333333333,
+            "end": 7.352833333333333,
+            "duration": 0.29274999999999984,
+            "open": false
+          },
+          {
+            "start": 13.060083333333333,
+            "end": 13.352833333333333,
+            "duration": 0.29274999999999984,
+            "open": false
+          },
+          {
+            "start": 15.060083333333333,
+            "end": 15.348916666666666,
+            "duration": 0.28883333333333283,
+            "open": false
+          },
+          {
+            "start": 19.06,
+            "end": 19.348916666666668,
+            "duration": 0.28891666666666893,
+            "open": false
+          },
+          {
+            "start": 21.06,
+            "end": 21.352833333333333,
+            "duration": 0.29283333333333417,
+            "open": false
+          }
+        ]
+      },
+      "worstSettledQFeasibilitySample": {
+        "time": 7.060083333333333,
+        "speed": 303.6872898470079,
+        "Idref": -334.03338159500106,
+        "Iqref": 225.019481342307,
+        "minimumVoltage": 282.0750609727637,
+        "availableVoltage": 251.493777259001,
+        "unconstrainedOptimalId": -345.4203946608306
+      }
+    },
+    {
+      "id": "e_saved_user",
+      "maxSteadyReferenceVoltage": 249.4086479804633,
+      "maxMinimumVoltageAtGivenIq": 235.74098451287082,
+      "referencePairOutsideVoltageCircle": {
+        "totalDuration": 0,
+        "longestDuration": 0,
+        "count": 0,
+        "over20ms": []
+      },
+      "requestedIqImpossibleAtAnyId": {
+        "totalDuration": 0,
+        "longestDuration": 0,
+        "count": 0,
+        "over20ms": []
+      },
+      "requestedIqImpossibleAfter50msSettled": {
+        "totalDuration": 0,
+        "longestDuration": 0,
+        "count": 0,
+        "over20ms": []
+      },
+      "worstSettledQFeasibilitySample": {
+        "time": 1.7599166666666666,
+        "speed": 207.99999999999753,
+        "Idref": -286.59458088267826,
+        "Iqref": 272.92717764400453,
+        "minimumVoltage": 235.53411858810605,
+        "availableVoltage": 251.493777259001,
+        "unconstrainedOptimalId": -344.89154133323143
+      }
+    },
+    {
+      "id": "c_saved_user",
+      "maxSteadyReferenceVoltage": 290.4496129989536,
+      "maxMinimumVoltageAtGivenIq": 282.07811541948627,
+      "referencePairOutsideVoltageCircle": {
+        "totalDuration": 5.223083333333336,
+        "longestDuration": 0.5551666666666666,
+        "count": 26,
+        "over20ms": [
+          {
+            "start": 1.6424166666666666,
+            "end": 1.6775,
+            "duration": 0.035083333333333355,
+            "open": false
+          },
+          {
+            "start": 2.58475,
+            "end": 2.9019999999999997,
+            "duration": 0.3172499999999996,
+            "open": false
+          },
+          {
+            "start": 3.5706666666666664,
+            "end": 3.9125,
+            "duration": 0.34183333333333366,
+            "open": false
+          },
+          {
+            "start": 4.055416666666667,
+            "end": 4.1219166666666665,
+            "duration": 0.06649999999999956,
+            "open": false
+          },
+          {
+            "start": 4.570333333333333,
+            "end": 5.1225,
+            "duration": 0.5521666666666665,
+            "open": false
+          },
+          {
+            "start": 5.569916666666667,
+            "end": 6.1234166666666665,
+            "duration": 0.5534999999999997,
+            "open": false
+          },
+          {
+            "start": 6.568583333333333,
+            "end": 7.123749999999999,
+            "duration": 0.5551666666666666,
+            "open": false
+          },
+          {
+            "start": 7.570833333333333,
+            "end": 7.91075,
+            "duration": 0.3399166666666673,
+            "open": false
+          },
+          {
+            "start": 8.575333333333333,
+            "end": 8.907499999999999,
+            "duration": 0.33216666666666583,
+            "open": false
+          },
+          {
+            "start": 9.581,
+            "end": 9.9025,
+            "duration": 0.32150000000000034,
+            "open": false
+          },
+          {
+            "start": 10.588333333333333,
+            "end": 10.895,
+            "duration": 0.30666666666666664,
+            "open": false
+          },
+          {
+            "start": 11.597999999999999,
+            "end": 11.883166666666666,
+            "duration": 0.285166666666667,
+            "open": false
+          },
+          {
+            "start": 12.611749999999999,
+            "end": 12.863999999999999,
+            "duration": 0.2522500000000001,
+            "open": false
+          },
+          {
+            "start": 13.599916666666667,
+            "end": 13.943249999999999,
+            "duration": 0.34333333333333194,
+            "open": false
+          },
+          {
+            "start": 14.640916666666666,
+            "end": 14.961583333333333,
+            "duration": 0.32066666666666777,
+            "open": false
+          },
+          {
+            "start": 15.666583333333334,
+            "end": 15.923083333333333,
+            "duration": 0.25649999999999906,
+            "open": false
+          },
+          {
+            "start": 16.695916666666665,
+            "end": 16.729166666666668,
+            "duration": 0.033250000000002444,
+            "open": false
+          }
+        ]
+      },
+      "requestedIqImpossibleAtAnyId": {
+        "totalDuration": 3.367166666666664,
+        "longestDuration": 0.4352499999999999,
+        "count": 26,
+        "over20ms": [
+          {
+            "start": 2.6025,
+            "end": 2.892,
+            "duration": 0.28949999999999987,
+            "open": false
+          },
+          {
+            "start": 3.5814166666666667,
+            "end": 3.87175,
+            "duration": 0.29033333333333333,
+            "open": false
+          },
+          {
+            "start": 4.5808333333333335,
+            "end": 4.870833333333334,
+            "duration": 0.29000000000000004,
+            "open": false
+          },
+          {
+            "start": 5.5802499999999995,
+            "end": 5.869833333333333,
+            "duration": 0.28958333333333375,
+            "open": false
+          },
+          {
+            "start": 6.57825,
+            "end": 7.0135,
+            "duration": 0.4352499999999999,
+            "open": false
+          },
+          {
+            "start": 7.581666666666666,
+            "end": 7.874,
+            "duration": 0.29233333333333356,
+            "open": false
+          },
+          {
+            "start": 8.5885,
+            "end": 8.882916666666667,
+            "duration": 0.29441666666666677,
+            "open": false
+          },
+          {
+            "start": 9.597083333333334,
+            "end": 9.889999999999999,
+            "duration": 0.29291666666666494,
+            "open": false
+          },
+          {
+            "start": 10.608083333333333,
+            "end": 10.892249999999999,
+            "duration": 0.2841666666666658,
+            "open": false
+          },
+          {
+            "start": 11.622666666666666,
+            "end": 11.882333333333333,
+            "duration": 0.2596666666666678,
+            "open": false
+          },
+          {
+            "start": 12.642999999999999,
+            "end": 12.841583333333332,
+            "duration": 0.19858333333333356,
+            "open": false
+          },
+          {
+            "start": 13.673583333333333,
+            "end": 13.806416666666665,
+            "duration": 0.13283333333333225,
+            "open": false
+          }
+        ]
+      },
+      "requestedIqImpossibleAfter50msSettled": {
+        "totalDuration": 0.7542499999999999,
+        "longestDuration": 0.25,
+        "count": 5,
+        "over20ms": [
+          {
+            "start": 2.75,
+            "end": 2.892,
+            "duration": 0.1419999999999999,
+            "open": false
+          },
+          {
+            "start": 3.75,
+            "end": 3.87175,
+            "duration": 0.12175000000000002,
+            "open": false
+          },
+          {
+            "start": 4.750083333333333,
+            "end": 4.870833333333334,
+            "duration": 0.12075000000000014,
+            "open": false
+          },
+          {
+            "start": 5.750083333333333,
+            "end": 5.869833333333333,
+            "duration": 0.1197499999999998,
+            "open": false
+          },
+          {
+            "start": 6.750083333333333,
+            "end": 7.000083333333333,
+            "duration": 0.25,
+            "open": false
+          }
+        ]
+      },
+      "worstSettledQFeasibilitySample": {
+        "time": 6.7505,
+        "speed": 437.9999999999943,
+        "Idref": -391.16619247620935,
+        "Iqref": 152.93465880455338,
+        "minimumVoltage": 276.62070043932505,
+        "availableVoltage": 251.493777259001,
+        "unconstrainedOptimalId": -345.7533210151816
+      }
+    }
+  ]
+}

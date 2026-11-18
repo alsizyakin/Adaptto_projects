@@ -1,0 +1,34 @@
+[
+  {
+    "case": "p1_static_150_nom_e",
+    "embeddedScriptsUnchanged": 11,
+    "parameterModeResidual": {
+      "Psi": 0,
+      "Lq": 0
+    }
+  },
+  {
+    "case": "p1_static_200_nom_e",
+    "embeddedScriptsUnchanged": 11,
+    "parameterModeResidual": {
+      "Psi": 0,
+      "Lq": 0
+    }
+  },
+  {
+    "case": "p1_static_250_nom_e",
+    "embeddedScriptsUnchanged": 11,
+    "parameterModeResidual": {
+      "Psi": 0,
+      "Lq": 0
+    }
+  },
+  {
+    "case": "p1_static_2900_nom_e",
+    "embeddedScriptsUnchanged": 11,
+    "parameterModeResidual": {
+      "Psi": 0,
+      "Lq": 0
+    }
+  }
+]

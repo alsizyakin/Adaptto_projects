@@ -1,0 +1,58 @@
+{
+  "status": "proposed_only_not_deleted",
+  "candidates": [
+    {
+      "path": "tmp/control_p1_static_e_20261114/p1_static_2900_nom_e/cache_p1_static_2900_nom_e",
+      "bytes": 16442511
+    },
+    {
+      "path": "tmp/control_p1_static_e_20261114/p1_static_150_nom_e/cache_p1_static_150_nom_e",
+      "bytes": 16419036
+    },
+    {
+      "path": "tmp/control_p1_static_e_20261114/p1_static_250_nom_e/cache_p1_static_250_nom_e",
+      "bytes": 16417377
+    },
+    {
+      "path": "tmp/control_p1_static_e_20261114/p1_static_200_nom_e/cache_p1_static_200_nom_e",
+      "bytes": 16414115
+    },
+    {
+      "path": "tmp/control_p1_static_e_20261114/attempts/initial_terminated/p1_static_2900_nom_e/cache_p1_static_2900_nom_e",
+      "bytes": 16428043
+    },
+    {
+      "path": "tmp/control_p1_static_e_20261114/attempts/initial_terminated/p1_static_150_nom_e/cache_p1_static_150_nom_e",
+      "bytes": 16406122
+    },
+    {
+      "path": "tmp/control_p1_static_e_20261114/attempts/initial_terminated/p1_static_250_nom_e/cache_p1_static_250_nom_e",
+      "bytes": 16414643
+    }
+  ],
+  "candidateBytes": 114941847,
+  "preserve": [
+    {
+      "path": "tmp/control_p1_static_e_20261114/p1_static_150_nom_e/aug_p1_static_150_nom_e.mat",
+      "bytes": 418102700,
+      "sha256": "c9fc6d57257d3f04429f247063cebdb6f150c44fa67311f096f829257c14d4c0"
+    },
+    {
+      "path": "tmp/control_p1_static_e_20261114/p1_static_200_nom_e/aug_p1_static_200_nom_e.mat",
+      "bytes": 424699325,
+      "sha256": "d4de04570168a52700493e4efeabebd9937b5cc6375e3bbe1489e0fc0b2ab3a0"
+    },
+    {
+      "path": "tmp/control_p1_static_e_20261114/p1_static_250_nom_e/aug_p1_static_250_nom_e.mat",
+      "bytes": 435228171,
+      "sha256": "1e39c7893c0fc5f234552112a6f51f98b3abaf8386a58f54d8cec75bd6f922d2"
+    },
+    {
+      "path": "tmp/control_p1_static_e_20261114/p1_static_2900_nom_e/aug_p1_static_2900_nom_e.mat",
+      "bytes": 431956330,
+      "sha256": "3761f3af1e4e0054ff9b06ae0cb6944cc3b7ef32078a653738c02b11e34f3176"
+    }
+  ],
+  "rawBytes": 1709986526,
+  "reason": "Only reproducible build caches proposed; full logs, models and raw results retained. User confirmation required."
+}

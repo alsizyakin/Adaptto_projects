@@ -1,0 +1,87 @@
+[
+  {
+    "system": "simulink/systems/system_root.xml",
+    "changes": [
+      {
+        "sid": "2443",
+        "old": {
+          "name": "Scope3",
+          "type": "Scope",
+          "properties": {
+            "GraphicalSettings": "{\"Style\":{\"BackgroundColor\":[0.12941176470588237,0.12941176470588237,0.12941176470588237],\"AxesColor\":[0.07058823529411765,0.07058823529411765,0.07058823529411765],\"LabelsColor\":[0.8509803921568627,0.8509803921568627,0.8509803921568627],\"PreserveColors\":false,\"Visible\":[true,true,true],\"LineStyle\":[\"-\",\"-\",\"-\"],\"LineWidth\":[1.5,1.5,1.5],\"BarWidth\":[0.9,0.9,0.9],\"LineColor\":[\"auto\",\"auto\",\"auto\"],\"LineFaceAlpha\":[1,1,1],\"LineEdgeAlpha\":[1,1,1],\"Marker\":[\"none\",\"none\",\"none\"],\"FontSize\":8.5,\"LineTrueColor\":[[1,0.9098039215686274,0.39215686274509803],[1,0.9098039215686274,0.39215686274509803],[1,0.9098039215686274,0.39215686274509803]],\"ChannelNames\":\"\",\"DefaultLegendLabel\":[\"SVPWM1/overModulation\",\"SVPWM1/viol\",\"SVPWM1/vRefwork\"],\"PlotType\":\"Auto\",\"NumLinesForDisplays\":[1,1,1],\"OffsetView\":true,\"LineLabels\":[\"SVPWM1/overModulation\",\"SVPWM1/viol\",\"SVPWM1/vRefwork\"],\"MinimizeControls\":false,\"LineCache\":null},\"MeasurementChannel\":0,\"AxesScalingProperties\":{\"AxesScaling\":\"Manual\",\"ExpandOnly\":true,\"AxesScalingNumUpdates\":10,\"ScaleAxesLimitsAtStop\":false,\"YAxisDataRange\":80,\"AlignYAxis\":\"Center\",\"AutoScaleXAxisLimits\":false,\"XAxisDataRange\":100,\"AlignXAxis\":\"Center\"},\"DisplayProperties\":{\"DisplayLayoutDimensions\":[3,1],\"DisplayPropertyDefaults\":{\"MaxYLimMag\":282.93050134281765,\"MaxYLimReal\":282.93050134281765,\"MinYLimMag\":0,\"MinYLimReal\":-31.436722371424175,\"PlotAsMagnitudePhase\":false,\"ShowGrid\":true,\"ShowLegend\":false,\"Title\":\"%<SignalLabel>\",\"YLabel\":\"\"},\"DisplayContentCache\":{\"Title\":\"\",\"LinePropertiesCache\":{},\"UserDefinedChannelNames\":{},\"PlotMagPhase\":0},\"SerializedDisplays\":[{\"Title\":\"%<SignalLabel>\",\"LinePropertiesCache\":{},\"UserDefinedChannelNames\":{},\"PlotMagPhase\":0,\"MaxYLimMag\":1,\"MaxYLimReal\":1,\"MinYLimMag\":0,\"MinYLimReal\":-1,\"PlotAsMagnitudePhase\":false,\"ShowGrid\":true,\"ShowLegend\":false,\"YLabel\":\"\",\"NumLines\":1,\"ShowContent\":1,\"Placement\":0},{\"Title\":\"%<SignalLabel>\",\"LinePropertiesCache\":{},\"UserDefinedChannelNames\":{},\"PlotMagPhase\":0,\"MaxYLimMag\":282.93050134281765,\"MaxYLimReal\":282.93050134281765,\"MinYLimMag\":0,\"MinYLimReal\":-31.436722371424175,\"PlotAsMagnitudePhase\":false,\"ShowGrid\":true,\"ShowLegend\":false,\"YLabel\":\"\",\"NumLines\":1,\"ShowContent\":1,\"Placement\":1},{\"Title\":\"%<SignalLabel>\",\"LinePropertiesCache\":{},\"UserDefinedChannelNames\":{},\"PlotMagPhase\":0,\"MaxYLimMag\":282.93050134281765,\"MaxYLimReal\":282.93050134281765,\"MinYLimMag\":0,\"MinYLimReal\":-31.436722371424175,\"PlotAsMagnitudePhase\":false,\"ShowGrid\":true,\"ShowLegend\":false,\"YLabel\":\"\",\"NumLines\":1,\"ShowContent\":1,\"Placement\":2}],\"ColorOrder\":[\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\"]}}",
+            "WindowPosition": "[1.000000,58.000000,1920.000000,1107.000000,]",
+            "Visible": "on",
+            "ScopeFrameLocation": "container",
+            "WasSavedAsWebScope": "on",
+            "ContainerLayout": "{\"WindowBounds\":[0,239,1920,1144],\"gridDimensions\":{\"w\":1,\"h\":1},\"tileCount\":1,\"tileCoverage\":1,\"columnWeights\":1,\"rowWeights\":1,\"tileOccupancy\":{\"children\":[{\"id\":\"/ScopeMain\"},{\"id\":\"/VectorBase/ScopeUd\"},{\"id\":\"/VectorBase/ScopeUq\"},{\"id\":\"/Scope3\"},{\"id\":\"/ScopeDemag2\"}]}}",
+            "Floating": "off",
+            "MultipleDisplayCache": "[{\"MaxYLimMag\":1,\"MaxYLimReal\":1,\"MinYLimMag\":0,\"MinYLimReal\":-1,\"PlotAsMagnitudePhase\":false,\"ShowGrid\":true,\"ShowLegend\":false,\"Title\":\"%<SignalLabel>\",\"YLabel\":\"\"},{\"MaxYLimMag\":282.93050134281765,\"MaxYLimReal\":282.93050134281765,\"MinYLimMag\":0,\"MinYLimReal\":-31.436722371424175,\"PlotAsMagnitudePhase\":false,\"ShowGrid\":true,\"ShowLegend\":false,\"Title\":\"%<SignalLabel>\",\"YLabel\":\"\"},{\"MaxYLimMag\":282.93050134281765,\"MaxYLimReal\":282.93050134281765,\"MinYLimMag\":0,\"MinYLimReal\":-31.436722371424175,\"PlotAsMagnitudePhase\":false,\"ShowGrid\":true,\"ShowLegend\":false,\"Title\":\"%<SignalLabel>\",\"YLabel\":\"\"}]",
+            "NumInputPorts": "3",
+            "LayoutDimensionsString": "[3 1]",
+            "ActiveDisplayYMinimum": "-1",
+            "ActiveDisplayYMaximum": "1",
+            "DataLoggingVariableName": "ScopeData12"
+          },
+          "instance": {}
+        },
+        "new": {
+          "name": "Scope3",
+          "type": "Scope",
+          "properties": {
+            "GraphicalSettings": "{\"Style\":{\"BackgroundColor\":[0.12941176470588237,0.12941176470588237,0.12941176470588237],\"AxesColor\":[0.07058823529411765,0.07058823529411765,0.07058823529411765],\"LabelsColor\":[0.8509803921568627,0.8509803921568627,0.8509803921568627],\"PreserveColors\":false,\"Visible\":[true,true,true],\"LineStyle\":[\"-\",\"-\",\"-\"],\"LineWidth\":[1.5,1.5,1.5],\"BarWidth\":[0.9,0.9,0.9],\"LineColor\":[\"auto\",\"auto\",\"auto\"],\"LineFaceAlpha\":[1,1,1],\"LineEdgeAlpha\":[1,1,1],\"Marker\":[\"none\",\"none\",\"none\"],\"FontSize\":8.5,\"LineTrueColor\":[[1,0.9098039215686274,0.39215686274509803],[1,0.9098039215686274,0.39215686274509803],[1,0.9098039215686274,0.39215686274509803]],\"ChannelNames\":\"\",\"DefaultLegendLabel\":[\"SVPWM1/overModulation\",\"SVPWM1/viol\",\"SVPWM1/vRefwork\"],\"PlotType\":\"Auto\",\"NumLinesForDisplays\":[1,1,1],\"OffsetView\":true,\"LineLabels\":[\"\",\"\",\"\"],\"MinimizeControls\":false,\"LineCache\":null},\"MeasurementChannel\":0,\"AxesScalingProperties\":{\"AxesScaling\":\"Manual\",\"ExpandOnly\":true,\"AxesScalingNumUpdates\":10,\"ScaleAxesLimitsAtStop\":false,\"YAxisDataRange\":80,\"AlignYAxis\":\"Center\",\"AutoScaleXAxisLimits\":false,\"XAxisDataRange\":100,\"AlignXAxis\":\"Center\"},\"DisplayProperties\":{\"DisplayLayoutDimensions\":[3,1],\"DisplayPropertyDefaults\":{\"MaxYLimMag\":282.93050134281765,\"MaxYLimReal\":282.93050134281765,\"MinYLimMag\":0,\"MinYLimReal\":-31.436722371424175,\"PlotAsMagnitudePhase\":false,\"ShowGrid\":true,\"ShowLegend\":false,\"Title\":\"%<SignalLabel>\",\"YLabel\":\"\"},\"DisplayContentCache\":{\"Title\":\"\",\"LinePropertiesCache\":{},\"UserDefinedChannelNames\":{},\"PlotMagPhase\":0},\"SerializedDisplays\":[{\"Title\":\"%<SignalLabel>\",\"LinePropertiesCache\":{},\"UserDefinedChannelNames\":{},\"PlotMagPhase\":0,\"MaxYLimMag\":1,\"MaxYLimReal\":1,\"MinYLimMag\":0,\"MinYLimReal\":-1,\"PlotAsMagnitudePhase\":false,\"ShowGrid\":true,\"ShowLegend\":false,\"YLabel\":\"\",\"NumLines\":1,\"ShowContent\":1,\"Placement\":0},{\"Title\":\"%<SignalLabel>\",\"LinePropertiesCache\":{},\"UserDefinedChannelNames\":{},\"PlotMagPhase\":0,\"MaxYLimMag\":282.93050134281765,\"MaxYLimReal\":282.93050134281765,\"MinYLimMag\":0,\"MinYLimReal\":-31.436722371424175,\"PlotAsMagnitudePhase\":false,\"ShowGrid\":true,\"ShowLegend\":false,\"YLabel\":\"\",\"NumLines\":1,\"ShowContent\":1,\"Placement\":1},{\"Title\":\"%<SignalLabel>\",\"LinePropertiesCache\":{},\"UserDefinedChannelNames\":{},\"PlotMagPhase\":0,\"MaxYLimMag\":282.93050134281765,\"MaxYLimReal\":282.93050134281765,\"MinYLimMag\":0,\"MinYLimReal\":-31.436722371424175,\"PlotAsMagnitudePhase\":false,\"ShowGrid\":true,\"ShowLegend\":false,\"YLabel\":\"\",\"NumLines\":1,\"ShowContent\":1,\"Placement\":2}],\"ColorOrder\":[\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\",\"auto\"]}}",
+            "WindowPosition": "[1.000000,58.000000,1920.000000,1107.000000,]",
+            "Visible": "on",
+            "ScopeFrameLocation": "container",
+            "WasSavedAsWebScope": "on",
+            "ContainerLayout": "{\"WindowBounds\":[0,239,1920,1144],\"gridDimensions\":{\"w\":1,\"h\":1},\"tileCount\":1,\"tileCoverage\":1,\"columnWeights\":1,\"rowWeights\":1,\"tileOccupancy\":{\"children\":[{\"id\":\"/ScopeMain\"},{\"id\":\"/VectorBase/ScopeUd\"},{\"id\":\"/VectorBase/ScopeUq\"},{\"id\":\"/Scope3\"},{\"id\":\"/ScopeDemag2\"}]}}",
+            "Floating": "off",
+            "MultipleDisplayCache": "[{\"MaxYLimMag\":1,\"MaxYLimReal\":1,\"MinYLimMag\":0,\"MinYLimReal\":-1,\"PlotAsMagnitudePhase\":false,\"ShowGrid\":true,\"ShowLegend\":false,\"Title\":\"%<SignalLabel>\",\"YLabel\":\"\"},{\"MaxYLimMag\":282.93050134281765,\"MaxYLimReal\":282.93050134281765,\"MinYLimMag\":0,\"MinYLimReal\":-31.436722371424175,\"PlotAsMagnitudePhase\":false,\"ShowGrid\":true,\"ShowLegend\":false,\"Title\":\"%<SignalLabel>\",\"YLabel\":\"\"},{\"MaxYLimMag\":282.93050134281765,\"MaxYLimReal\":282.93050134281765,\"MinYLimMag\":0,\"MinYLimReal\":-31.436722371424175,\"PlotAsMagnitudePhase\":false,\"ShowGrid\":true,\"ShowLegend\":false,\"Title\":\"%<SignalLabel>\",\"YLabel\":\"\"}]",
+            "NumInputPorts": "3",
+            "LayoutDimensionsString": "[3 1]",
+            "ActiveDisplayYMinimum": "-1",
+            "ActiveDisplayYMaximum": "1",
+            "DataLoggingVariableName": "ScopeData12"
+          },
+          "instance": {}
+        }
+      },
+      {
+        "sid": "2675",
+        "old": null,
+        "new": {
+          "name": "Max1",
+          "type": "MinMax",
+          "properties": {
+            "Function": "max",
+            "Inputs": "2"
+          },
+          "instance": {}
+        }
+      },
+      {
+        "sid": "2676",
+        "old": null,
+        "new": {
+          "name": "Constant20",
+          "type": "Constant",
+          "properties": {
+            "Value": "Is_max"
+          },
+          "instance": {}
+        }
+      },
+      {
+        "sid": "2677",
+        "old": null,
+        "new": {
+          "name": "Gain16",
+          "type": "Gain",
+          "properties": {
+            "Gain": "-Ld"
+          },
+          "instance": {}
+        }
+      }
+    ]
+  }
+]

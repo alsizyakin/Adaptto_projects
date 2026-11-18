@@ -1,0 +1,56 @@
+[
+  {
+    "case": "e_sg2900_hold_nom",
+    "embeddedScriptCount": 11,
+    "codeUnchanged": true,
+    "checkedModels": [
+      "baseline_source.slx",
+      "aug_e_sg2900_hold_nom.slx"
+    ]
+  },
+  {
+    "case": "e_sg2900_hold_user",
+    "embeddedScriptCount": 11,
+    "codeUnchanged": true,
+    "checkedModels": [
+      "baseline_source.slx",
+      "aug_e_sg2900_hold_user.slx"
+    ]
+  },
+  {
+    "case": "c_sg2900_hold_nom",
+    "embeddedScriptCount": 11,
+    "codeUnchanged": true,
+    "checkedModels": [
+      "baseline_source.slx",
+      "aug_c_sg2900_hold_nom.slx"
+    ]
+  },
+  {
+    "case": "c_sg2900_hold_user",
+    "embeddedScriptCount": 11,
+    "codeUnchanged": true,
+    "checkedModels": [
+      "baseline_source.slx",
+      "aug_c_sg2900_hold_user.slx"
+    ]
+  },
+  {
+    "case": "e_saved_user",
+    "embeddedScriptCount": 11,
+    "codeUnchanged": true,
+    "checkedModels": [
+      "baseline_source.slx",
+      "aug_e_saved_user.slx"
+    ]
+  },
+  {
+    "case": "c_saved_user",
+    "embeddedScriptCount": 11,
+    "codeUnchanged": true,
+    "checkedModels": [
+      "baseline_source.slx",
+      "aug_c_saved_user.slx"
+    ]
+  }
+]

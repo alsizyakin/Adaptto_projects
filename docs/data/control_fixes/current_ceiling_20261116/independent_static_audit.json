@@ -1,0 +1,284 @@
+{
+  "source": "ideal_source_drive_Idff_aug_param_F06qs_test.slx",
+  "sourceSha256": "8f99b21370f8aca1666c32373579717784bb23909908bc3e390d308f81fb47f0",
+  "previous_source": "docs/data/control_fixes/qstest_factors_20261116/source_model.slx",
+  "previousSha256": "8d11a4cd008dabb04177a08c9a6da823e6ce7556bffbf750fdf1056f0f31ad1f",
+  "method": "Read-only SLX XML audit plus independent steady-state physical dq calculations in Python/scipy; no MATLAB or Simulink execution; root model untouched.",
+  "changes": {
+    "deltaLd": [
+      0.2,
+      0
+    ],
+    "deltaLq": [
+      0.2,
+      0
+    ],
+    "deltaPsi": [
+      -0.2,
+      0
+    ],
+    "deltaRs": [
+      0.2,
+      0
+    ],
+    "profile_SID2350": {
+      "old_t": [
+        0,
+        0.1,
+        0.5,
+        1,
+        1.05,
+        1.5,
+        1.6,
+        2,
+        2.1,
+        2.2
+      ],
+      "old_wm": [
+        0,
+        0,
+        104,
+        104,
+        512,
+        512,
+        832,
+        832,
+        50,
+        50
+      ],
+      "new_t": [
+        0,
+        0.1,
+        0.15,
+        0.2,
+        1.15,
+        1.5,
+        1.6,
+        2,
+        2.1,
+        2.2
+      ],
+      "new_wm": [
+        0,
+        0,
+        104,
+        104,
+        230,
+        230,
+        832,
+        832,
+        50,
+        50
+      ]
+    },
+    "Psi_switch_SID2653": "explicit CurrentSetting0; C",
+    "Lq_switch_SID2656": "explicit CurrentSetting0; C",
+    "FF_gain_SID2684": "old explicit Value0.66 removed; default Constant value is not serialized in SLX; runtime value to be confirmed by root",
+    "embedded_matlab_function_scripts": "unchanged",
+    "solver_configs": "unchanged; configSet1 active, stop2.5s,maxstep5us"
+  },
+  "fixed_parameters": {
+    "Psi": 0.1024,
+    "Ld": 0.00031,
+    "Lq": 0.000305,
+    "Rs": 0.02,
+    "Is_max": 420,
+    "PolePairs": 11,
+    "Vdc": 440,
+    "mFW": 0.95,
+    "Gain15": 0.95,
+    "Ts": 1e-05,
+    "Ufw": 241.3324125212636,
+    "Utotal_limit": 251.493777259001,
+    "Ud_axis_limit": 246.46390171382097
+  },
+  "q_path": {
+    "numerator": "Vdc_filt From64 SID2356 -> Gain7 SID2113 (1/sqrt3) -> Gain8 SID2114 (mFW) -> Goto13 SID2280 tagVs_max -> From59 SID2324 -> Divide4 SID2327 input1",
+    "denominator": "From87 SID2570 tagLq_est and From55 SID2511 tagw_el_sat -> Abs1 SID2648 -> Product6 SID2330 -> Divide4 SID2327 input2",
+    "voltage_cap": "Divide4 SID2327 -> Goto30 SID2364 tagIq_voltLim -> From67 SID2366 -> Gain15 SID2658 gain0.95 -> Min2 SID2669 input2",
+    "current_cap": "Constant SID1331 Is_max -> Square SID1407; From25 SID1811 Idreq -> Square1 SID1408; Sum1 SID1520 +/− -> Saturation SID1396 lower0 -> Sqrt SID1406 -> Min2 SID2669 input1",
+    "final_request": "Min2 SID2669 -> Goto23 SID1812 tagIqLim -> From26 SID1813 -> lim SID2668 input1; Constant22 SID2680 value300 -> lim input2 -> Goto31 SID2370 tagIqreq"
+  },
+  "physical_machine": "PMSM SID1392: pm_flux_linkage=Psi*(1+deltaPsi),Ld=Ld*(1+deltaLd),Lq=Lq*(1+deltaLq),Rs=Rs*(1+deltaRs)",
+  "static_assumptions": [
+    "C parameters nominal; flux/current feedback settled; command voltage approximated by physical fundamental voltage.",
+    "Right-side (less negative Id) physical voltage-ellipse branch with Iq=min(300,0.95Ufw/(omega_e Lq)).",
+    "Static current circle checked afterward; it is inactive along this nominal trajectory.",
+    "Continuous dq calculation omits sampling, filtering, command-versus-applied voltage error and acceleration; numerical control run remains necessary for actual peaks."
+  ],
+  "static_q_cap_start_wm": 227.7851881720819,
+  "static_points_Rs": [
+    {
+      "wm_rad_s": 180,
+      "Rs_ohm": 0.02,
+      "Id_A": -83.47467121166687,
+      "Iq_A": 300,
+      "Iabs_A": 311.3968861981376,
+      "Ud_V": -182.83949342423332,
+      "Uq_V": 157.51524681027888,
+      "Uabs_V": 241.33241252126356,
+      "Iq_current_circle_A": 411.6211598862528
+    },
+    {
+      "wm_rad_s": 200,
+      "Rs_ohm": 0.02,
+      "Id_A": -150.79454912948117,
+      "Iq_A": 300,
+      "Iabs_A": 335.7662818794697,
+      "Ud_V": -204.3158909825896,
+      "Uq_V": 128.43811749369385,
+      "Uabs_V": 241.3324125212636,
+      "Iq_current_circle_A": 391.9961784926436
+    },
+    {
+      "wm_rad_s": 220,
+      "Rs_ohm": 0.02,
+      "Id_A": -225.25547957791827,
+      "Iq_A": 300,
+      "Iabs_A": 375.1533434208976,
+      "Ud_V": -225.93510959155836,
+      "Uq_V": 84.82133922064574,
+      "Uabs_V": 241.3324125212636,
+      "Iq_current_circle_A": 354.4854988855285
+    },
+    {
+      "wm_rad_s": 227.7851881720819,
+      "Rs_ohm": 0.02,
+      "Id_A": -264.98868340471563,
+      "Iq_A": 300,
+      "Iabs_A": 400.27365930393745,
+      "Ud_V": -234.5655655632947,
+      "Uq_V": 56.74794080233261,
+      "Uabs_V": 241.33241252126362,
+      "Iq_current_circle_A": 325.85425832331146
+    },
+    {
+      "wm_rad_s": 230,
+      "Rs_ohm": 0.02,
+      "Id_A": -265.60963925724127,
+      "Iq_A": 297.11111500706335,
+      "Iabs_A": 398.52665547878007,
+      "Ud_V": -234.57798468034522,
+      "Uq_V": 56.696582230686964,
+      "Uabs_V": 241.33241252126356,
+      "Iq_current_circle_A": 325.3483049496926
+    },
+    {
+      "wm_rad_s": 512,
+      "Rs_ohm": 0.02,
+      "Id_A": -301.1089292388662,
+      "Iq_A": 133.46788369457923,
+      "Iabs_A": 329.36342123145107,
+      "Ud_V": -235.28797047997773,
+      "Uq_V": 53.67405593717032,
+      "Uabs_V": 241.33241252126362,
+      "Iq_current_circle_A": 292.8026856649772
+    },
+    {
+      "wm_rad_s": 832,
+      "Rs_ohm": 0.02,
+      "Id_A": -312.33334196199786,
+      "Iq_A": 82.13408227358721,
+      "Iabs_A": 322.9522007543449,
+      "Ud_V": -235.51245873444037,
+      "Uq_V": 52.68031049824841,
+      "Uabs_V": 241.3324125212636,
+      "Iq_current_circle_A": 280.7986529505612
+    }
+  ],
+  "static_peak_R0": {
+    "wm_rad_s": 227.7851881720819,
+    "Rs_ohm": 0,
+    "Id_A": -233.30775605204525,
+    "Iq_A": 300,
+    "Iabs_A": 380.04277263755546,
+    "Ud_V": -229.2657918952004,
+    "Uq_V": 75.35602165719742,
+    "Uabs_V": 241.3324125212636,
+    "Iq_current_circle_A": 349.2384442840727
+  },
+  "static_peak_Rs": {
+    "wm_rad_s": 227.7851881720819,
+    "Rs_ohm": 0.02,
+    "Id_A": -264.98868340471563,
+    "Iq_A": 300,
+    "Iabs_A": 400.27365930393745,
+    "Ud_V": -234.5655655632947,
+    "Uq_V": 56.74794080233261,
+    "Uabs_V": 241.33241252126362,
+    "Iq_current_circle_A": 325.85425832331146
+  },
+  "fixed300_at230": {
+    "wm_rad_s": 230,
+    "Rs_ohm": 0.02,
+    "Id_A": -280.6518108571711,
+    "Iq_A": 300,
+    "Iabs_A": 410.8107093752661,
+    "Ud_V": -237.1080362171434,
+    "Uq_V": 44.95678474472072,
+    "Uabs_V": 241.33241252126356,
+    "Iq_current_circle_A": 312.4652957731317
+  },
+  "maximum_feasible_q_on_ellipse_and_circle": [
+    {
+      "wm_rad_s": 227.7851881720819,
+      "Id_A": -289.47165486947836,
+      "Iq_A": 304.31260412136334,
+      "Iabs_A": 420.0
+    },
+    {
+      "wm_rad_s": 230,
+      "Id_A": -292.2044633757369,
+      "Iq_A": 301.68949531479814,
+      "Iabs_A": 420.0
+    },
+    {
+      "wm_rad_s": 250,
+      "Id_A": -313.6901116080777,
+      "Iq_A": 279.28213583299697,
+      "Iabs_A": 419.99999704301047
+    },
+    {
+      "wm_rad_s": 300,
+      "Id_A": -330.26986983769893,
+      "Iq_A": 233.16533313600294,
+      "Iabs_A": 404.2824006793195
+    },
+    {
+      "wm_rad_s": 512,
+      "Id_A": -330.3044824651042,
+      "Iq_A": 136.63753388096973,
+      "Iabs_A": 357.45050958365334
+    },
+    {
+      "wm_rad_s": 832,
+      "Id_A": -330.3157263810698,
+      "Iq_A": 84.08807957951294,
+      "Iabs_A": 340.8508240007999
+    }
+  ],
+  "fixed_q300_current_circle_crossing": {
+    "wm_rad_s": 231.43948514544022,
+    "Id_A": -293.9387691339814,
+    "Iq_A": 300,
+    "Iabs_A": 420
+  },
+  "R0_geometry": {
+    "Ich_A": 330.3225806451613,
+    "circle_ordinate_at_Ich_A": 259.3973645122882,
+    "ellipse_top_enters_circle_wm": 277.30491719206736,
+    "voltage_cap_branch_Id_vs_Iq_slope": 0.3233827486437202
+  },
+  "gain15_interpretation": {
+    "mFW": "Limits target full voltage magnitude Ufw=mFW*Vdc/sqrt3.",
+    "Gain15": "Clips q coordinate to g*Ufw/(abs(omega_e)*Lq_used). It does not multiply the target full voltage magnitude.",
+    "R0_d_voltage_at_qcap_V": 229.2657918952004,
+    "R0_remaining_q_voltage_at_qcap_V": 75.3560216571974,
+    "product_mFW_gain15": 0.9025,
+    "product_applies_to": "abs(omega_e*Lq*Iq)/(Vdc/sqrt3), not full voltage norm",
+    "feasible_area": "At a fixed speed the q cap adds a horizontal strip |Iq|<=Iq_V to the physical ellipse/current-circle intersection; it can remove physically feasible points near maximal q.",
+    "gain1_caveat": "If the q-voltage branch is active and Id<0, g=1 implies Ud=Rs*Id-Ufw, so |Ud|>Ufw before adding Uq; this is incompatible with the FW target at Rs>0. Other active limits (raw current request/current circle) can act earlier, so this does not alone predict a full-model failure.",
+    "specific_gain_at_q300_circle_crossing": 0.9652405964257333,
+    "specific_gain_caveat": "Computed only for nominal physical parameters, q request300, Imax420 and Ufw; not a recommended universal tuning value."
+  }
+}

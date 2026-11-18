@@ -1,0 +1,135 @@
+{
+  "scope": "Engineering screening only. Preserved imposed acceleration is a requirement. Illustrative current/angle error tolerances and hardware delay are not approved acceptance limits. No new Simulink simulation.",
+  "fullVoltageV": 251.493777259001,
+  "fwTargetV": 241.3324125212636,
+  "voltageReserveV": 10.161364737737415,
+  "relativeReserveToTarget": 0.042105263157894736,
+  "fwLagScreening": [
+    {
+      "accelerationMagnitudeRadS2": 304,
+      "voltageReserveShare": 1,
+      "lagBudgetMs": 31.16343490304709,
+      "onePoleEquivalentHz": 5.107105284993264
+    },
+    {
+      "accelerationMagnitudeRadS2": 304,
+      "voltageReserveShare": 0.5,
+      "lagBudgetMs": 15.581717451523545,
+      "onePoleEquivalentHz": 10.214210569986529
+    },
+    {
+      "accelerationMagnitudeRadS2": 424,
+      "voltageReserveShare": 1,
+      "lagBudgetMs": 22.34359483614697,
+      "onePoleEquivalentHz": 7.123067897490605
+    },
+    {
+      "accelerationMagnitudeRadS2": 424,
+      "voltageReserveShare": 0.5,
+      "lagBudgetMs": 11.171797418073485,
+      "onePoleEquivalentHz": 14.24613579498121
+    },
+    {
+      "accelerationMagnitudeRadS2": 1000,
+      "voltageReserveShare": 1,
+      "lagBudgetMs": 9.473684210526315,
+      "onePoleEquivalentHz": 16.799688437477844
+    },
+    {
+      "accelerationMagnitudeRadS2": 1000,
+      "voltageReserveShare": 0.5,
+      "lagBudgetMs": 4.7368421052631575,
+      "onePoleEquivalentHz": 33.59937687495569
+    },
+    {
+      "accelerationMagnitudeRadS2": 1333.3333333333333,
+      "voltageReserveShare": 1,
+      "lagBudgetMs": 7.105263157894737,
+      "onePoleEquivalentHz": 22.39958458330379
+    },
+    {
+      "accelerationMagnitudeRadS2": 1333.3333333333333,
+      "voltageReserveShare": 0.5,
+      "lagBudgetMs": 3.5526315789473686,
+      "onePoleEquivalentHz": 44.79916916660758
+    },
+    {
+      "accelerationMagnitudeRadS2": 2000,
+      "voltageReserveShare": 1,
+      "lagBudgetMs": 4.7368421052631575,
+      "onePoleEquivalentHz": 33.59937687495569
+    },
+    {
+      "accelerationMagnitudeRadS2": 2000,
+      "voltageReserveShare": 0.5,
+      "lagBudgetMs": 2.3684210526315788,
+      "onePoleEquivalentHz": 67.19875374991138
+    }
+  ],
+  "maxRawQRequestRateAPerS": 52500.00000000112,
+  "qInductiveVoltageAtMaxRawRateV": 16.01250000000034,
+  "firstOrderCurrentLowerBounds": [
+    {
+      "errorA": 5,
+      "bandwidthRadS": 10500.000000000224,
+      "bandwidthHz": 1671.1269024649366
+    },
+    {
+      "errorA": 10,
+      "bandwidthRadS": 5250.000000000112,
+      "bandwidthHz": 835.5634512324683
+    },
+    {
+      "errorA": 20,
+      "bandwidthRadS": 2625.000000000056,
+      "bandwidthHz": 417.78172561623416
+    }
+  ],
+  "delayLimitedCrossoverRadS": 4188.790204786392,
+  "delayLimitedCrossoverHz": 666.6666666666669,
+  "minimumRampErrorAtThisUpperBoundA": 12.533451768487023,
+  "candidateFirstOrderRampErrorA": 17.500000000000373,
+  "angleScreening": [
+    {
+      "speedRadS": 303.68728984701335,
+      "electricalFrequencyHz": 531.6666666666666,
+      "delayMismatchBudgetUs": 5.2246603970741905,
+      "constantSpeedPredictionAccelerationErrorDeg": 0.004376760935027122
+    },
+    {
+      "speedRadS": 450,
+      "electricalFrequencyHz": 787.8169683048819,
+      "delayMismatchBudgetUs": 3.5259176807966255,
+      "constantSpeedPredictionAccelerationErrorDeg": 0.004376760935027122
+    },
+    {
+      "speedRadS": 832,
+      "electricalFrequencyHz": 1456.5860391770261,
+      "delayMismatchBudgetUs": 1.9070468225462518,
+      "constantSpeedPredictionAccelerationErrorDeg": 0.004376760935027122
+    }
+  ],
+  "jacobianCheck": {
+    "points": 18,
+    "components": 54,
+    "maxAbsoluteError": 8.968292775080045e-11,
+    "centralDifferenceStep": 0.001
+  },
+  "speedRampPeakFactor": 0.4240086265200271,
+  "speedRampChecks": [
+    {
+      "naturalFrequencyHz": 2,
+      "zeta": 0.8,
+      "accelerationRadS2": 1000.0,
+      "predictedPeakSpeedErrorRadS": 33.74153441213381,
+      "numericPeakSpeedErrorRadS": 33.74153438792237
+    },
+    {
+      "naturalFrequencyHz": 5,
+      "zeta": 0.8,
+      "accelerationRadS2": 1000.0,
+      "predictedPeakSpeedErrorRadS": 13.496613764853523,
+      "numericPeakSpeedErrorRadS": 13.496612928662959
+    }
+  ]
+}

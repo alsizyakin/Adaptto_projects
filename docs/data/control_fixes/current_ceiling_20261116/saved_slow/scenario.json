@@ -1,0 +1,50 @@
+{
+  "id": "saved_slow",
+  "group": "current_ceiling",
+  "label": "Saved slow ramp, nominal C",
+  "deltaLd": 0,
+  "deltaLq": 0,
+  "deltaPsi": 0,
+  "deltaRs": 0,
+  "parameterMode": "C",
+  "ffGain": 1,
+  "ffEnabled": true,
+  "metricWindows": [
+    {
+      "name": "all",
+      "from_s": 0,
+      "to_s": 2.5
+    },
+    {
+      "name": "slow_ramp",
+      "from_s": 0.2,
+      "to_s": 1.15
+    },
+    {
+      "name": "hold230",
+      "from_s": 1.3,
+      "to_s": 1.48
+    },
+    {
+      "name": "ramp832",
+      "from_s": 1.5,
+      "to_s": 1.6
+    },
+    {
+      "name": "hold832",
+      "from_s": 1.8,
+      "to_s": 1.98
+    },
+    {
+      "name": "decel",
+      "from_s": 2,
+      "to_s": 2.1
+    },
+    {
+      "name": "hold50",
+      "from_s": 2.3,
+      "to_s": 2.48
+    }
+  ],
+  "sourceSha256": "8f99b21370f8aca1666c32373579717784bb23909908bc3e390d308f81fb47f0"
+}

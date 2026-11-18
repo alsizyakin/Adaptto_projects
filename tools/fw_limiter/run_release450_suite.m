@@ -3,7 +3,9 @@ function run_release450_suite(runRoot, sourceModel, indices)
 specs = jsondecode(fileread(fullfile(runRoot,'cases.json')));
 failures = {};
 for index = indices
-    spec = specs(index);
+    % JSON with saved and explicitly overridden profiles has optional fields;
+    % MATLAB decodes such heterogeneous arrays as cells instead of structs.
+    if iscell(specs), spec=specs{index}; else, spec=specs(index); end
     try
         run_release450_case(runRoot, sourceModel, spec);
     catch err

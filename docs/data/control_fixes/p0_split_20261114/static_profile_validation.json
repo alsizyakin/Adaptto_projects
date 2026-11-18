@@ -1,0 +1,18 @@
+{
+  "simulated": false,
+  "scenarioTablesChecked": true,
+  "caseCount": 4,
+  "constantSpeedStartsAt": 2,
+  "smallStepComparisonStartsAt": 4,
+  "zeroQWindow": [
+    16.1,
+    20
+  ],
+  "qAmplitudeA": [
+    -63,
+    63
+  ],
+  "maximumQCommandRateAperSec": 840.000000000003,
+  "endOfRunBeforeRepeatingSequenceWrap": true,
+  "purpose": "Nominal C first isolates current/FW dynamics; repeat selected profiles with estimates and plant errors after choosing the diagnostic question. Does not replace direct Id perturbation for P1a."
+}

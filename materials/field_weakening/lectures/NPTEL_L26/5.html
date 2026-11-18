@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+
+<!-- paulirish.com/2008/conditional-stylesheets-vs-css-hacks-answer-neither/ -->
+<!--[if lt IE 7]> <html class="no-js lt-ie9 lt-ie8 lt-ie7" lang="en"> <![endif]-->
+<!--[if IE 7]>    <html class="no-js lt-ie9 lt-ie8" lang="en"> <![endif]-->
+<!--[if IE 8]>    <html class="no-js lt-ie9" lang="en"> <![endif]-->
+<!-- Consider adding a manifest.appcache: h5bp.com/d/Offline -->
+<!--[if gt IE 8]><!--> <html class="no-js" lang="en"> <!--<![endif]-->
+<head><meta charset="utf-8"/>
+
+<!-- Use the .htaccess and remove these lines to avoid edge case issues.
+       More info: h5bp.com/i/378 -->
+<meta content="IE=edge,chrome=1" http-equiv="X-UA-Compatible"/>
+<title></title>
+<meta content="C-N Bond, Substitution, Acylation, Peptide, Amino Acid" name="keywords"/>
+<!-- Mobile viewport optimized: h5bp.com/viewport -->
+<meta content="width=device-width" name="viewport">
+<!-- Place favicon.ico and apple-touch-icon.png in the root directory: mathiasbynens.be/notes/touch-icons -->
+<link href="../../css/style.css" rel="stylesheet" type="text/css"/>
+<!-- More ideas for your <head> here: h5bp.com/d/head-Tips -->
+<!-- All JavaScript at the bottom, except this Modernizr build.
+       Modernizr enables HTML5 elements & feature detects for optimal performance.
+       Create your own custom Modernizr build: www.modernizr.com/download/ -->
+<style type="text/css">
+<!--
+.style1 {
+	font-family: "Times New Roman", Times, serif;
+	font-style: italic;
+}
+-->
+</style>
+</meta></head>
+<body>
+<!-- Prompt IE 6 users to install Chrome Frame. Remove this if you support IE 6.
+       chromium.org/developers/how-tos/chrome-frame-getting-started -->
+<!--[if lt IE 7]><p class=chromeframe>Your browser is <em>ancient!</em> <a href="http://browsehappy.com/">Upgrade to a different browser</a> or <a href="http://www.google.com/chromeframe/?redirect=true">install Google Chrome Frame</a> to experience this site.</p><![endif]-->
+<header>
+<p id="top">Module 7 : Permanent Magnet Machines for Hybrid and Electric Vehicles </p>
+<p id="second">Lecture 26 : Flux Weakening Control of PM machines</p>
+</header><nav>
+<ul id="pagin">
+<li><a href="1.html">1</a></li>
+<li><a href="2.html">2</a></li>
+<li><a href="3.html">3</a></li>
+<li><a href="4.html">4</a></li>
+<li><a class="current" href="5.html">5</a></li>
+<br/>
+</ul>
+</nav>
+<div id="main">
+<p><strong><em>The  Flux Weakening Controller</em></strong><br/>
+The schematic of the Flux Weakening Controller is  shown in <strong>Figure 4</strong>. There are three  inputs to the controller namely:</p>
+<ul type="disc">
+<li>The requested torque (<span class="style1">T<sub>ereq</sub></span>)</li>
+<li>The measured speed (<span class="style1">ω<sub>rn</sub></span>)</li>
+<li>The maximum possible       stator current (<span class="style1">I<sub>mn(max)</sub></span>) </li>
+</ul>
+<div align="center"><img height="269" src="images/38.png" width="615"/></div>
+<p>Based on these inputs, the steps involved in the  operation of the controller are as follows:</p>
+<ol>
+<li>The three inputs are used to calculate the values of <img alt="" height="23" src="images/13.JPG" width="23"/>. In the <strong><em>Function 1 </em></strong>block the <strong>equation 11</strong> is implemented. In this  block the values of <span class="style1">L<sub>dn </sub></span>and <span class="style1">L<sub>qn</sub></span> have to be known in advance and can be obtained from  measurements. The value of <span class="style1">V<sub>sn</sub></span> is set to the maximum value of voltage (in p.u.) that the  power supply can deliver. </li>
+<li>After the value of <img alt="" height="23" src="images/13.JPG" width="23"/>is determined, the value of <img alt="" height="26" src="images/16.JPG" width="22"/> is determined using <img alt="" height="38" src="images/42.JPG" width="147"/><strong> </strong>This is implemented in the <strong><em>Function  2</em></strong> block. </li>
+<li>Once the values of <img alt="" height="26" src="images/16.JPG" width="22"/> and <img alt="" height="23" src="images/13.JPG" width="23"/>are known, the maximum torque (<span class="style1">T<sub>en(max)</sub></span>) that the PM machine can produce is determined using <strong>equation 15b</strong>. </li>
+<li>In the  comparator block the <span class="style1">T<sub>en(max)</sub></span> and <span class="style1">T<sub>ereq</sub></span> are compared and the final torque value (<span class="style1">T<sup>*</sup><sub>ereq</sub></span>) that the machine has to produce is generated. The  comparison is done using the following logic:
+<p><img alt="" height="54" src="images/44.png" width="219"/></p>
+</li>
+<li>Using the  value of <span class="style1">T<sup>*</sup><sub>ereq</sub></span> the actual value of <img alt="" height="26" src="images/45.JPG" width="22"/> is calculated using <strong>equation  16</strong>. In <strong>equation 16,</strong> the value of <img alt="" height="24" src="images/46.JPG" width="23"/>used is same as that calculated in <strong><em>step i</em></strong>. </li>
+<li>The  magnitude of stator current<span class="style1"> I<sup>*</sup><sub>mn</sub></span>  and the load  angle <span class="style1">δ<sup>*</sup></span> are determined  using <strong>equations </strong>8 and <strong>14</strong>. </li>
+<li>The values of<span class="style1"> I<sup>*</sup><sub>mn</sub></span> and <span class="style1">δ<sup>*</sup></span> go to the transformation block and the further operation of  the control strategy is already explained in the previous section.</li>
+</ol>
+<p><strong>References: </strong></p>
+<p>[1] R. Krishnan, <em>Electric motor drives </em><em>: modeling, analysis, and control </em>, Prentice Hall, 2001 <strong>  </strong></p>
+<p><strong>Suggested Reading: </strong></p>
+<p>[1] P. C. Krause , O. Wasynczuk , S. D. Sudhoff , <em>Analysis of electric machinery </em>, IEEE Press, 1995 </p>
+</div>
+<footer>
+<nav>
+<ul id="pagin">
+<li><a href="1.html">1</a></li>
+<li><a href="2.html">2</a></li>
+<li><a href="3.html">3</a></li>
+<li><a href="4.html">4</a></li>
+<li><a class="current" href="5.html">5</a></li>
+</ul>
+</nav></footer>
+<!-- JavaScript at the bottom for fast page loading -->
+<!-- Grab Google CDN's jQuery, with a protocol relative URL; fall back to local if offline -->
+<!-- end scripts -->
+<!-- Asynchronous Google Analytics snippet. Change UA-XXXXX-X to be your site's ID.
+       mathiasbynens.be/notes/async-analytics-snippet -->
+</body>
+</html>

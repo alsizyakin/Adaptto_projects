@@ -1,0 +1,333 @@
+{
+  "blocks": [
+    {
+      "name": "Divide8",
+      "type": "Product",
+      "parameters": {
+        "Position": "[85, 1554, 115, 1586]",
+        "ZOrder": "100000",
+        "Inputs": "*//"
+      }
+    },
+    {
+      "name": "From82",
+      "type": "From",
+      "parameters": {
+        "Position": "[-270, 1687, -180, 1723]",
+        "ZOrder": "100000",
+        "GotoTag": "Iq_meas"
+      }
+    },
+    {
+      "name": "From86",
+      "type": "From",
+      "parameters": {
+        "Position": "[-270, 1641, -200, 1669]",
+        "ZOrder": "100000",
+        "GotoTag": "w_el_sat"
+      }
+    },
+    {
+      "name": "Low-Pass Filter\n(Discrete or Continuous)9",
+      "type": "Reference",
+      "parameters": {
+        "Position": "[265, 1545, 335, 1595]",
+        "ZOrder": "100000",
+        "HideAutomaticName": "off",
+        "LibrarySourceBlock": "ee_sl_lib/General Control/Low-Pass Filter\n(Discrete or Continuous)",
+        "LibraryVersion": "10.3",
+        "SourceBlock": "eeGeneralControl/Low-Pass Filter\n(Discrete or Continuous)",
+        "SourceType": "Low-Pass Filter (Discrete or Continuous)"
+      }
+    },
+    {
+      "name": "Manual Switch2",
+      "type": "ManualSwitch",
+      "parameters": {
+        "Position": "[420, 1587, 450, 1623]",
+        "ZOrder": "100000"
+      }
+    },
+    {
+      "name": "Saturation2",
+      "type": "Saturate",
+      "parameters": {
+        "Position": "[1175, 1620, 1205, 1650]",
+        "ZOrder": "100000",
+        "UpperLimit": "1.4*Psi",
+        "LowerLimit": "0.6*Psi"
+      }
+    },
+    {
+      "name": "Saturation3",
+      "type": "Saturate",
+      "parameters": {
+        "Position": "[190, 1555, 220, 1585]",
+        "ZOrder": "100000",
+        "UpperLimit": "1.4*Lq",
+        "LowerLimit": "0.1*Lq"
+      }
+    },
+    {
+      "name": "Sum",
+      "type": "Sum",
+      "parameters": {
+        "Position": "[-40, 1550, -20, 1570]",
+        "ZOrder": "100000",
+        "Inputs": "|+-"
+      }
+    },
+    {
+      "name": "Sum12",
+      "type": "Sum",
+      "parameters": {
+        "Position": "[1130, 1625, 1150, 1645]",
+        "ZOrder": "100000",
+        "Inputs": "|+-"
+      }
+    },
+    {
+      "name": "sat_signed2",
+      "type": "SubSystem",
+      "parameters": {
+        "Position": "[-50, 1632, 20, 1678]",
+        "ZOrder": "100000",
+        "LibrarySourceProduct": null,
+        "ErrorFcn": "Stateflow.Translate.translate",
+        "PermitHierarchicalResolution": "ExplicitOnly",
+        "TreatAsAtomicUnit": "on",
+        "SystemSampleTime": "FocDiscrTime*10",
+        "SFBlockType": "MATLAB Function",
+        "ContentPreviewEnabled": "on"
+      }
+    },
+    {
+      "name": "sat_signed3",
+      "type": "SubSystem",
+      "parameters": {
+        "Position": "[-125, 1682, -55, 1728]",
+        "ZOrder": "100000",
+        "LibrarySourceProduct": null,
+        "ErrorFcn": "Stateflow.Translate.translate",
+        "PermitHierarchicalResolution": "ExplicitOnly",
+        "TreatAsAtomicUnit": "on",
+        "SystemSampleTime": "FocDiscrTime",
+        "SFBlockType": "MATLAB Function",
+        "ContentPreviewEnabled": "on"
+      }
+    }
+  ],
+  "connections": [
+    [
+      {
+        "role": "Src",
+        "port": "2525#out:1",
+        "block": "Gain9"
+      },
+      {
+        "role": "Dst",
+        "port": "2529#in:2",
+        "block": "Sum12"
+      }
+    ],
+    [
+      {
+        "role": "Src",
+        "port": "2529#out:1",
+        "block": "Sum12"
+      },
+      {
+        "role": "Dst",
+        "port": "2542#in:1",
+        "block": "Saturation2"
+      }
+    ],
+    [
+      {
+        "role": "Src",
+        "port": "2526#out:1",
+        "block": "Divide7"
+      },
+      {
+        "role": "Dst",
+        "port": "2529#in:1",
+        "block": "Sum12"
+      }
+    ],
+    [
+      {
+        "role": "Src",
+        "port": "2542#out:1",
+        "block": "Saturation2"
+      },
+      {
+        "role": "Dst",
+        "port": "2530#in:1",
+        "block": "Low-Pass Filter\n(Discrete or Continuous)7"
+      }
+    ],
+    [
+      {
+        "role": "Src",
+        "port": "2558#out:1",
+        "block": "Gain14"
+      },
+      {
+        "role": "Dst",
+        "port": "2559#in:1",
+        "block": "Sum"
+      }
+    ],
+    [
+      {
+        "role": "Src",
+        "port": "2561#out:1",
+        "block": "From85"
+      },
+      {
+        "role": "Dst",
+        "port": "2559#in:2",
+        "block": "Sum"
+      }
+    ],
+    [
+      {
+        "role": "Src",
+        "port": "2563#out:1",
+        "block": "sat_signed2"
+      },
+      {
+        "role": "Dst",
+        "port": "2564#in:2",
+        "block": "Divide8"
+      }
+    ],
+    [
+      {
+        "role": "Src",
+        "port": "2562#out:1",
+        "block": "From86"
+      },
+      {
+        "role": "Dst",
+        "port": "2563#in:1",
+        "block": "sat_signed2"
+      }
+    ],
+    [
+      {
+        "role": "Src",
+        "port": "2559#out:1",
+        "block": "Sum"
+      },
+      {
+        "role": "Dst",
+        "port": "2564#in:1",
+        "block": "Divide8"
+      }
+    ],
+    [
+      {
+        "role": "Src",
+        "port": "2554#out:1",
+        "block": "From82"
+      },
+      {
+        "role": "Dst",
+        "port": "2568#in:1",
+        "block": "sat_signed3"
+      }
+    ],
+    [
+      {
+        "role": "Src",
+        "port": "2564#out:1",
+        "block": "Divide8"
+      },
+      {
+        "role": "Dst",
+        "port": "2569#in:1",
+        "block": "Saturation3"
+      }
+    ],
+    [
+      {
+        "role": "Src",
+        "port": "2567#out:1",
+        "block": "Low-Pass Filter\n(Discrete or Continuous)9"
+      },
+      {
+        "role": "Dst",
+        "port": "2656#in:1",
+        "block": "Manual Switch2"
+      },
+      {
+        "role": "Dst",
+        "port": "2582#in:1",
+        "block": "ScopeLq"
+      }
+    ],
+    [
+      {
+        "role": "Src",
+        "port": "2568#out:1",
+        "block": "sat_signed3"
+      },
+      {
+        "role": "Dst",
+        "port": "2564#in:3",
+        "block": "Divide8"
+      }
+    ],
+    [
+      {
+        "role": "Src",
+        "port": "2569#out:1",
+        "block": "Saturation3"
+      },
+      {
+        "role": "Dst",
+        "port": "2567#in:1",
+        "block": "Low-Pass Filter\n(Discrete or Continuous)9"
+      }
+    ],
+    [
+      {
+        "role": "Src",
+        "port": "2656#out:1",
+        "block": "Manual Switch2"
+      },
+      {
+        "role": "Dst",
+        "port": "2565#in:1",
+        "block": "Goto38"
+      }
+    ],
+    [
+      {
+        "role": "Src",
+        "port": "2657#out:1",
+        "block": "Constant12"
+      },
+      {
+        "role": "Dst",
+        "port": "2656#in:2",
+        "block": "Manual Switch2"
+      }
+    ]
+  ],
+  "clampScripts": [
+    {
+      "xml": "simulink/stateflow/chart_116.xml",
+      "script": "function y = fcn(u)\n%#codegen\n\nif u >= 0 && u < 0.1\n    y = 0.1;\nelseif u < 0 && u > -0.1\n    y = -0.1;\nelse \n    y = u;\nend"
+    },
+    {
+      "xml": "simulink/stateflow/chart_137.xml",
+      "script": "function y = fcn(u)\n%#codegen\ns = max(abs(u), 0.1);      % floor модуля\n\nif u >= 0, y = s; else, y = -s; end"
+    },
+    {
+      "xml": "simulink/stateflow/chart_160.xml",
+      "script": "function y = fcn(u)\n%#codegen\ns = max(abs(u), 0.1);      % floor модуля\n\nif u >= 0, y = s; else, y = -s; end"
+    }
+  ]
+}

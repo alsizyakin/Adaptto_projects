@@ -1,0 +1,74 @@
+{
+  "UFW_V": 241.3324125212636,
+  "Udmax_V": 246.46390171382097,
+  "d_margin_V": 5.131489192557382,
+  "assumptions": "Frozen Id/Iq, fixed parameters and Vdc; only speed increase changes steady voltage. This is a necessary latency budget estimate, not a sufficient closed-loop stability or update-period guarantee. Entire d reserve is consumed in quoted limiting time; dynamic current voltage and all other errors/delays still need allocation.",
+  "rows": [
+    {
+      "profile": "slow",
+      "accel_mech_rad_s2": 143.1578947368421,
+      "Iq_A": 290.2007103,
+      "d_voltage_drift_V_per_s": 139.38187378493052,
+      "time_using_all_d_margin_s": 0.03681604396046066,
+      "drift_per_10us_V": 0.0013938187378493053,
+      "drift_per_100us_V": 0.013938187378493052,
+      "drift_per_200us_V": 0.027876374756986105,
+      "drift_per_1ms_V": 0.13938187378493053
+    },
+    {
+      "profile": "slow",
+      "accel_mech_rad_s2": 143.1578947368421,
+      "Iq_A": 300,
+      "d_voltage_drift_V_per_s": 144.08842105263156,
+      "time_using_all_d_margin_s": 0.03561347369253903,
+      "drift_per_10us_V": 0.0014408842105263157,
+      "drift_per_100us_V": 0.014408842105263157,
+      "drift_per_200us_V": 0.028817684210526315,
+      "drift_per_1ms_V": 0.14408842105263156
+    },
+    {
+      "profile": "slow",
+      "accel_mech_rad_s2": 143.1578947368421,
+      "Iq_A": 420,
+      "d_voltage_drift_V_per_s": 201.72378947368418,
+      "time_using_all_d_margin_s": 0.025438195494670742,
+      "drift_per_10us_V": 0.0020172378947368418,
+      "drift_per_100us_V": 0.020172378947368418,
+      "drift_per_200us_V": 0.040344757894736835,
+      "drift_per_1ms_V": 0.2017237894736842
+    },
+    {
+      "profile": "fast",
+      "accel_mech_rad_s2": 5920.0,
+      "Iq_A": 290.2007103,
+      "d_voltage_drift_V_per_s": 5763.8504276944805,
+      "time_using_all_d_margin_s": 0.0008902884030267869,
+      "drift_per_10us_V": 0.05763850427694481,
+      "drift_per_100us_V": 0.576385042769448,
+      "drift_per_200us_V": 1.152770085538896,
+      "drift_per_1ms_V": 5.76385042769448
+    },
+    {
+      "profile": "fast",
+      "accel_mech_rad_s2": 5920.0,
+      "Iq_A": 300,
+      "d_voltage_drift_V_per_s": 5958.48,
+      "time_using_all_d_margin_s": 0.0008612077564340876,
+      "drift_per_10us_V": 0.0595848,
+      "drift_per_100us_V": 0.5958479999999999,
+      "drift_per_200us_V": 1.1916959999999999,
+      "drift_per_1ms_V": 5.95848
+    },
+    {
+      "profile": "fast",
+      "accel_mech_rad_s2": 5920.0,
+      "Iq_A": 420,
+      "d_voltage_drift_V_per_s": 8341.872,
+      "time_using_all_d_margin_s": 0.0006151483974529197,
+      "drift_per_10us_V": 0.08341872,
+      "drift_per_100us_V": 0.8341872,
+      "drift_per_200us_V": 1.6683744,
+      "drift_per_1ms_V": 8.341872
+    }
+  ]
+}

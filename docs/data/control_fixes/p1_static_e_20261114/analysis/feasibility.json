@@ -1,0 +1,133 @@
+{
+  "scope": "Stationary voltage feasibility of logged current commands, using true plant parameters.\n\nThis is not a transient voltage predictor: di/dt terms are deliberately absent.\nUmin(Iq) minimizes steady |U| over unrestricted Id, so Umin>Umax is a\nnecessary impossibility test even before imposing the current circle.\n",
+  "cases": [
+    {
+      "id": "p1_static_150_nom_e",
+      "maxSteadyReferenceVoltage": 173.1474503784585,
+      "maxMinimumVoltageAtGivenIq": 38.33117809630579,
+      "referencePairOutsideVoltageCircle": {
+        "totalDuration": 0,
+        "longestDuration": 0,
+        "count": 0,
+        "over20ms": []
+      },
+      "requestedIqImpossibleAtAnyId": {
+        "totalDuration": 0,
+        "longestDuration": 0,
+        "count": 0,
+        "over20ms": []
+      },
+      "requestedIqImpossibleAfter50msSettled": {
+        "totalDuration": 0,
+        "longestDuration": 0,
+        "count": 0,
+        "over20ms": []
+      },
+      "worstSettledQFeasibilitySample": {
+        "time": 4.100083333333333,
+        "speed": 149.99999999999557,
+        "Idref": 0.0,
+        "Iqref": 63.0,
+        "minimumVoltage": 38.33117809630579,
+        "availableVoltage": 251.493777259001,
+        "unconstrainedOptimalId": -329.85800411972184
+      }
+    },
+    {
+      "id": "p1_static_200_nom_e",
+      "maxSteadyReferenceVoltage": 230.45038105630783,
+      "maxMinimumVoltageAtGivenIq": 48.89538161273108,
+      "referencePairOutsideVoltageCircle": {
+        "totalDuration": 0,
+        "longestDuration": 0,
+        "count": 0,
+        "over20ms": []
+      },
+      "requestedIqImpossibleAtAnyId": {
+        "totalDuration": 0,
+        "longestDuration": 0,
+        "count": 0,
+        "over20ms": []
+      },
+      "requestedIqImpossibleAfter50msSettled": {
+        "totalDuration": 0,
+        "longestDuration": 0,
+        "count": 0,
+        "over20ms": []
+      },
+      "worstSettledQFeasibilitySample": {
+        "time": 4.100083333333333,
+        "speed": 199.99999999999525,
+        "Idref": 0.0,
+        "Iqref": 63.0,
+        "minimumVoltage": 48.89538161273108,
+        "availableVoltage": 251.493777259001,
+        "unconstrainedOptimalId": -330.0685249310454
+      }
+    },
+    {
+      "id": "p1_static_250_nom_e",
+      "maxSteadyReferenceVoltage": 241.50041915397964,
+      "maxMinimumVoltageAtGivenIq": 59.46090061293064,
+      "referencePairOutsideVoltageCircle": {
+        "totalDuration": 0,
+        "longestDuration": 0,
+        "count": 0,
+        "over20ms": []
+      },
+      "requestedIqImpossibleAtAnyId": {
+        "totalDuration": 0,
+        "longestDuration": 0,
+        "count": 0,
+        "over20ms": []
+      },
+      "requestedIqImpossibleAfter50msSettled": {
+        "totalDuration": 0,
+        "longestDuration": 0,
+        "count": 0,
+        "over20ms": []
+      },
+      "worstSettledQFeasibilitySample": {
+        "time": 4.100083333333333,
+        "speed": 249.99999999999736,
+        "Idref": -57.18644119645069,
+        "Iqref": 63.0,
+        "minimumVoltage": 59.46090061293064,
+        "availableVoltage": 251.493777259001,
+        "unconstrainedOptimalId": -330.16469981520487
+      }
+    },
+    {
+      "id": "p1_static_2900_nom_e",
+      "maxSteadyReferenceVoltage": 241.52918298469277,
+      "maxMinimumVoltageAtGivenIq": 70.80644612818487,
+      "referencePairOutsideVoltageCircle": {
+        "totalDuration": 0,
+        "longestDuration": 0,
+        "count": 0,
+        "over20ms": []
+      },
+      "requestedIqImpossibleAtAnyId": {
+        "totalDuration": 0,
+        "longestDuration": 0,
+        "count": 0,
+        "over20ms": []
+      },
+      "requestedIqImpossibleAfter50msSettled": {
+        "totalDuration": 0,
+        "longestDuration": 0,
+        "count": 0,
+        "over20ms": []
+      },
+      "worstSettledQFeasibilitySample": {
+        "time": 4.100083333333333,
+        "speed": 303.6872898470084,
+        "Idref": -109.05638254928633,
+        "Iqref": 63.0,
+        "minimumVoltage": 70.80644612818487,
+        "availableVoltage": 251.493777259001,
+        "unconstrainedOptimalId": -330.2190364826829
+      }
+    }
+  ]
+}

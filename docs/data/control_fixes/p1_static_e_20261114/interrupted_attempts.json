@@ -1,0 +1,27 @@
+{
+  "observedUtc": "2026-11-14T20:36:13.936276+00:00",
+  "reason": "Processes ended with exit code 143 before data were saved. No model failure is inferred; cause unverified.",
+  "cases": [
+    {
+      "index": 1,
+      "id": "p1_static_150_nom_e",
+      "exitCode": 143,
+      "resultAccepted": false,
+      "matSaved": false
+    },
+    {
+      "index": 3,
+      "id": "p1_static_250_nom_e",
+      "exitCode": 143,
+      "resultAccepted": false,
+      "matSaved": false
+    },
+    {
+      "index": 4,
+      "id": "p1_static_2900_nom_e",
+      "exitCode": 143,
+      "resultAccepted": false,
+      "matSaved": false
+    }
+  ]
+}

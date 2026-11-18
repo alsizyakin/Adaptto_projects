@@ -1,0 +1,359 @@
+{
+  "maxReferenceCurrent": 420.00000000000006,
+  "maxMeasuredCurrent": 628.002117860785,
+  "referenceWithinLimit": true,
+  "measuredWithinLimit": false,
+  "dutyWithinLimit": true,
+  "matSha256": "08e7ee9708d64090745df45ffd36787b382021cd22af8ae2ff29628c52ac3a15",
+  "sourceSha256": "9509615cc9437673171f23a23f62be2f469bf0aeafa69e26622200a0969d4437",
+  "userSourceSha256": "09bcaf08a08941f3cf4c5e50e3b4bd5d64566815bc79fd19d89eeb48e0639924",
+  "completed": true,
+  "finite": true,
+  "coverage": true,
+  "fullResolution": true,
+  "signalCount": 63,
+  "elapsed": 231.622699,
+  "finalTime": 25,
+  "referenceObservationResidual": {
+    "d": 0,
+    "q": 0
+  },
+  "fwVerification": {
+    "cmdResidual": 0,
+    "trimResidual": 0,
+    "errorResidual": 0,
+    "nextStateResidual": 0
+  },
+  "id": "psic_lqe_saved_user",
+  "scenario": {
+    "stopTime": 25,
+    "VDC": 440,
+    "Is_max": 420,
+    "deltaLd": 0.05,
+    "deltaLq": 0.2,
+    "deltaPsi": 0.1,
+    "deltaRs": 0,
+    "id": "psic_lqe_saved_user",
+    "profile": "saved",
+    "description": "Saved speed and q profiles, user machine errors; C/E comparison",
+    "parameterMode": "PsiC_LqE",
+    "requireAgreedFluxLimit": true
+  },
+  "parameters": {
+    "Is_max": 420,
+    "FocDiscrTime": 8.333333333333333e-05,
+    "Ld": 0.00031,
+    "Lq": 0.000305,
+    "Psi": 0.1024,
+    "Rs": 0.02,
+    "PolePairs": 11,
+    "VDC": 440,
+    "mMaxPWM": 0.99,
+    "mMaxCurrent": 0.99,
+    "mFW": 0.95,
+    "deltaLd": 0.05,
+    "deltaLq": 0.2,
+    "deltaPsi": 0.1,
+    "deltaRs": 0
+  },
+  "parameterMode": "PsiC_LqE",
+  "parameterSources": {
+    "Psi": "C",
+    "Lq": "E"
+  },
+  "actualFwPeriod": 8.333333333321313e-05,
+  "peakTime": 1.3033333333333332,
+  "peakSpeed": 207.98762261245838,
+  "maxMeasuredSpeed": 437.9999999999945,
+  "dLimitDefinition": "Logged VectorBase/Gain output; Gain1 reserve already included.",
+  "dLimitRange": [
+    246.46390171382095,
+    246.46390171382095
+  ],
+  "fullVoltageLimitRange": [
+    251.493777259001,
+    251.493777259001
+  ],
+  "fwVoltageTargetRange": [
+    241.3324125212636,
+    241.3324125212636
+  ],
+  "agreedFluxLowerBoundResidual": 0.0,
+  "currentBudgetResidual": 0.0,
+  "qLimiterResidual": 0.0,
+  "tracking_d": {
+    "maxAbsoluteError": 493.0367198898231,
+    "prolongedCount": 1,
+    "activeAtEnd": false,
+    "settledTail": 23.407916666666665,
+    "recoveryObserved": true,
+    "episodeCount": 3,
+    "prolongedOrOpenEvents": [
+      {
+        "start": 1.308,
+        "stop": 1.5920833333333333,
+        "duration": 0.28408333333333324,
+        "open": false,
+        "prolonged": true
+      }
+    ]
+  },
+  "tracking_q": {
+    "maxAbsoluteError": 539.0628816991102,
+    "prolongedCount": 1,
+    "activeAtEnd": false,
+    "settledTail": 23.376666666666665,
+    "recoveryObserved": true,
+    "episodeCount": 4,
+    "prolongedOrOpenEvents": [
+      {
+        "start": 1.30725,
+        "stop": 1.6233333333333333,
+        "duration": 0.31608333333333327,
+        "open": false,
+        "prolonged": true
+      }
+    ]
+  },
+  "currentExcess": {
+    "totalDuration": 0.011833333333333584,
+    "longestDuration": 0.0015000000000000568,
+    "count": 11,
+    "over20ms": []
+  },
+  "dSaturationPositive": {
+    "totalDuration": 0.3194166666666667,
+    "longestDuration": 0.3194166666666667,
+    "count": 1,
+    "over20ms": [
+      {
+        "start": 1.30225,
+        "end": 1.6216666666666666,
+        "duration": 0.3194166666666667,
+        "open": false
+      }
+    ]
+  },
+  "dSaturationNegative": {
+    "totalDuration": 0,
+    "longestDuration": 0,
+    "count": 0,
+    "over20ms": []
+  },
+  "idFinalClamp": {
+    "totalDuration": 0,
+    "longestDuration": 0,
+    "count": 0,
+    "over20ms": []
+  },
+  "maxIdBeforeCurrentLimit": 330.21301781712805,
+  "fwProjectionBelowCurrentLimit": {
+    "totalDuration": 0,
+    "longestDuration": 0,
+    "count": 0,
+    "over20ms": []
+  },
+  "maxQErrorAfter50msSettled": 264.86424109890737,
+  "maxDErrorAfter50msSettled": 248.82765153284322,
+  "settledDuration": 2.7374166666666673,
+  "parameterModeVerified": true,
+  "selectedEstimatesMatchOutputs": false,
+  "parameterRanges": {
+    "Psi": {
+      "min": 0.1024,
+      "max": 0.1024,
+      "truePlant": 0.11264000000000002,
+      "initial": 0.1024
+    },
+    "Lq": {
+      "min": 0.00023518344763934324,
+      "max": 0.00037484603980802186,
+      "truePlant": 0.00036599999999999995,
+      "initial": 0.000305
+    }
+  },
+  "estimatorOutputRanges": {
+    "Psi": {
+      "min": 0.10217823072578884,
+      "max": 0.11307549827148317
+    },
+    "Lq": {
+      "min": 0.00023518344763934324,
+      "max": 0.00037484603980802186
+    }
+  },
+  "regressionPass": false,
+  "lqCurrentDenominatorResidual": 0.0,
+  "lqCurrentDenominatorPeriod": 8.333333333321313e-05,
+  "samples": [
+    {
+      "time": 0.0,
+      "speed": 0.0,
+      "Id": 0.0,
+      "Iq": 0.0,
+      "Idref": 0.0,
+      "Iqref": 420.0,
+      "Iq_request": 420.0,
+      "imeas": 0.0,
+      "iref": 420.0,
+      "Ud": 0.0,
+      "Uq": 251.49377725900098,
+      "Uq_limit": 251.49377725900098,
+      "Ud_raw": 0.0,
+      "Uq_raw": 768.5999999999999,
+      "integrator_d": 0.0,
+      "integrator_q": 0.0,
+      "integrator_fw": 0.0,
+      "Psi_used": 0.1024,
+      "Lq_used": 0.000305
+    },
+    {
+      "time": 0.005,
+      "speed": 1.3890070041516445,
+      "Id": 0.36572024062474284,
+      "Iq": 406.14674571953066,
+      "Idref": 0.0,
+      "Iqref": 408.45,
+      "Iq_request": 408.45,
+      "imeas": 406.1469103783254,
+      "iref": 408.45,
+      "Ud": -2.2787849142748198,
+      "Uq": 9.087981931118907,
+      "Uq_limit": 251.4834530129457,
+      "Ud_raw": -2.2787849142748198,
+      "Uq_raw": 9.087981931118907,
+      "integrator_d": -0.08714697595516127,
+      "integrator_q": 3.3067168693861824,
+      "integrator_fw": 0.0,
+      "Psi_used": 0.1024,
+      "Lq_used": 0.00024355599732596347
+    },
+    {
+      "time": 1.0,
+      "speed": 103.99999999999771,
+      "Id": -0.0004207279907291195,
+      "Iq": 419.9997912744484,
+      "Idref": 0.0,
+      "Iqref": 420.0,
+      "Iq_request": 420.0,
+      "imeas": 419.9997912746591,
+      "iref": 420.0,
+      "Ud": -175.99751894524363,
+      "Uq": 137.3560964414996,
+      "Uq_limit": 179.64964048146214,
+      "Ud_raw": -175.99751894524363,
+      "Uq_raw": 137.3560964414996,
+      "integrator_d": -4.811473760484566e-06,
+      "integrator_q": 20.21026368071737,
+      "integrator_fw": 0.0,
+      "Psi_used": 0.1024,
+      "Lq_used": 0.00036629700331539073
+    },
+    {
+      "time": 1.3033333333333332,
+      "speed": 207.98762261245838,
+      "Id": -442.7985099664023,
+      "Iq": -445.3270030092104,
+      "Idref": -10.17545339602806,
+      "Iqref": -42.0,
+      "Iq_request": -42.0,
+      "imeas": 628.002117860785,
+      "iref": 43.215041962431776,
+      "Ud": 246.46390171382095,
+      "Uq": 50.04662977663932,
+      "Uq_limit": 50.04662977663932,
+      "Ud_raw": 1173.7293035417968,
+      "Uq_raw": 680.5538197949124,
+      "integrator_d": 0.534059509537146,
+      "integrator_q": 22.23758417768014,
+      "integrator_fw": -0.0031631624825365426,
+      "Psi_used": 0.1024,
+      "Lq_used": 0.0003616992144027346
+    },
+    {
+      "time": 1.62175,
+      "speed": 207.99999999999744,
+      "Id": -271.2833020771351,
+      "Iq": -299.82038169911004,
+      "Idref": -274.94094545919717,
+      "Iqref": 239.24250000000012,
+      "Iq_request": 239.24250000000012,
+      "imeas": 404.335122476485,
+      "iref": 364.4578127798158,
+      "Ud": 245.33901859957257,
+      "Uq": 55.29815505601053,
+      "Uq_limit": 55.29815505601053,
+      "Ud_raw": 245.33901859957257,
+      "Uq_raw": 1050.5980371897808,
+      "integrator_d": 0.387333696394663,
+      "integrator_q": 22.23758417768014,
+      "integrator_fw": -0.036680706341674904,
+      "Psi_used": 0.1024,
+      "Lq_used": 0.00036699551940738104
+    },
+    {
+      "time": 8.5,
+      "speed": 377.61171428571896,
+      "Id": -174.35244846692285,
+      "Iq": -41.977363736047664,
+      "Idref": -174.37361713870712,
+      "Iqref": -42.0,
+      "Iq_request": -42.0,
+      "imeas": 179.33453474620956,
+      "iref": 179.36041467959538,
+      "Ud": 60.555759327823644,
+      "Uq": 233.64341163214107,
+      "Uq_limit": 244.094489925993,
+      "Ud_raw": 60.555759327823644,
+      "Uq_raw": 233.64341163214107,
+      "integrator_d": -3.490005257919618,
+      "integrator_q": 32.84896794201954,
+      "integrator_fw": -0.00808931480807732,
+      "Psi_used": 0.1024,
+      "Lq_used": 0.00036753950134689825
+    },
+    {
+      "time": 12.5,
+      "speed": 216.46885714285818,
+      "Id": -37.97837854060412,
+      "Iq": -41.97889301019216,
+      "Idref": -37.97405090147626,
+      "Iqref": -42.0,
+      "Iq_request": -42.0,
+      "imeas": 56.60905135165736,
+      "iref": 56.62180270768417,
+      "Ud": 35.81030280681145,
+      "Uq": 238.72535448797896,
+      "Uq_limit": 248.9311997578537,
+      "Ud_raw": 35.81030280681145,
+      "Uq_raw": 238.72535448797896,
+      "integrator_d": -0.7748583130471989,
+      "integrator_q": 22.96753403159971,
+      "integrator_fw": -0.009936085320392305,
+      "Psi_used": 0.1024,
+      "Lq_used": 0.00036592351351643775
+    },
+    {
+      "time": 24.5,
+      "speed": 14.263499999999848,
+      "Id": -2.033926520539353e-07,
+      "Iq": -41.98742749899616,
+      "Idref": 0.0,
+      "Iqref": -42.0,
+      "Iq_request": -42.0,
+      "imeas": 41.98742749899616,
+      "iref": 42.0,
+      "Ud": 2.409996709934363,
+      "Uq": 16.83255234165772,
+      "Uq_limit": 251.4822298212303,
+      "Ud_raw": 2.409996709934363,
+      "Uq_raw": 16.83255234165772,
+      "integrator_d": 0.0008547890215441287,
+      "integrator_q": 0.7891536283876329,
+      "integrator_fw": 0.0,
+      "Psi_used": 0.1024,
+      "Lq_used": 0.0003656994085880463
+    }
+  ],
+  "analysisFingerprint": "88295d732346dd096b87a4e95ba661db3160cae1469b76994516b7cd3fc668d6"
+}

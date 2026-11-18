@@ -1,0 +1,68 @@
+{
+  "completed": true,
+  "MATLABBatchExitCode": 0,
+  "sourceSha256": "60bbb1f7c5d6fe175ce04ba0ac768057a3ac8cda42f6dc769b733688134ad41d",
+  "parentSourceSha256": "a8a8f3fd1e44e9e3d0b41ac7553b9780b7bdd77f2045988236073330885a8920",
+  "rootModelsUnchanged": {
+    "ideal_source_drive_Idff_aug_param_F06qs2_rates.slx": true,
+    "ideal_source_drive_Idff_aug_param_F06_quasistatic.slx": true,
+    "svpwm_inv_ideal_switch_drive.slx": true,
+    "ideal_source_drive_Idff_aug_param_F06.slx": true,
+    "ideal_source_drive_Idff_aug_param_F06qs_test.slx": true,
+    "ideal_source_drive_Idff_aug_param_F06qs2.slx": true
+  },
+  "MATLABFunctionScriptsUnchanged": true,
+  "MATLABFunctionScriptCount": 11,
+  "onlyKpsiChangesAgainstCorresponding125Cases": true,
+  "cases": {
+    "gain1_k25_ffoff": {
+      "completed": true,
+      "finite": true,
+      "finalTime": 2.5,
+      "nativeSignalCount": 70,
+      "invariants": {
+        "nonFactorConfigurationUnchanged": true,
+        "ffPathsConsistent": true,
+        "sourceUnchanged": true
+      },
+      "sourceSha256": "60bbb1f7c5d6fe175ce04ba0ac768057a3ac8cda42f6dc769b733688134ad41d",
+      "modelSha256": "138cc37e77d824e5a298e648239227cae8fe97af4f61066a8d6491da24797c7e",
+      "nativePeakCurrent": 552.0612221779955,
+      "maxReferenceCurrent": 420.00000000000006,
+      "IdReferenceResidual": 0,
+      "IqReferenceResidual": 0,
+      "ffGainResidual": 0,
+      "parameterSelectionResidual": {
+        "Psi": 0,
+        "Lq": 0
+      },
+      "dutyViolationMax": 0
+    },
+    "gain1_k25_ffon": {
+      "completed": true,
+      "finite": true,
+      "finalTime": 2.5,
+      "nativeSignalCount": 70,
+      "invariants": {
+        "nonFactorConfigurationUnchanged": true,
+        "ffPathsConsistent": true,
+        "sourceUnchanged": true
+      },
+      "sourceSha256": "60bbb1f7c5d6fe175ce04ba0ac768057a3ac8cda42f6dc769b733688134ad41d",
+      "modelSha256": "13a6a81ae7bff174a261fc670f270a56042d853be37757831529732155605048",
+      "nativePeakCurrent": 500.3932595727904,
+      "maxReferenceCurrent": 420.00000000000006,
+      "IdReferenceResidual": 0,
+      "IqReferenceResidual": 0,
+      "ffGainResidual": 0,
+      "parameterSelectionResidual": {
+        "Psi": 0,
+        "Lq": 0
+      },
+      "dutyViolationMax": 0
+    }
+  },
+  "toolsSha256": {
+    "tools/fw_limiter/run_qstest_case.m": "452ae8460e14b4394c17927259249639f7440aa9b482901ec5ab9a43bffaa08e"
+  }
+}

@@ -25,6 +25,16 @@ if ~strcmp(spec.profile, 'saved')
         'rep_seq_y', ['Is_max*' mat2str(spec.iqFraction(:)', 16)]);
 end
 set_param(m, 'StopTime', num2str(spec.stopTime, 16));
+% Optional user-authorized diagnostic mode; keep nominal controller constants
+% in C even when the scenario changes the physical machine parameters.
+if isfield(spec,'parameterMode')
+    sources=parameter_sources(spec.parameterMode);
+    selectorNames={'Manual Switch','Manual Switch2'};parameterNames={'Psi','Lq'};
+    for k=1:2
+        setting=num2str(sources.(parameterNames{k}));
+        set_param([m '/' selectorNames{k}],'CurrentSetting',setting);
+    end
+end
 selection = struct();
 for pair = {'Manual Switch', 'Manual Switch2'}
     name = pair{1}; key = matlab.lang.makeValidName(name);
@@ -45,10 +55,40 @@ A = verify_f06_case(d.runs, spec.id, spec.profile, spec.deltaLd, sourceModel, ov
 assert(abs(A.controlStructure.actualSampleTime-A.parameters.FocDiscrTime)<1e-12);
 assert(A.speedProfile.maxMeasuredSpeed <= 450+1e-4, 'release450:speed', 'Speed exceeds test range.');
 A.releaseScenario = spec; A.parameterSelection = selection;
+if isfield(spec,'parameterMode')
+    % Validate selector effects from the actual parameter signals, not just
+    % the saved switch settings. These are diagnostic copies only.
+    R=load(fullfile(d.runs,['aug_' spec.id '.mat']),'Psi_used','Lq_used','Psi_est','Lq_est');
+    A.parameterMode=spec.parameterMode; A.parameterModeResidual=struct();
+    A.parameterSources=sources;
+    for key={'Psi','Lq'}
+        name=key{1};used=R.([name '_used']);
+        if ~sources.(name)
+            residual=max(abs(used.y-A.parameters.(name)));
+        else
+            estimate=R.([name '_est']);
+            assert(isequal(used.t,estimate.t),'release450:parameterGrid','Parameter observation grid differs.');
+            residual=max(abs(used.y-estimate.y));
+        end
+        assert(residual<1e-12,'release450:parameterSelection','Selected parameter differs from mode contract.');
+        A.parameterModeResidual.(name)=residual;
+    end
+end
 summary = struct('sourceSha256', A.sourceSha256); summary.(spec.id) = A;
 writejson(fullfile(d.runs, 'summary.json'), summary);
 fprintf('RELEASE450 %s: Imax=%.6f A, q prolonged=%d, complete=1\n', ...
     spec.id, A.maxMeasuredCurrent, A.tracking_q.prolongedCount);
+end
+
+function sources=parameter_sources(mode)
+switch mode
+    case 'E', flags=[true true];
+    case 'C', flags=[false false];
+    case 'PsiE_LqC', flags=[true false];
+    case 'PsiC_LqE', flags=[false true];
+    otherwise, error('release450:parameterMode','Unknown parameter mode: %s',mode);
+end
+sources=struct('Psi',flags(1),'Lq',flags(2));
 end
 
 function writejson(path, value)

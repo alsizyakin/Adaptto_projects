@@ -1,0 +1,320 @@
+{
+  "sourceSha256": "a85ec1e95f217d4093bf579a8c73a6cae570ecdb6bf163ee37126a68126abba5",
+  "c_saved_user": {
+    "currentLimit": 420,
+    "measuredLimit": 441,
+    "errorThreshold": 100,
+    "durationThreshold": 0.02,
+    "nonfinite": [],
+    "finite": true,
+    "completed": true,
+    "fullResolution": true,
+    "coverage": true,
+    "jointReferenceLog": true,
+    "maxReferenceCurrent": 420.00000000000006,
+    "maxMeasuredCurrent": 614.68706426089079,
+    "referenceWithinLimit": true,
+    "measuredWithinLimit": false,
+    "referenceExcess": [],
+    "tracking_d": {
+      "maxAbsoluteError": 478.32938935770756,
+      "events": [
+        {
+          "start": 1.3048333333333333,
+          "stop": 1.3069166666666667,
+          "duration": 0.002083333333333437,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 1.3074999999999999,
+          "stop": 1.3098333333333332,
+          "duration": 0.0023333333333332984,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 1.3101666666666667,
+          "stop": 1.6039999999999999,
+          "duration": 0.29383333333333317,
+          "open": false,
+          "prolonged": true
+        }
+      ],
+      "prolongedCount": 1,
+      "activeAtEnd": false,
+      "settledTail": 23.396,
+      "recoveryObserved": true
+    },
+    "tracking_q": {
+      "maxAbsoluteError": 571.24770414903537,
+      "events": [
+        {
+          "start": 0,
+          "stop": 0.00058333333333333327,
+          "duration": 0.00058333333333333327,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 1.3033333333333332,
+          "stop": 1.3063333333333333,
+          "duration": 0.0030000000000001137,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 1.3067499999999999,
+          "stop": 1.30925,
+          "duration": 0.0025000000000001688,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 1.3093333333333332,
+          "stop": 1.6375,
+          "duration": 0.32816666666666672,
+          "open": false,
+          "prolonged": true
+        }
+      ],
+      "prolongedCount": 1,
+      "activeAtEnd": false,
+      "settledTail": 23.3625,
+      "recoveryObserved": true
+    },
+    "dutyWithinLimit": true,
+    "minDuty": 0.0050000000000001432,
+    "maxDuty": 0.99499999999999988,
+    "referenceObservationResidual": {
+      "d": 0,
+      "q": 0
+    },
+    "fwVerification": {
+      "cmdResidual": 0,
+      "trimResidual": 0,
+      "errorResidual": 0,
+      "nextStateResidual": 0
+    },
+    "controlStructure": {
+      "source": "/home/alexey/Git/Matlab/Adaptto/tmp/control_p0_ce_20261114/c_saved_user/baseline_source.slx",
+      "sha256": "a85ec1e95f217d4093bf579a8c73a6cae570ecdb6bf163ee37126a68126abba5",
+      "parameters": {
+        "Is_max": 420,
+        "FocDiscrTime": 8.3333333333333331E-5,
+        "Ld": 0.00031,
+        "Lq": 0.000305,
+        "Psi": 0.1024,
+        "Rs": 0.02,
+        "PolePairs": 11,
+        "VDC": 440,
+        "mMaxPWM": 0.99,
+        "mMaxCurrent": 0.99,
+        "mFW": 0.95,
+        "deltaLd": 0.05,
+        "deltaLq": 0.2,
+        "deltaPsi": 0.1,
+        "deltaRs": 0
+      },
+      "fwBlock": "fw_trim",
+      "updateMethod": "Discrete",
+      "sampleTimeExpression": "FocDiscrTime",
+      "configuredFunctionSampleTime": 8.3333333333333331E-5,
+      "subsystemSampleTimeExpression": "-1",
+      "subsystemSampleTime": -1,
+      "directFeedthrough": true,
+      "legacyPIDCommented": "absent",
+      "idReferenceDelay": 4.1666666666666665E-5,
+      "timeDataScope": "Parameter",
+      "timeDataTunable": true,
+      "codeMatchesReferenceIgnoringComments": true,
+      "ffConnectionsConsistent": true,
+      "finalSumFFSource": "From58",
+      "projectionFFSource": "From58",
+      "inputs": {
+        "psi_ff": {
+          "block": "From58",
+          "port": 1
+        },
+        "eU": {
+          "block": "Sum11",
+          "port": 1
+        },
+        "Ufw": {
+          "block": "From65",
+          "port": 1
+        },
+        "psi_min": {
+          "block": "Max1",
+          "port": 1
+        },
+        "psi_max": {
+          "block": "Constant16",
+          "port": 1,
+          "value": 0
+        },
+        "Kpsi": {
+          "block": "Constant17",
+          "port": 1,
+          "value": 2.5
+        }
+      },
+      "dLimitGain": 0.98,
+      "qBudgetGain": 0.95,
+      "speedProfile": {
+        "block": "1-D Lookup Table5",
+        "time": [
+          0,
+          0.3,
+          1,
+          1.3,
+          2,
+          2.3,
+          3,
+          3.3,
+          4,
+          4.3,
+          5,
+          5.3,
+          6,
+          6.3,
+          7,
+          14,
+          24
+        ],
+        "speed": [
+          0,
+          104,
+          104,
+          208,
+          208,
+          312,
+          312,
+          416,
+          416,
+          420,
+          420,
+          424,
+          424,
+          438,
+          438,
+          156,
+          21
+        ]
+      },
+      "stopTime": 25,
+      "actualSampleTime": 8.3333333333213133E-5,
+      "periodToIntegrationStepRatio": 0.9999999999985576
+    },
+    "sourceSha256": "a85ec1e95f217d4093bf579a8c73a6cae570ecdb6bf163ee37126a68126abba5",
+    "modelSha256": "75ccf2e7b084f4f17fa3d5021b460a70132cc2729828d1066def768d28aa9481",
+    "matSha256": "1ec1003fbb5e50d82a71784ba0c1d4ae01d240f102633c43bb6111b2abdd15b6",
+    "parameters": {
+      "Is_max": 420,
+      "FocDiscrTime": 8.3333333333333331E-5,
+      "Ld": 0.00031,
+      "Lq": 0.000305,
+      "Psi": 0.1024,
+      "Rs": 0.02,
+      "PolePairs": 11,
+      "VDC": 440,
+      "mMaxPWM": 0.99,
+      "mMaxCurrent": 0.99,
+      "mFW": 0.95,
+      "deltaLd": 0.05,
+      "deltaLq": 0.2,
+      "deltaPsi": 0.1,
+      "deltaRs": 0
+    },
+    "overrides": {
+      "deltaLd": 0.05,
+      "deltaLq": 0.2,
+      "deltaPsi": 0.1,
+      "deltaRs": 0,
+      "VDC": 440,
+      "Is_max": 420
+    },
+    "finalTime": 25,
+    "elapsed": 279.404624,
+    "signalCount": 63,
+    "speedProfile": {
+      "block": "1-D Lookup Table5",
+      "time": [
+        0,
+        0.3,
+        1,
+        1.3,
+        2,
+        2.3,
+        3,
+        3.3,
+        4,
+        4.3,
+        5,
+        5.3,
+        6,
+        6.3,
+        7,
+        14,
+        24
+      ],
+      "speed": [
+        0,
+        104,
+        104,
+        208,
+        208,
+        312,
+        312,
+        416,
+        416,
+        420,
+        420,
+        424,
+        424,
+        438,
+        438,
+        156,
+        21
+      ],
+      "maxMeasuredSpeed": 437.99999999999432
+    },
+    "userSourceSha256": "09bcaf08a08941f3cf4c5e50e3b4bd5d64566815bc79fd19d89eeb48e0639924",
+    "profileSelection": "saved",
+    "releaseScenario": {
+      "stopTime": 25,
+      "VDC": 440,
+      "Is_max": 420,
+      "deltaLd": 0.05,
+      "deltaLq": 0.2,
+      "deltaPsi": 0.1,
+      "deltaRs": 0,
+      "id": "c_saved_user",
+      "profile": "saved",
+      "description": "Saved speed and q profiles, user machine errors; C/E comparison",
+      "parameterMode": "C",
+      "requireAgreedFluxLimit": true
+    },
+    "parameterSelection": {
+      "ManualSwitch": {
+        "setting": "0",
+        "inputs": [
+          "Low-Pass Filter\n(Discrete or Continuous)7",
+          "Constant6"
+        ]
+      },
+      "ManualSwitch2": {
+        "setting": "0",
+        "inputs": [
+          "Low-Pass Filter\n(Discrete or Continuous)9",
+          "Constant12"
+        ]
+      }
+    },
+    "parameterMode": "C",
+    "parameterModeResidual": {
+      "Psi": 0,
+      "Lq": 0
+    }
+  }
+}

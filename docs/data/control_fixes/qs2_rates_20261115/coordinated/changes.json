@@ -1,0 +1,68 @@
+{
+  "sourceSha256": "e5dd09fcb8cd3253f683bba4c71eef2ff2b3b11cb9c043508296e806323dc345",
+  "caseName": "coordinated",
+  "workspace": {
+    "piBandwidth": 3000
+  },
+  "blocks": [
+    {
+      "path": "Low-Pass Filter (Discrete or Continuous)1",
+      "parameter": "T",
+      "old": "FocDiscrTime*10",
+      "new": "0.00083333333333333339"
+    },
+    {
+      "path": "Low-Pass Filter (Discrete or Continuous)4",
+      "parameter": "T",
+      "old": "FocDiscrTime*10",
+      "new": "0.00083333333333333339"
+    },
+    {
+      "path": "Low-Pass Filter (Discrete or Continuous)5",
+      "parameter": "T",
+      "old": "FocDiscrTime*20",
+      "new": "0.0016666666666666668"
+    },
+    {
+      "path": "Low-Pass Filter (Discrete or Continuous)7",
+      "parameter": "T",
+      "old": "FocDiscrTime*20000",
+      "new": "1.6666666666666667"
+    },
+    {
+      "path": "Low-Pass Filter (Discrete or Continuous)8",
+      "parameter": "T",
+      "old": "FocDiscrTime*100",
+      "new": "0.0083333333333333332"
+    },
+    {
+      "path": "Low-Pass Filter (Discrete or Continuous)9",
+      "parameter": "T",
+      "old": "FocDiscrTime*200",
+      "new": "0.016666666666666666"
+    },
+    {
+      "path": "sat_signed1",
+      "parameter": "SystemSampleTime",
+      "old": "FocDiscrTime*10",
+      "new": "FocDiscrTime"
+    },
+    {
+      "path": "sat_signed2",
+      "parameter": "SystemSampleTime",
+      "old": "FocDiscrTime*10",
+      "new": "FocDiscrTime"
+    },
+    {
+      "path": "sat_signed5",
+      "parameter": "SystemSampleTime",
+      "old": "FocDiscrTime*10",
+      "new": "FocDiscrTime"
+    }
+  ],
+  "solver": {
+    "MaxStep": 2.5E-6,
+    "RelTol": 1E-5,
+    "AbsTol": 1E-7
+  }
+}

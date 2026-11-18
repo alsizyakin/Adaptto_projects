@@ -1,0 +1,25 @@
+{
+  "sourceSha256": "e5dd09fcb8cd3253f683bba4c71eef2ff2b3b11cb9c043508296e806323dc345",
+  "caseName": "aux_sync",
+  "workspace": {},
+  "blocks": [
+    {
+      "path": "sat_signed1",
+      "parameter": "SystemSampleTime",
+      "old": "FocDiscrTime*10",
+      "new": "FocDiscrTime"
+    },
+    {
+      "path": "sat_signed2",
+      "parameter": "SystemSampleTime",
+      "old": "FocDiscrTime*10",
+      "new": "FocDiscrTime"
+    },
+    {
+      "path": "sat_signed5",
+      "parameter": "SystemSampleTime",
+      "old": "FocDiscrTime*10",
+      "new": "FocDiscrTime"
+    }
+  ]
+}

@@ -1,0 +1,636 @@
+{
+  "date": "2026-11-13",
+  "source_count": 19,
+  "artifacts": [
+    {
+      "source_id": "B1",
+      "path": "books/B1_Sul_sample.pdf",
+      "kind": "publisher_sample",
+      "download_url": "https://media.wiley.com/product_data/excerpt/93/04705907/0470590793.pdf",
+      "bytes": 1217778,
+      "sha256": "caee8bf5ebf31c142159d5817de9138559bf4253234374687a476e07068a2e9f",
+      "pages": 35
+    },
+    {
+      "source_id": "B1",
+      "path": "web/B1_Wiley_publisher.html",
+      "kind": "text_snapshot",
+      "download_url": "https://www.wiley-vch.de/de/fachgebiete/ingenieurwesen/elektrotechnik-und-elektronik-10ee/regelungstechnik-10ee3/control-of-electric-machine-drive-systems-978-0-470-59079-9",
+      "bytes": 8059,
+      "sha256": "a7b7073adab84c7c7aa7b0a6b26d854da4fcccd1f1d1de56ed2b626d4b4e4a28"
+    },
+    {
+      "source_id": "B2",
+      "path": "web/B2_Springer.html",
+      "kind": "text_snapshot",
+      "download_url": "https://link.springer.com/chapter/10.1007/978-3-030-48977-9_7",
+      "bytes": 4599,
+      "sha256": "b5afda12431bd02a3f4963c26bd14140a9780e7f5557619a7fa8549ead35bd99"
+    },
+    {
+      "source_id": "M1",
+      "path": "papers/M1_Wallmark_2004.pdf",
+      "kind": "full_pdf",
+      "download_url": "https://publications.lib.chalmers.se/records/fulltext/2386.pdf",
+      "bytes": 2703094,
+      "sha256": "9b9fad42dc3f71ba1b01e5fd8b0f4c88a9e9dfe64f051ec1e0625ecbe766b5f1",
+      "pages": 127
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/1.html",
+      "kind": "lecture_html",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/1.html",
+      "bytes": 7120,
+      "sha256": "3b341788729a6bd4fefaa0744d34088eed7eb59b10427b2e059b65fe8ec5da0d"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/2.html",
+      "kind": "lecture_html",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/2.html",
+      "bytes": 7575,
+      "sha256": "1c8099b3173b5654d9e591b664eef7e024e44de17a42b622cfcbee699370bd11"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/3.html",
+      "kind": "lecture_html",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/3.html",
+      "bytes": 7509,
+      "sha256": "8562fa970a18a5de927c09cfbe84a5c1fcf9507469fccc64bb97294432d2b3cf"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/4.html",
+      "kind": "lecture_html",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/4.html",
+      "bytes": 5260,
+      "sha256": "aaf2f2a1e5c421fcc54e188f5b370e78892bf4279f37ed6799e1749603719978"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/5.html",
+      "kind": "lecture_html",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/5.html",
+      "bytes": 6373,
+      "sha256": "39e8aff560af2148b250c6f035370714e1835c2821c5590a71c987e8043c07d6"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/images/1.png",
+      "kind": "lecture_image",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/images/1.png",
+      "bytes": 2412,
+      "sha256": "b8878966f4f60bd96f1f9f944bd7640ff7f358697d133e30c1b0e7e2d130bdbe"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/images/10.png",
+      "kind": "lecture_image",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/images/10.png",
+      "bytes": 3486,
+      "sha256": "77d6cb55ce3bda46acea6d1276afe2f7f7f0e4496f4b0f86dc75c84df51c00b3"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/images/11.png",
+      "kind": "lecture_image",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/images/11.png",
+      "bytes": 330,
+      "sha256": "0842eff7cd692597352fe637e66e7666b952f2da8cf802d5197bd803744748e7"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/images/12.png",
+      "kind": "lecture_image",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/images/12.png",
+      "bytes": 3616,
+      "sha256": "4aec64bd483f01536a716e617573f08852bfb528a73b12f05157f561f3e809f2"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/images/13.JPG",
+      "kind": "lecture_image",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/images/13.JPG",
+      "bytes": 914,
+      "sha256": "e9d8616b76a0144029d7d7b1fa5b027a8b72288e06e124d7cb8f4fde6a6c26b1"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/images/14.png",
+      "kind": "lecture_image",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/images/14.png",
+      "bytes": 3298,
+      "sha256": "9ae1c4e16383f410025876e6b473a67e0e7333192f5b0b438c8b89b49669d923"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/images/16.JPG",
+      "kind": "lecture_image",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/images/16.JPG",
+      "bytes": 924,
+      "sha256": "d762835395208ecb68f2418852dbe8cf50e35359f63d2107dfc8a9e8d251a931"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/images/17.png",
+      "kind": "lecture_image",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/images/17.png",
+      "bytes": 5527,
+      "sha256": "9eae534137ad88d1c2c97a4be27cfd405926ef5d62d57897858ea3a68edc36a6"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/images/18.JPG",
+      "kind": "lecture_image",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/images/18.JPG",
+      "bytes": 2486,
+      "sha256": "bb85f50c6ad426654aa9f0248a02d0df57adc62bf3d2ceb05cb50e143299a09b"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/images/19.png",
+      "kind": "lecture_image",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/images/19.png",
+      "bytes": 4119,
+      "sha256": "a8dee4a9e00794b032ca7e1deb88da2ba0db535eb69742a0bf4fea397ed27bbe"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/images/2.png",
+      "kind": "lecture_image",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/images/2.png",
+      "bytes": 1948,
+      "sha256": "39421608694a6ef248b3bfe963db39f22fef2ff9cb7847c1a78356c92b2188e1"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/images/20.png",
+      "kind": "lecture_image",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/images/20.png",
+      "bytes": 1376,
+      "sha256": "2799dacc22329ef02aa0776a678c1d7a18111624735044139be8eb4eff37cb26"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/images/21.png",
+      "kind": "lecture_image",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/images/21.png",
+      "bytes": 2114,
+      "sha256": "9abfeba24bf21fd7ab9b1346f06d797acc2ab934fedbc032002ef92cead5cc43"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/images/22.png",
+      "kind": "lecture_image",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/images/22.png",
+      "bytes": 1484,
+      "sha256": "55afb49b4693247fbb7229bfbc81ca6f0115adab450db974d178c10d22c193bb"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/images/23.png",
+      "kind": "lecture_image",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/images/23.png",
+      "bytes": 335,
+      "sha256": "f5eb0c627c22560430d36d67c967ada0e3498f9e57c5db88bdad7505646b75d1"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/images/25.png",
+      "kind": "lecture_image",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/images/25.png",
+      "bytes": 298,
+      "sha256": "fa10f9066cbd7908820a3b194c81320e544b8245f9b943a405ddd97a1aac1f6d"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/images/26.png",
+      "kind": "lecture_image",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/images/26.png",
+      "bytes": 1708,
+      "sha256": "5b9f7fcda2f0592228c5df025a707caaaa967a1594077f6d0bf318d05f441f28"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/images/27.png",
+      "kind": "lecture_image",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/images/27.png",
+      "bytes": 1469,
+      "sha256": "578a2efde85f633d500c7e22f90032e9589106c8ec93009b16cb892d8c0a30d9"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/images/28.JPG",
+      "kind": "lecture_image",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/images/28.JPG",
+      "bytes": 1373,
+      "sha256": "cdf890bb95442a5d82f84559d9f0359557ae62d0c7317177711d9d4d9285430f"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/images/29.JPG",
+      "kind": "lecture_image",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/images/29.JPG",
+      "bytes": 1380,
+      "sha256": "ac326c87b1e76abeca9a3a5d7c35a516e97bf085c2c0d544961207efeb18c122"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/images/3.png",
+      "kind": "lecture_image",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/images/3.png",
+      "bytes": 1464,
+      "sha256": "caaa3259ac1e5a71d5da6a6effd7ed7053eae954ba065a9fb090d5e857827122"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/images/30.JPG",
+      "kind": "lecture_image",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/images/30.JPG",
+      "bytes": 1446,
+      "sha256": "838719c8efe6db0773f85f9e31ae957d8b60e4a7871397f3975e7b52ab364067"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/images/31.JPG",
+      "kind": "lecture_image",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/images/31.JPG",
+      "bytes": 1384,
+      "sha256": "78a3079bd9999f94643a94f787ae5c26ea5f9b151e33e6d601e3543f4fd4d0c5"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/images/32.JPG",
+      "kind": "lecture_image",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/images/32.JPG",
+      "bytes": 1177,
+      "sha256": "a47028b2b8399584e7298794b5521124e39179b7604a3e0c0b656d163d2cfff2"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/images/33.JPG",
+      "kind": "lecture_image",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/images/33.JPG",
+      "bytes": 1395,
+      "sha256": "f9c67b302d7ba4587da36a5b90600fa7799b995580f22ef4770ea65656037df5"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/images/33.png",
+      "kind": "lecture_image",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/images/33.png",
+      "bytes": 29341,
+      "sha256": "0be4bd6e7a262f6b34241903b76695f274d9faff55a177781249e080da9fcb97"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/images/34.png",
+      "kind": "lecture_image",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/images/34.png",
+      "bytes": 2511,
+      "sha256": "bc2ae9a6be9c0f44ab12d4af306cf4bc09f4dcde32920cd2bc2023fa92c48e16"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/images/35.png",
+      "kind": "lecture_image",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/images/35.png",
+      "bytes": 16694,
+      "sha256": "8effa4a233ecc6937cf8418ccb9cda25923d2b36b3f714e8eaf3be5c462b2221"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/images/36.png",
+      "kind": "lecture_image",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/images/36.png",
+      "bytes": 3996,
+      "sha256": "c7da38a9bce0880eec3bad630cf8173319977fa140f93fa474ff05a1997a5179"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/images/37.png",
+      "kind": "lecture_image",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/images/37.png",
+      "bytes": 14807,
+      "sha256": "4c17c8eae4f41149555883726274ef4cee4eb3ace3cd94a901e22df03dc80a31"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/images/38.png",
+      "kind": "lecture_image",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/images/38.png",
+      "bytes": 17737,
+      "sha256": "a486d3f87a6ee36a92dce415d255ac623763b59a37d0ace3b5b0d188837ed3ae"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/images/4.png",
+      "kind": "lecture_image",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/images/4.png",
+      "bytes": 2491,
+      "sha256": "4f7b0d31f1fb7fcd17edf0e727d042b9359b5343e73cc0b9f327e2dd8a56ff33"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/images/42.JPG",
+      "kind": "lecture_image",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/images/42.JPG",
+      "bytes": 2165,
+      "sha256": "c83910ff7f9a6041f24e8da43f27aecfcfcabef365551886b3103ea6e6b1078e"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/images/44.png",
+      "kind": "lecture_image",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/images/44.png",
+      "bytes": 1877,
+      "sha256": "cd8ee5911bb6478acd3d88e0eda57937bd4f3c856e99275a1548d5254778edcd"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/images/45.JPG",
+      "kind": "lecture_image",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/images/45.JPG",
+      "bytes": 927,
+      "sha256": "67db68ceacb1fe88ee589eefa04e984bd99a5e834dc116c4cf4040d0e9a2748d"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/images/46.JPG",
+      "kind": "lecture_image",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/images/46.JPG",
+      "bytes": 930,
+      "sha256": "4eea2a9f56cf404607c65ca3716132961dba02f1da7f0a6de87876c620dfe933"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/images/5.png",
+      "kind": "lecture_image",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/images/5.png",
+      "bytes": 410,
+      "sha256": "0c343e40950e5c704c1cc01883194ab8d35b07ce0c97f22d8d4166cd56b6b732"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/images/6.png",
+      "kind": "lecture_image",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/images/6.png",
+      "bytes": 2462,
+      "sha256": "a8568ab1ba6023d0e83394981c007449d8e9f6943ae77bc3283603c8fe875514"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/images/7.png",
+      "kind": "lecture_image",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/images/7.png",
+      "bytes": 786,
+      "sha256": "5cf9164d6fa6a6f22355ad22a2d34bae9296e16c167a0d0571478bb92f9f5edb"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/images/8.png",
+      "kind": "lecture_image",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/images/8.png",
+      "bytes": 4045,
+      "sha256": "0cd9dd72ea95ebf02da0c63934780867870b60440bc8dbf7cb32eac28c9da53c"
+    },
+    {
+      "source_id": "L1",
+      "path": "lectures/NPTEL_L26/images/9.png",
+      "kind": "lecture_image",
+      "download_url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/images/9.png",
+      "bytes": 339,
+      "sha256": "a058e82786598da8355a9c5eb8dee7902932f870de5c5aadd97dd27f3e7e7947"
+    },
+    {
+      "source_id": "R1",
+      "path": "papers/R1_Bianchi_2022.pdf",
+      "kind": "full_pdf",
+      "download_url": "https://www.research.unipd.it/retrieve/be3c18a2-e09b-4259-8de4-109613377013/energies-15-01930.pdf",
+      "bytes": 1078539,
+      "sha256": "36972d3afa66bec367c4ef8de47d55daf9f32010b7485fc0266acd3a79e7a5fd",
+      "pages": 18
+    },
+    {
+      "source_id": "R3",
+      "path": "web/R3_Uniud.html",
+      "kind": "text_snapshot",
+      "download_url": "https://air.uniud.it/handle/11390/1064184",
+      "bytes": 5451,
+      "sha256": "70173a13e44f4ee47aeeddd1cf397d939d26fa264f30cb642b8a6d48a1470178"
+    },
+    {
+      "source_id": "A2",
+      "path": "application_notes/A2_NXP_AN12235.pdf",
+      "kind": "full_pdf",
+      "download_url": "https://www.nxp.com/docs/en/application-note/AN12235.pdf",
+      "bytes": 2858821,
+      "sha256": "ba1317775c41c9c12a46f903bf9d4b7474680a928576e1d7548b9e3c51095aeb",
+      "pages": 52
+    },
+    {
+      "source_id": "A3",
+      "path": "application_notes/A3_Microchip_AN2520C.pdf",
+      "kind": "full_pdf",
+      "download_url": "https://ww1.microchip.com/downloads/en/AppNotes/Sensorless-FOC-For-PMSM-using-PLL-Estimator-FW-AN-DS00002520C.pdf",
+      "bytes": 419394,
+      "sha256": "f3a71f706515fbdae7bd9fc2dc3eb327e2045490e213b91edce31a82ff2241e9",
+      "pages": 16
+    },
+    {
+      "source_id": "C1",
+      "path": "code/ti/motor1_drive.c",
+      "kind": "source_code",
+      "download_url": "https://raw.githubusercontent.com/TexasInstruments/motor-control-sdk/1f61c0e76d099b2f1c5f793a5ca8e7757568c27f/examples/tidm_02018_universal_motorcontrol/universal_motorcontrol/src_control/motor1_drive.c",
+      "bytes": 80498,
+      "sha256": "2ba5a7fb91a3a17d68f4c8caca9f307332f643d764b8bfa3ace3c2a9f8a677ab"
+    },
+    {
+      "source_id": "C1",
+      "path": "code/ti/pi.h",
+      "kind": "source_code",
+      "download_url": "https://raw.githubusercontent.com/TexasInstruments/motor-control-sdk/1f61c0e76d099b2f1c5f793a5ca8e7757568c27f/source/rtlibs/control/pi/include/pi.h",
+      "bytes": 16527,
+      "sha256": "71288dee0a91050701a19815348fff0bc698b80fb01c750b8fc3e7769596ea42"
+    },
+    {
+      "source_id": "C1",
+      "path": "code/ti/dcl_pi.h",
+      "kind": "source_code",
+      "download_url": "https://raw.githubusercontent.com/TexasInstruments/motor-control-sdk/1f61c0e76d099b2f1c5f793a5ca8e7757568c27f/source/rtlibs/dcl/pi/dcl_pi.h",
+      "bytes": 14586,
+      "sha256": "a5f51c3f93d5c43bd9e5be53b60508166ebdf66db8600f79e99327fe74713bc7"
+    },
+    {
+      "source_id": "C2",
+      "path": "application_notes/C2_TI_InstaSPIN_labs.pdf",
+      "kind": "full_pdf",
+      "download_url": "https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/171/1830.instaspin_5F00_labs.pdf",
+      "bytes": 5991393,
+      "sha256": "2fbd168ab1947ca36fa49de23559e1cbe8bb8e90edb1134acab380387ba0eb73",
+      "pages": 297
+    },
+    {
+      "source_id": "F1",
+      "path": "web/F1_ST_torque.html",
+      "kind": "text_snapshot",
+      "download_url": "https://community.st.com/stm32-mcus-motor-control-34/flux-weakening-torque-control-mode-122361",
+      "bytes": 3885,
+      "sha256": "dc5e6aabddc85d434f928a079c498fbbf193a335dcb648eca8731dc1464baf56"
+    },
+    {
+      "source_id": "F2",
+      "path": "web/F2_ST_oscillation.html",
+      "kind": "text_snapshot",
+      "download_url": "https://community.st.com/stm32-mcus-motor-control-34/mcsdk-6-4-0-flux-weakening-problem-155428",
+      "bytes": 6381,
+      "sha256": "2861b464fbb9f05d124cdac6d28e7209a3ec475784ec68b0f47f9313edc51864"
+    }
+  ],
+  "sources": [
+    {
+      "id": "B1",
+      "title": "Control of Electric Machine Drive Systems",
+      "url": "https://www.wiley-vch.de/de/fachgebiete/ingenieurwesen/elektrotechnik-und-elektronik-10ee/regelungstechnik-10ee3/control-of-electric-machine-drive-systems-978-0-470-59079-9",
+      "status": "partial",
+      "note": "Только издательский фрагмент главы 1 (35 страниц), не главы 4/5/7; плюс карточка/оглавление."
+    },
+    {
+      "id": "B2",
+      "title": "Advanced Electrical Drives: Control of Synchronous Machine Drives",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-48977-9_7",
+      "status": "metadata_only",
+      "note": "Локально только описание главы. Полный текст не получен."
+    },
+    {
+      "id": "M1",
+      "title": "On Control of Permanent-Magnet Synchronous Motors in Hybrid-Electric Vehicle Applications",
+      "url": "https://publications.lib.chalmers.se/records/fulltext/2386.pdf",
+      "status": "downloaded",
+      "note": "Полный PDF; выборочно прочитаны разделы 2.3 и ключевые страницы настройки, не вся диссертация."
+    },
+    {
+      "id": "L1",
+      "title": "Module 7, Lecture 26: Flux Weakening Control of PM Machines",
+      "url": "https://archive.nptel.ac.in/content/storage2/courses/108103009/module7/lec26/3.html",
+      "status": "downloaded",
+      "note": "Все 5 страниц лекции с 41 изображением. Удалены сценарии страницы; установлена UTF-8; содержание и изображения сохранены."
+    },
+    {
+      "id": "R1",
+      "title": "A Review about Flux-Weakening Operating Limits and Control Techniques for Synchronous Motor Drives",
+      "url": "https://www.mdpi.com/1996-1073/15/5/1930",
+      "status": "downloaded",
+      "note": "Полный PDF из официального репозитория университета Падуи; 18 страниц."
+    },
+    {
+      "id": "R2",
+      "title": "Comparison of Feedback Field-Weakening Techniques for Synchronous Machines with Permanent Magnets",
+      "url": "https://www.mdpi.com/2624-8921/5/4/91",
+      "status": "online_only",
+      "note": "Полный HTML прочитан онлайн. PDF MDPI: HTTP 403/429; университетская загрузка XML вернула HTML проверки доступа и не включена."
+    },
+    {
+      "id": "R3",
+      "title": "Adaptive Flux-Weakening Controller for Interior Permanent Magnet Synchronous Motor Drives",
+      "url": "https://air.uniud.it/handle/11390/1064184",
+      "status": "abstract_only",
+      "note": "Локально аннотация учреждения. Полного текста в полученной карточке нет."
+    },
+    {
+      "id": "R4",
+      "title": "Analytical Design and Autotuning of Adaptive Flux-Weakening Voltage Regulation Loop in IPMSM Drives With Accurate Torque Regulation",
+      "url": "https://bia.unibz.it/esploro/outputs/journalArticle/Analytical-Design-and-Autotuning-of-Adaptive/991006906253801241",
+      "status": "online_only",
+      "note": "В каталоге Open Access; просмотрены постановка/выводы индексированного текста. Прямая карточка даёт оболочку приложения, локальный PDF не получен. Временные подписанные ссылки не сохранялись."
+    },
+    {
+      "id": "R5",
+      "title": "Design Criteria for Flux-Weakening Control Bandwidth and Voltage Margin in IPMSM Drives Considering Transient Conditions",
+      "url": "https://www.researchgate.net/publication/352041457_Design_Criteria_for_Flux-Weakening_Control_Bandwidth_and_Voltage_Margin_in_IPMSM_Drives_Considering_Transient_Conditions",
+      "status": "online_only",
+      "note": "Авторский полный текст доступен через веб-представление. Прямая загрузка PDF: HTTP 403; локального PDF нет."
+    },
+    {
+      "id": "R6",
+      "title": "Novel Antiwindup of a Current Regulator of a Surface-Mounted Permanent-Magnet Motor for Flux-Weakening Control",
+      "url": "https://doi.org/10.1109/TIA.2006.880836",
+      "status": "online_only",
+      "note": "Только аннотация онлайн; полный текст не получен."
+    },
+    {
+      "id": "A1",
+      "title": "AN-1090: IRMCF3xx Series Controller Dynamics and Tuning",
+      "url": "https://www.infineon.com/dgdl/Infineon-IRMCF3xx_Series_Controller_Dynamics_and_Tuning-AN-v01_00-EN.pdf?fileId=5546d462533600a401535595acd1103c",
+      "status": "online_only",
+      "note": "Раздел прочитан через веб-индекс. Прямая загрузка с официальных адресов дала HTTP 202 с нулевой длиной; файл не включён."
+    },
+    {
+      "id": "A2",
+      "title": "AN12235: 3-Phase Sensorless PMSM Motor Control Kit with S32K144",
+      "url": "https://www.nxp.com/docs/en/application-note/AN12235.pdf",
+      "status": "downloaded",
+      "note": "Полный PDF Rev.1, 06/2020; схема рис.40 проверена визуально."
+    },
+    {
+      "id": "A3",
+      "title": "AN2520: Sensorless FOC Using a PLL Estimator and Equation-based Flux Weakening",
+      "url": "https://onlinedocs.microchip.com/oxy/GUID-AAAF8F97-D139-4A93-A154-AA3C6EE6BB22-en-US-1/GUID-007091E0-0021-4359-A50B-127AF65C0B1C.html",
+      "status": "downloaded",
+      "note": "Полный PDF DS00002520C, 2017–2018, 16 страниц. Ревизия C не объявляется последней; онлайн-глава имеет другую нумерацию."
+    },
+    {
+      "id": "C1",
+      "title": "Motor Control SDK: TIDM-02018 motor1_drive.c, PI and DCL",
+      "url": "https://github.com/TexasInstruments/motor-control-sdk/blob/1f61c0e76d099b2f1c5f793a5ca8e7757568c27f/examples/tidm_02018_universal_motorcontrol/universal_motorcontrol/src_control/motor1_drive.c",
+      "status": "downloaded",
+      "note": "Три оригинальных исходных файла фиксированного коммита. Лицензионные заголовки сохранены; код не собирался."
+    },
+    {
+      "id": "C2",
+      "title": "InstaSPIN Projects and Labs: Lab 9, An Example in Automatic Field Weakening",
+      "url": "https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/171/1830.instaspin_5F00_labs.pdf",
+      "status": "downloaded",
+      "note": "Полный сборник на 297 страниц; изучен Lab9, особенно схема Sign(error) × Delta на с.182."
+    },
+    {
+      "id": "F1",
+      "title": "Flux Weakening Torque Control Mode",
+      "url": "https://community.st.com/stm32-mcus-motor-control-34/flux-weakening-torque-control-mode-122361",
+      "status": "downloaded",
+      "note": "Текст основной страницы без вложений/изображений; содержимое вопроса и ответа присутствует."
+    },
+    {
+      "id": "F2",
+      "title": "MCSDK 6.4.0 Flux weakening problem",
+      "url": "https://community.st.com/stm32-mcus-motor-control-34/mcsdk-6-4-0-flux-weakening-problem-155428",
+      "status": "downloaded",
+      "note": "Текст основной страницы без вложений/изображений; обсуждение присутствует."
+    },
+    {
+      "id": "F3",
+      "title": "About of the application of AMCLIB_FW_F16",
+      "url": "https://community.nxp.com/t5/S12-MagniV-Microcontrollers/About-of-the-application-of-AMCLIB-FW-F16/m-p/1206630",
+      "status": "online_only",
+      "note": "Прочитано онлайн; прямая загрузка HTTP 403. Локальной копии нет."
+    },
+    {
+      "id": "F4",
+      "title": "LAUNCHXL-F280049C: SDK speed PI dynamic update",
+      "url": "https://e2e.ti.com/support/microcontrollers/c2000-microcontrollers-group/c2000/f/c2000-microcontrollers-forum/1008687/launchxl-f280049c-sdk-speed-pi-dynamic-update",
+      "status": "online_only",
+      "note": "Прочитано онлайн; прямая загрузка HTTP 403. Локальной копии нет."
+    }
+  ],
+  "counts": {
+    "full_pdfs": 5,
+    "pdf_samples": 1,
+    "source_code_files": 3,
+    "text_snapshots": 5,
+    "lecture_pages": 5,
+    "lecture_images": 41
+  },
+  "total_artifact_bytes": 14591823
+}

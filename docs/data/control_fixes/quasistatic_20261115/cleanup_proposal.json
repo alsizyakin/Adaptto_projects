@@ -1,0 +1,20 @@
+{
+  "status": "proposed_only_not_deleted",
+  "candidates": [
+    {
+      "path": "tmp/control_quasistatic_20261115/cache_quasistatic_saved",
+      "bytes": 16333686
+    },
+    {
+      "path": "tmp/control_quasistatic_20261115/inspection/cache",
+      "bytes": 477138
+    }
+  ],
+  "candidateBytes": 16810824,
+  "preserve": [
+    "tmp/control_quasistatic_20261115/aug_quasistatic_saved.mat",
+    "tmp/control_quasistatic_20261115/analysis/plot_data.npz"
+  ],
+  "rawMatBytes": 226862081,
+  "userConfirmationRequired": true
+}

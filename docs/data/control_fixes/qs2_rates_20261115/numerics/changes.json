@@ -1,0 +1,11 @@
+{
+  "sourceSha256": "e5dd09fcb8cd3253f683bba4c71eef2ff2b3b11cb9c043508296e806323dc345",
+  "caseName": "numerics",
+  "workspace": {},
+  "blocks": [],
+  "solver": {
+    "MaxStep": 2.5E-6,
+    "RelTol": 1E-5,
+    "AbsTol": 1E-7
+  }
+}

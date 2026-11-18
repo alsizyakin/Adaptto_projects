@@ -1,0 +1,40 @@
+{
+  "verifiedUtc": "2026-11-13T23:13:58.976911+00:00",
+  "rootModelsUnchanged": {
+    "svpwm_inv_ideal_switch_drive.slx": "695db464c8fd244950fb829bdf75f9fd5cfc7774dd9632061cc246a353c22f55",
+    "ideal_source_drive_Idff_aug_param_F06.slx": "1b651a02493b80e8d162d4c68bd45724190b099da14b6b54a7ace53ece202bed"
+  },
+  "cleanupReceiptStatus": "complete",
+  "rawLogs": [
+    {
+      "path": "tmp/control_p0_20261114/sg2900_hold_nom/aug_sg2900_hold_nom.mat",
+      "bytes": 436234538,
+      "sha256": "a2f295adb892def620cc10e1417135549518d65c8fd1b53d5e1aa3b7a3018b52",
+      "completedSeconds": 25
+    },
+    {
+      "path": "tmp/control_p0_20261114/sg2900_hold_user/aug_sg2900_hold_user.mat",
+      "bytes": 431848037,
+      "sha256": "f95f4366f9cb8f37f11f96f6f01e2ec4202f138db964eafe24a0c770da8a2de9",
+      "completedSeconds": 25
+    }
+  ],
+  "compactArtifacts": 44,
+  "markdownLocalLinksValid": true,
+  "figureCount": 4,
+  "figuresVisuallyInspected": true,
+  "componentTestsPassed": true,
+  "dynamicCasesPassed": 0,
+  "dynamicCasesCompleted": 2,
+  "p0Closed": false,
+  "openItems": [
+    "P0-1: internal FW/current boundary consistency",
+    "P0-2: parameter-estimate validity and diagnostic fixed-parameter pair"
+  ],
+  "workingModelLogicEdited": false,
+  "newRawLogBytes": 868082575,
+  "all78PreviousLogsStillPresentWithOriginalSizes": true,
+  "gitDiffWhitespaceCheckPassed": true,
+  "postprocessingCorrectedUtc": "2026-11-14T19:03:47.221034+00:00",
+  "postprocessingCorrection": "Use Ulim directly for d saturation; verified full circle and q budget against logged Vdc. Raw runs and current metrics unchanged."
+}

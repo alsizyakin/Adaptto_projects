@@ -1,0 +1,33 @@
+{
+  "retrievedDate": "2026-11-15",
+  "files": [
+    {
+      "file": "TI_SPRACL1B_Fast_Current_Loop.pdf",
+      "url": "https://www.ti.com/lit/an/spracl1b/spracl1b.pdf",
+      "bytes": 2481918,
+      "sha256": "3b472510309237146898a350312191cec085c3604952e1488e33da87dd2e2348",
+      "textExtractionVerified": true
+    },
+    {
+      "file": "Hinkkanen_2016_discrete_current_control.pdf",
+      "url": "https://aaltodoc.aalto.fi/bitstreams/7dc81815-79ce-475b-9760-fa8f948e8023/download",
+      "bytes": 1792344,
+      "sha256": "8ba572700e3b24418e5e24e987d7c52af1f333fa789ea3290de0d9469c7caa18",
+      "textExtractionVerified": true
+    },
+    {
+      "file": "NXP_AN13038.pdf",
+      "url": "https://www.nxp.com/docs/en/application-note/AN13038.pdf",
+      "bytes": 2686269,
+      "sha256": "5dce49b781560762e8a64fe9f84efe4b6297ddce084779e7cb951ae01db198e3",
+      "textExtractionVerified": true
+    },
+    {
+      "file": "Imperix_PN142_delay.pdf",
+      "url": "https://imperix.com/doc/wp-content/uploads/post_to_pdf/PN142.pdf",
+      "bytes": 1287408,
+      "sha256": "ba075a7b8034fc0cdce1054cf21deea95d1b0b0207db0681e883aef7ca81cdfc",
+      "textExtractionVerified": true
+    }
+  ]
+}

@@ -1,0 +1,1640 @@
+{
+  "sourceSha256": "8316dd2b7ca2358c62cacfcb6b30cfbb861eae6e9a3a3762d332fe5c4301d37e",
+  "psic_lqe_sg2900_hold_user": {
+    "currentLimit": 420,
+    "measuredLimit": 441,
+    "errorThreshold": 100,
+    "durationThreshold": 0.02,
+    "nonfinite": [],
+    "finite": true,
+    "completed": true,
+    "fullResolution": true,
+    "coverage": true,
+    "jointReferenceLog": true,
+    "maxReferenceCurrent": 420.00000000000006,
+    "maxMeasuredCurrent": 518.82034195776271,
+    "referenceWithinLimit": true,
+    "measuredWithinLimit": false,
+    "referenceExcess": [],
+    "tracking_d": {
+      "maxAbsoluteError": 346.32786148644448,
+      "events": [
+        {
+          "start": 6.0155833333333328,
+          "stop": 6.0168333333333335,
+          "duration": 0.0012500000000006395,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 6.0174166666666666,
+          "stop": 6.01875,
+          "duration": 0.0013333333333331865,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 6.0192499999999995,
+          "stop": 6.0206666666666662,
+          "duration": 0.0014166666666666217,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 6.0210833333333333,
+          "stop": 6.0225833333333334,
+          "duration": 0.0015000000000000568,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 6.023,
+          "stop": 6.0245,
+          "duration": 0.0015000000000000568,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 6.0248333333333335,
+          "stop": 6.0264166666666661,
+          "duration": 0.0015833333333326038,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 6.026583333333333,
+          "stop": 6.26275,
+          "duration": 0.23616666666666664,
+          "open": false,
+          "prolonged": true
+        },
+        {
+          "start": 8.0150833333333331,
+          "stop": 8.0163333333333338,
+          "duration": 0.0012500000000006395,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 8.0169166666666669,
+          "stop": 8.01825,
+          "duration": 0.0013333333333331865,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 8.0187499999999989,
+          "stop": 8.0201666666666664,
+          "duration": 0.0014166666666675098,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 8.0206666666666671,
+          "stop": 8.0220833333333328,
+          "duration": 0.0014166666666657335,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 8.0224999999999991,
+          "stop": 8.024,
+          "duration": 0.0015000000000000568,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 8.0243333333333329,
+          "stop": 8.0259166666666673,
+          "duration": 0.0015833333333343802,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 8.0260833333333323,
+          "stop": 8.2663333333333338,
+          "duration": 0.24025000000000141,
+          "open": false,
+          "prolonged": true
+        },
+        {
+          "start": 11.017166666666666,
+          "stop": 11.0185,
+          "duration": 0.0013333333333331865,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.019083333333333,
+          "stop": 11.020416666666666,
+          "duration": 0.0013333333333331865,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.020916666666666,
+          "stop": 11.022333333333332,
+          "duration": 0.0014166666666657335,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.02275,
+          "stop": 11.024166666666666,
+          "duration": 0.0014166666666657335,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.024666666666667,
+          "stop": 11.026083333333332,
+          "duration": 0.0014166666666657335,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.0265,
+          "stop": 11.028,
+          "duration": 0.0015000000000000568,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.028333333333332,
+          "stop": 11.029916666666667,
+          "duration": 0.0015833333333343802,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.030166666666666,
+          "stop": 11.137666666666666,
+          "duration": 0.10749999999999993,
+          "open": false,
+          "prolonged": true
+        },
+        {
+          "start": 14.012583333333334,
+          "stop": 14.013833333333332,
+          "duration": 0.0012499999999988631,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 14.014416666666666,
+          "stop": 14.015749999999999,
+          "duration": 0.0013333333333331865,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 14.01625,
+          "stop": 14.017666666666667,
+          "duration": 0.0014166666666675098,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 14.018166666666666,
+          "stop": 14.019583333333333,
+          "duration": 0.0014166666666675098,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 14.02,
+          "stop": 14.0215,
+          "duration": 0.0015000000000000568,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 14.021833333333333,
+          "stop": 14.023416666666666,
+          "duration": 0.0015833333333326038,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 14.023666666666665,
+          "stop": 14.255666666666666,
+          "duration": 0.23200000000000109,
+          "open": false,
+          "prolonged": true
+        },
+        {
+          "start": 16.01125,
+          "stop": 16.012583333333332,
+          "duration": 0.0013333333333314101,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.013083333333334,
+          "stop": 16.014499999999998,
+          "duration": 0.0014166666666639571,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.015,
+          "stop": 16.016416666666665,
+          "duration": 0.0014166666666639571,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.016833333333334,
+          "stop": 16.018333333333334,
+          "duration": 0.0015000000000000568,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.018666666666665,
+          "stop": 16.02025,
+          "duration": 0.0015833333333361566,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.0205,
+          "stop": 16.022166666666667,
+          "duration": 0.0016666666666687036,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.022333333333332,
+          "stop": 16.172916666666666,
+          "duration": 0.15058333333333351,
+          "open": false,
+          "prolonged": true
+        },
+        {
+          "start": 20.015083333333333,
+          "stop": 20.016333333333332,
+          "duration": 0.0012499999999988631,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 20.016916666666667,
+          "stop": 20.01825,
+          "duration": 0.0013333333333314101,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 20.01875,
+          "stop": 20.020166666666665,
+          "duration": 0.0014166666666639571,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 20.020666666666667,
+          "stop": 20.022083333333331,
+          "duration": 0.0014166666666639571,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 20.0225,
+          "stop": 20.024,
+          "duration": 0.0015000000000000568,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 20.024333333333331,
+          "stop": 20.025916666666667,
+          "duration": 0.0015833333333361566,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 20.026083333333332,
+          "stop": 20.266333333333332,
+          "duration": 0.24024999999999963,
+          "open": false,
+          "prolonged": true
+        },
+        {
+          "start": 23.015083333333333,
+          "stop": 23.016333333333332,
+          "duration": 0.0012499999999988631,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 23.016916666666667,
+          "stop": 23.01825,
+          "duration": 0.0013333333333314101,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 23.01875,
+          "stop": 23.020166666666665,
+          "duration": 0.0014166666666639571,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 23.020666666666667,
+          "stop": 23.022083333333331,
+          "duration": 0.0014166666666639571,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 23.0225,
+          "stop": 23.024,
+          "duration": 0.0015000000000000568,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 23.024333333333331,
+          "stop": 23.025916666666667,
+          "duration": 0.0015833333333361566,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 23.026083333333332,
+          "stop": 23.266333333333332,
+          "duration": 0.24024999999999963,
+          "open": false,
+          "prolonged": true
+        }
+      ],
+      "prolongedCount": 7,
+      "activeAtEnd": false,
+      "settledTail": 1.733666666666668,
+      "recoveryObserved": true
+    },
+    "tracking_q": {
+      "maxAbsoluteError": 353.21714732516955,
+      "events": [
+        {
+          "start": 5.007,
+          "stop": 5.011333333333333,
+          "duration": 0.0043333333333333,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 6.0145833333333334,
+          "stop": 6.0164166666666663,
+          "duration": 0.0018333333333329094,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 6.0168333333333335,
+          "stop": 6.0183333333333335,
+          "duration": 0.0015000000000000568,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 6.0186666666666664,
+          "stop": 6.0203333333333333,
+          "duration": 0.0016666666666669272,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 6.0205,
+          "stop": 6.56525,
+          "duration": 0.54474999999999962,
+          "open": false,
+          "prolonged": true
+        },
+        {
+          "start": 7.003,
+          "stop": 7.0125,
+          "duration": 0.0095000000000000639,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 8.0140833333333337,
+          "stop": 8.0159166666666657,
+          "duration": 0.0018333333333320212,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 8.0163333333333338,
+          "stop": 8.0178333333333338,
+          "duration": 0.0015000000000000568,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 8.0181666666666658,
+          "stop": 8.0198333333333327,
+          "duration": 0.0016666666666669272,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 8.02,
+          "stop": 8.5689166666666665,
+          "duration": 0.54891666666666694,
+          "open": false,
+          "prolonged": true
+        },
+        {
+          "start": 11.016833333333333,
+          "stop": 11.017833333333334,
+          "duration": 0.0010000000000012221,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.018749999999999,
+          "stop": 11.01975,
+          "duration": 0.0010000000000012221,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.020666666666667,
+          "stop": 11.021583333333332,
+          "duration": 0.00091666666666512242,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.022583333333333,
+          "stop": 11.0235,
+          "duration": 0.00091666666666689878,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.024416666666665,
+          "stop": 11.025333333333332,
+          "duration": 0.00091666666666689878,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.026333333333334,
+          "stop": 11.02725,
+          "duration": 0.00091666666666689878,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.028166666666666,
+          "stop": 11.029166666666667,
+          "duration": 0.0010000000000012221,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.030083333333334,
+          "stop": 11.030999999999999,
+          "duration": 0.00091666666666512242,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.031916666666666,
+          "stop": 11.032916666666667,
+          "duration": 0.0010000000000012221,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.033833333333334,
+          "stop": 11.034749999999999,
+          "duration": 0.00091666666666512242,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.03575,
+          "stop": 11.036666666666667,
+          "duration": 0.00091666666666689878,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.037583333333332,
+          "stop": 11.038499999999999,
+          "duration": 0.00091666666666689878,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.0395,
+          "stop": 11.040416666666665,
+          "duration": 0.00091666666666512242,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.041333333333332,
+          "stop": 11.042333333333334,
+          "duration": 0.0010000000000012221,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.04325,
+          "stop": 11.044166666666666,
+          "duration": 0.00091666666666512242,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.045083333333332,
+          "stop": 11.046083333333334,
+          "duration": 0.0010000000000012221,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.046999999999999,
+          "stop": 11.047916666666666,
+          "duration": 0.00091666666666689878,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.048916666666667,
+          "stop": 11.049833333333334,
+          "duration": 0.00091666666666689878,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.050749999999999,
+          "stop": 11.051666666666666,
+          "duration": 0.00091666666666689878,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.052666666666667,
+          "stop": 11.053583333333332,
+          "duration": 0.00091666666666512242,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.054499999999999,
+          "stop": 11.0555,
+          "duration": 0.0010000000000012221,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.056416666666665,
+          "stop": 11.057333333333332,
+          "duration": 0.00091666666666689878,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.05825,
+          "stop": 11.05925,
+          "duration": 0.0010000000000012221,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.060166666666666,
+          "stop": 11.061083333333332,
+          "duration": 0.00091666666666689878,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.062,
+          "stop": 11.062999999999999,
+          "duration": 0.00099999999999944578,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.063916666666666,
+          "stop": 11.064916666666667,
+          "duration": 0.0010000000000012221,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.065833333333332,
+          "stop": 11.066749999999999,
+          "duration": 0.00091666666666689878,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.067666666666666,
+          "stop": 11.068666666666667,
+          "duration": 0.0010000000000012221,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.069583333333332,
+          "stop": 11.0705,
+          "duration": 0.00091666666666689878,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.071416666666666,
+          "stop": 11.072416666666665,
+          "duration": 0.00099999999999944578,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.073333333333332,
+          "stop": 11.074333333333334,
+          "duration": 0.0010000000000012221,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.075166666666666,
+          "stop": 11.076166666666666,
+          "duration": 0.00099999999999944578,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.077083333333333,
+          "stop": 11.078083333333334,
+          "duration": 0.0010000000000012221,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.078916666666666,
+          "stop": 11.079916666666666,
+          "duration": 0.00099999999999944578,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.080833333333333,
+          "stop": 11.081833333333332,
+          "duration": 0.00099999999999944578,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.082666666666666,
+          "stop": 11.08375,
+          "duration": 0.0010833333333337691,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.084583333333333,
+          "stop": 11.085583333333332,
+          "duration": 0.00099999999999944578,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.086416666666667,
+          "stop": 11.0875,
+          "duration": 0.0010833333333337691,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.088333333333333,
+          "stop": 11.089416666666667,
+          "duration": 0.0010833333333337691,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.090166666666667,
+          "stop": 11.09125,
+          "duration": 0.0010833333333337691,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.092083333333333,
+          "stop": 11.093166666666667,
+          "duration": 0.0010833333333337691,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.094,
+          "stop": 11.095083333333333,
+          "duration": 0.0010833333333337691,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.095833333333333,
+          "stop": 11.096916666666667,
+          "duration": 0.0010833333333337691,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.097666666666667,
+          "stop": 11.098833333333333,
+          "duration": 0.0011666666666663161,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.099583333333333,
+          "stop": 11.100666666666667,
+          "duration": 0.0010833333333337691,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.101416666666667,
+          "stop": 11.102666666666666,
+          "duration": 0.0012499999999988631,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.103333333333333,
+          "stop": 11.1045,
+          "duration": 0.0011666666666663161,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.105166666666666,
+          "stop": 11.1065,
+          "duration": 0.0013333333333349628,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.107083333333334,
+          "stop": 11.108333333333333,
+          "duration": 0.0012499999999988631,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.108916666666666,
+          "stop": 11.110249999999999,
+          "duration": 0.0013333333333331865,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.110666666666667,
+          "stop": 11.112166666666667,
+          "duration": 0.0015000000000000568,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.112583333333333,
+          "stop": 11.113999999999999,
+          "duration": 0.0014166666666657335,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.11425,
+          "stop": 11.116083333333332,
+          "duration": 0.0018333333333320212,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 11.116249999999999,
+          "stop": 11.46425,
+          "duration": 0.34800000000000075,
+          "open": false,
+          "prolonged": true
+        },
+        {
+          "start": 13.003,
+          "stop": 13.012416666666667,
+          "duration": 0.0094166666666666288,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 14.011999999999999,
+          "stop": 14.013333333333334,
+          "duration": 0.0013333333333349628,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 14.014,
+          "stop": 14.01525,
+          "duration": 0.0012500000000006395,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 14.015833333333333,
+          "stop": 14.017166666666666,
+          "duration": 0.0013333333333331865,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 14.017666666666667,
+          "stop": 14.019,
+          "duration": 0.0013333333333331865,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 14.019583333333333,
+          "stop": 14.020916666666666,
+          "duration": 0.0013333333333331865,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 14.021416666666667,
+          "stop": 14.022916666666665,
+          "duration": 0.0014999999999982805,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 14.023249999999999,
+          "stop": 14.024833333333333,
+          "duration": 0.0015833333333343802,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 14.025083333333333,
+          "stop": 14.559666666666667,
+          "duration": 0.53458333333333385,
+          "open": false,
+          "prolonged": true
+        },
+        {
+          "start": 16.010916666666667,
+          "stop": 16.011833333333332,
+          "duration": 0.00091666666666512242,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.012833333333333,
+          "stop": 16.013749999999998,
+          "duration": 0.00091666666666512242,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.01475,
+          "stop": 16.015666666666664,
+          "duration": 0.00091666666666512242,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.016583333333333,
+          "stop": 16.017583333333334,
+          "duration": 0.0010000000000012221,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.0185,
+          "stop": 16.019416666666665,
+          "duration": 0.00091666666666512242,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.020333333333333,
+          "stop": 16.021333333333335,
+          "duration": 0.0010000000000012221,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.02225,
+          "stop": 16.023166666666665,
+          "duration": 0.00091666666666512242,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.024166666666666,
+          "stop": 16.025083333333331,
+          "duration": 0.00091666666666512242,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.026,
+          "stop": 16.026916666666665,
+          "duration": 0.00091666666666512242,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.027916666666666,
+          "stop": 16.028833333333331,
+          "duration": 0.00091666666666512242,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.02975,
+          "stop": 16.03075,
+          "duration": 0.0010000000000012221,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.031666666666666,
+          "stop": 16.032583333333331,
+          "duration": 0.00091666666666512242,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.0335,
+          "stop": 16.034499999999998,
+          "duration": 0.00099999999999766942,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.035416666666666,
+          "stop": 16.036333333333332,
+          "duration": 0.00091666666666512242,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.037333333333333,
+          "stop": 16.038249999999998,
+          "duration": 0.00091666666666512242,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.039166666666667,
+          "stop": 16.040166666666668,
+          "duration": 0.0010000000000012221,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.041083333333333,
+          "stop": 16.041999999999998,
+          "duration": 0.00091666666666512242,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.042916666666667,
+          "stop": 16.043916666666664,
+          "duration": 0.00099999999999766942,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.044833333333333,
+          "stop": 16.045749999999998,
+          "duration": 0.00091666666666512242,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.046666666666667,
+          "stop": 16.047666666666665,
+          "duration": 0.00099999999999766942,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.048583333333333,
+          "stop": 16.0495,
+          "duration": 0.00091666666666512242,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.0505,
+          "stop": 16.051416666666665,
+          "duration": 0.00091666666666512242,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.052333333333333,
+          "stop": 16.053333333333335,
+          "duration": 0.0010000000000012221,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.05425,
+          "stop": 16.055166666666665,
+          "duration": 0.00091666666666512242,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.056083333333333,
+          "stop": 16.057083333333331,
+          "duration": 0.00099999999999766942,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.058,
+          "stop": 16.058916666666665,
+          "duration": 0.00091666666666512242,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.059833333333334,
+          "stop": 16.060833333333331,
+          "duration": 0.00099999999999766942,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.06175,
+          "stop": 16.06275,
+          "duration": 0.0010000000000012221,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.063583333333334,
+          "stop": 16.064583333333331,
+          "duration": 0.00099999999999766942,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.0655,
+          "stop": 16.066499999999998,
+          "duration": 0.00099999999999766942,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.067333333333334,
+          "stop": 16.068333333333332,
+          "duration": 0.00099999999999766942,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.06925,
+          "stop": 16.070249999999998,
+          "duration": 0.00099999999999766942,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.071166666666667,
+          "stop": 16.072166666666668,
+          "duration": 0.0010000000000012221,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.073,
+          "stop": 16.073999999999998,
+          "duration": 0.00099999999999766942,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.074916666666667,
+          "stop": 16.075916666666664,
+          "duration": 0.00099999999999766942,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.07675,
+          "stop": 16.077833333333334,
+          "duration": 0.0010833333333337691,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.078666666666667,
+          "stop": 16.079666666666665,
+          "duration": 0.00099999999999766942,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.0805,
+          "stop": 16.081583333333334,
+          "duration": 0.0010833333333337691,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.082416666666667,
+          "stop": 16.083416666666665,
+          "duration": 0.00099999999999766942,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.08425,
+          "stop": 16.085333333333331,
+          "duration": 0.0010833333333302164,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.086166666666667,
+          "stop": 16.08725,
+          "duration": 0.0010833333333337691,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.088,
+          "stop": 16.089083333333331,
+          "duration": 0.0010833333333302164,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.089916666666667,
+          "stop": 16.091,
+          "duration": 0.0010833333333337691,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.09175,
+          "stop": 16.092916666666667,
+          "duration": 0.0011666666666663161,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.093583333333331,
+          "stop": 16.094833333333334,
+          "duration": 0.0012500000000024158,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.095499999999998,
+          "stop": 16.096666666666668,
+          "duration": 0.0011666666666698688,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.097333333333331,
+          "stop": 16.098666666666666,
+          "duration": 0.0013333333333349628,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.099249999999998,
+          "stop": 16.1005,
+          "duration": 0.0012500000000024158,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.101083333333332,
+          "stop": 16.102416666666667,
+          "duration": 0.0013333333333349628,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.102999999999998,
+          "stop": 16.104333333333333,
+          "duration": 0.0013333333333349628,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.104833333333332,
+          "stop": 16.10625,
+          "duration": 0.0014166666666675098,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.1065,
+          "stop": 16.108249999999998,
+          "duration": 0.0017499999999976978,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.1085,
+          "stop": 16.113833333333332,
+          "duration": 0.005333333333332746,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 16.114,
+          "stop": 16.4785,
+          "duration": 0.3644999999999996,
+          "open": false,
+          "prolonged": true
+        },
+        {
+          "start": 20.014083333333332,
+          "stop": 20.015916666666666,
+          "duration": 0.0018333333333337976,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 20.016333333333332,
+          "stop": 20.017833333333332,
+          "duration": 0.0015000000000000568,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 20.018166666666666,
+          "stop": 20.019833333333331,
+          "duration": 0.0016666666666651508,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 20.02,
+          "stop": 20.569,
+          "duration": 0.54899999999999949,
+          "open": false,
+          "prolonged": true
+        },
+        {
+          "start": 21.003,
+          "stop": 21.0125,
+          "duration": 0.0094999999999991758,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 23.014083333333332,
+          "stop": 23.015916666666666,
+          "duration": 0.0018333333333337976,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 23.016333333333332,
+          "stop": 23.017833333333332,
+          "duration": 0.0015000000000000568,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 23.018166666666666,
+          "stop": 23.019833333333331,
+          "duration": 0.0016666666666651508,
+          "open": false,
+          "prolonged": false
+        },
+        {
+          "start": 23.02,
+          "stop": 23.569,
+          "duration": 0.54899999999999949,
+          "open": false,
+          "prolonged": true
+        }
+      ],
+      "prolongedCount": 7,
+      "activeAtEnd": false,
+      "settledTail": 1.4310000000000009,
+      "recoveryObserved": true
+    },
+    "dutyWithinLimit": true,
+    "minDuty": 0.0050008785752282126,
+    "maxDuty": 0.99499912142477187,
+    "referenceObservationResidual": {
+      "d": 0,
+      "q": 0
+    },
+    "fwVerification": {
+      "cmdResidual": 0,
+      "trimResidual": 0,
+      "errorResidual": 0,
+      "nextStateResidual": 0
+    },
+    "controlStructure": {
+      "source": "/home/alexey/Git/Matlab/Adaptto/tmp/control_p0_split_20261114/psic_lqe_sg2900_hold_user/baseline_source.slx",
+      "sha256": "8316dd2b7ca2358c62cacfcb6b30cfbb861eae6e9a3a3762d332fe5c4301d37e",
+      "parameters": {
+        "Is_max": 420,
+        "FocDiscrTime": 8.3333333333333331E-5,
+        "Ld": 0.00031,
+        "Lq": 0.000305,
+        "Psi": 0.1024,
+        "Rs": 0.02,
+        "PolePairs": 11,
+        "VDC": 440,
+        "mMaxPWM": 0.99,
+        "mMaxCurrent": 0.99,
+        "mFW": 0.95,
+        "deltaLd": 0.05,
+        "deltaLq": 0.2,
+        "deltaPsi": 0.1,
+        "deltaRs": 0
+      },
+      "fwBlock": "fw_trim",
+      "updateMethod": "Discrete",
+      "sampleTimeExpression": "FocDiscrTime",
+      "configuredFunctionSampleTime": 8.3333333333333331E-5,
+      "subsystemSampleTimeExpression": "-1",
+      "subsystemSampleTime": -1,
+      "directFeedthrough": true,
+      "legacyPIDCommented": "absent",
+      "idReferenceDelay": 4.1666666666666665E-5,
+      "timeDataScope": "Parameter",
+      "timeDataTunable": true,
+      "codeMatchesReferenceIgnoringComments": true,
+      "ffConnectionsConsistent": true,
+      "finalSumFFSource": "From58",
+      "projectionFFSource": "From58",
+      "inputs": {
+        "psi_ff": {
+          "block": "From58",
+          "port": 1
+        },
+        "eU": {
+          "block": "Sum11",
+          "port": 1
+        },
+        "Ufw": {
+          "block": "From65",
+          "port": 1
+        },
+        "psi_min": {
+          "block": "Max1",
+          "port": 1
+        },
+        "psi_max": {
+          "block": "Constant16",
+          "port": 1,
+          "value": 0
+        },
+        "Kpsi": {
+          "block": "Constant17",
+          "port": 1,
+          "value": 2.5
+        }
+      },
+      "dLimitGain": 0.98,
+      "qBudgetGain": 0.95,
+      "speedProfile": {
+        "block": "1-D Lookup Table5",
+        "time": [
+          0,
+          0.5,
+          1,
+          24,
+          25
+        ],
+        "speed": [
+          0,
+          200,
+          303.68728984701329,
+          303.68728984701329,
+          0
+        ]
+      },
+      "stopTime": 25,
+      "actualSampleTime": 8.3333333333213133E-5,
+      "periodToIntegrationStepRatio": 0.9999999999985576
+    },
+    "sourceSha256": "8316dd2b7ca2358c62cacfcb6b30cfbb861eae6e9a3a3762d332fe5c4301d37e",
+    "modelSha256": "1e29006a9557c5acdb7e70d70ef331e38f5af724069afe03f3606dcec4e381ef",
+    "matSha256": "de6fc8bab2077cc822ba8652cc34977eb6547ec6e31bdfebaf151fa93e1ff274",
+    "parameters": {
+      "Is_max": 420,
+      "FocDiscrTime": 8.3333333333333331E-5,
+      "Ld": 0.00031,
+      "Lq": 0.000305,
+      "Psi": 0.1024,
+      "Rs": 0.02,
+      "PolePairs": 11,
+      "VDC": 440,
+      "mMaxPWM": 0.99,
+      "mMaxCurrent": 0.99,
+      "mFW": 0.95,
+      "deltaLd": 0.05,
+      "deltaLq": 0.2,
+      "deltaPsi": 0.1,
+      "deltaRs": 0
+    },
+    "overrides": {
+      "deltaLd": 0.05,
+      "deltaLq": 0.2,
+      "deltaPsi": 0.1,
+      "deltaRs": 0,
+      "VDC": 440,
+      "Is_max": 420
+    },
+    "finalTime": 25,
+    "elapsed": 274.782961,
+    "signalCount": 63,
+    "speedProfile": {
+      "block": "1-D Lookup Table5",
+      "time": [
+        0,
+        0.5,
+        1,
+        24,
+        25
+      ],
+      "speed": [
+        0,
+        200,
+        303.68728984701329,
+        303.68728984701329,
+        0
+      ],
+      "maxMeasuredSpeed": 303.68728984700783
+    },
+    "userSourceSha256": "09bcaf08a08941f3cf4c5e50e3b4bd5d64566815bc79fd19d89eeb48e0639924",
+    "profileSelection": "hold",
+    "releaseScenario": {
+      "stopTime": 25,
+      "VDC": 440,
+      "Is_max": 420,
+      "deltaLd": 0.05,
+      "deltaLq": 0.2,
+      "deltaPsi": 0.1,
+      "deltaRs": 0,
+      "speedTime": [
+        0,
+        0.5,
+        1,
+        24,
+        25
+      ],
+      "speedValues": [
+        0,
+        200,
+        303.68728984701335,
+        303.68728984701335,
+        0
+      ],
+      "iqTime": [
+        0,
+        1.1,
+        1.11,
+        2,
+        2.01,
+        3,
+        3.01,
+        4,
+        4.01,
+        5,
+        5.01,
+        6,
+        6.01,
+        7,
+        7.01,
+        8,
+        8.01,
+        9,
+        9.01,
+        10,
+        10.01,
+        11,
+        11.01,
+        12,
+        12.01,
+        13,
+        13.01,
+        14,
+        14.01,
+        15,
+        15.01,
+        16,
+        16.01,
+        17,
+        17.01,
+        18,
+        18.01,
+        19,
+        19.01,
+        20,
+        20.01,
+        21,
+        21.01,
+        23,
+        23.01,
+        25
+      ],
+      "iqFraction": [
+        0,
+        0,
+        0.1,
+        0.1,
+        0,
+        0,
+        0.3,
+        0.3,
+        0,
+        0,
+        0.5,
+        0.5,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        -0.1,
+        -0.1,
+        0,
+        0,
+        -0.25,
+        -0.25,
+        0,
+        0,
+        1,
+        1,
+        -0.1,
+        -0.1,
+        1,
+        1,
+        -0.25,
+        -0.25,
+        0.1,
+        0.1,
+        -0.1,
+        -0.1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "id": "psic_lqe_sg2900_hold_user",
+      "profile": "hold",
+      "description": "Hold at 2900 rpm with 10 ms q changes",
+      "speedLimitRadPerSec": 303.68728984701335,
+      "parameterMode": "PsiC_LqE",
+      "requireAgreedFluxLimit": true
+    },
+    "parameterSelection": {
+      "ManualSwitch": {
+        "setting": "0",
+        "inputs": [
+          "Low-Pass Filter\n(Discrete or Continuous)7",
+          "Constant6"
+        ]
+      },
+      "ManualSwitch2": {
+        "setting": "1",
+        "inputs": [
+          "Low-Pass Filter\n(Discrete or Continuous)9",
+          "Constant12"
+        ]
+      }
+    },
+    "parameterMode": "PsiC_LqE",
+    "parameterModeResidual": {
+      "Psi": 0,
+      "Lq": 0
+    },
+    "parameterSources": {
+      "Psi": false,
+      "Lq": true
+    }
+  }
+}

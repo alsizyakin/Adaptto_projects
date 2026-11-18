@@ -1,0 +1,130 @@
+{
+  "scope": "Q0 saved Id=0 experiment, documentation artifacts; full MAT retained in project tmp.",
+  "files": [
+    {
+      "path": "docs/data/control_fixes/quasistatic_20261115/analysis.log",
+      "bytes": 3756,
+      "sha256": "85e90fe89d31863d6610ae0737fce289032c48bfa391211921530ef8635dda7c"
+    },
+    {
+      "path": "docs/data/control_fixes/quasistatic_20261115/aug_quasistatic_saved.slx",
+      "bytes": 181397,
+      "sha256": "cb5d2cc293cf6e5a62353360f4c4eebb69c72c3771b0c6dd491514b0b9e0fc48"
+    },
+    {
+      "path": "docs/data/control_fixes/quasistatic_20261115/cleanup_proposal.json",
+      "bytes": 522,
+      "sha256": "d91b390e247b0d3882e260b5f5e609e59af2d9b31f077b88059625c7343de9d2"
+    },
+    {
+      "path": "docs/data/control_fixes/quasistatic_20261115/configuration.json",
+      "bytes": 626071,
+      "sha256": "8e415dfbca2d30ec674fcccb7a57cd65e0e8be49d8dd9cac1905180db7271f11"
+    },
+    {
+      "path": "docs/data/control_fixes/quasistatic_20261115/functions/MATLABFunction.m",
+      "bytes": 124,
+      "sha256": "34b5e90476e6ec1ec7102ed3189a02ce914769f835acd651bb0cfc4078442544"
+    },
+    {
+      "path": "docs/data/control_fixes/quasistatic_20261115/functions/Min_smooth_ab.m",
+      "bytes": 91,
+      "sha256": "9109968a09e796af0814f1a76e7ba49aae1b9179aeb2a1b89273bb9258e14cb4"
+    },
+    {
+      "path": "docs/data/control_fixes/quasistatic_20261115/functions/SVPWM1.m",
+      "bytes": 5991,
+      "sha256": "12d6b9668027e82ffc0dc819983463ff76161a9060424d4da671925340704bb2"
+    },
+    {
+      "path": "docs/data/control_fixes/quasistatic_20261115/functions/fw_trim.m",
+      "bytes": 1076,
+      "sha256": "51ec02b29f73ebcbedce7f24f022f5d21e52ed347938d39ae7f63e2968a8f93e"
+    },
+    {
+      "path": "docs/data/control_fixes/quasistatic_20261115/functions/lim.m",
+      "bytes": 114,
+      "sha256": "964025389bf77507f71a3dbd646b008249a73794d7aee014170486c0a393d0a2"
+    },
+    {
+      "path": "docs/data/control_fixes/quasistatic_20261115/functions/lim1.m",
+      "bytes": 114,
+      "sha256": "964025389bf77507f71a3dbd646b008249a73794d7aee014170486c0a393d0a2"
+    },
+    {
+      "path": "docs/data/control_fixes/quasistatic_20261115/functions/sat_signed1.m",
+      "bytes": 113,
+      "sha256": "3161d90289b70445b8a2368c7f1954f184fa9cb6a7eb7b19cb5a1735170aefcd"
+    },
+    {
+      "path": "docs/data/control_fixes/quasistatic_20261115/functions/sat_signed2.m",
+      "bytes": 113,
+      "sha256": "3161d90289b70445b8a2368c7f1954f184fa9cb6a7eb7b19cb5a1735170aefcd"
+    },
+    {
+      "path": "docs/data/control_fixes/quasistatic_20261115/functions/sat_signed3.m",
+      "bytes": 114,
+      "sha256": "983885f9df07539b98626aa714a4998a6ef09cf70335ecb8b4869e0fe758d4fd"
+    },
+    {
+      "path": "docs/data/control_fixes/quasistatic_20261115/functions/sat_signed5.m",
+      "bytes": 114,
+      "sha256": "983885f9df07539b98626aa714a4998a6ef09cf70335ecb8b4869e0fe758d4fd"
+    },
+    {
+      "path": "docs/data/control_fixes/quasistatic_20261115/inspection.json",
+      "bytes": 1787,
+      "sha256": "4afaa3ca69a0953b43d64048a79747e15703b72b8b431cdcc41f70b536b798e3"
+    },
+    {
+      "path": "docs/data/control_fixes/quasistatic_20261115/run.log",
+      "bytes": 745,
+      "sha256": "b05a8c38ae87cf1d99da55c7e68cc6804eed03fa94692d97cbf096327e6368a5"
+    },
+    {
+      "path": "docs/data/control_fixes/quasistatic_20261115/source_manifest.json",
+      "bytes": 409,
+      "sha256": "d22e8e1368d229277b880a58f10073902b29a6af052d59f8059f539a7198174c"
+    },
+    {
+      "path": "docs/data/control_fixes/quasistatic_20261115/source_model.slx",
+      "bytes": 175480,
+      "sha256": "9f63c35cb80e0ebfc9f6830ffacc5292c08ef3bf99e4d5272777bdc8bac4cec2"
+    },
+    {
+      "path": "docs/data/control_fixes/quasistatic_20261115/sources.json",
+      "bytes": 369,
+      "sha256": "190b44a092acaa4a6938fa943d2818b77679680ba534283ef4ff8415502aec74"
+    },
+    {
+      "path": "docs/data/control_fixes/quasistatic_20261115/summary.json",
+      "bytes": 37502,
+      "sha256": "457c0995324f01d9dd0f94bb17f02077f99c4a0cab67148b165907a3216c8fa0"
+    },
+    {
+      "path": "docs/data/control_fixes/quasistatic_20261115/tool_manifest.json",
+      "bytes": 767,
+      "sha256": "e4f01edc228a35de0d78c4ad4fe7e9d6600ab2cf539dc6a92674ea09d501ad8a"
+    },
+    {
+      "path": "docs/data/control_fixes/quasistatic_20261115/verification.json",
+      "bytes": 1080,
+      "sha256": "c59ccaa8f2ba847763efe01ca1c267752696b1fe38379189416bc18295429ccd"
+    },
+    {
+      "path": "docs/img/control_fixes/quasistatic_20261115/quasistatic_budgets.png",
+      "bytes": 225239,
+      "sha256": "dc379276a418bf32d2f5a52f87d732f488ad82b5bebe931de1f7aa68ec016a5f"
+    },
+    {
+      "path": "docs/img/control_fixes/quasistatic_20261115/quasistatic_overview.png",
+      "bytes": 190362,
+      "sha256": "07be9be193d776608603d2003fb39072425eec44eea0bf11fdaf636addfd619e"
+    },
+    {
+      "path": "docs/img/control_fixes/quasistatic_20261115/quasistatic_transition.png",
+      "bytes": 266919,
+      "sha256": "a1beb3e89b4314790cecfc3b12c3a1bf37b32057ed277f346907e6da4d27c5d5"
+    }
+  ]
+}

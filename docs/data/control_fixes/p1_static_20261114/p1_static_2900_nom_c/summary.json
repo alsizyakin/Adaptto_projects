@@ -1,0 +1,270 @@
+{
+  "sourceSha256": "d32cfc73052bc7afcb02c2627eba1c93f43cda3e4e9198983f2c373598cb9276",
+  "p1_static_2900_nom_c": {
+    "currentLimit": 420,
+    "measuredLimit": 441,
+    "errorThreshold": 100,
+    "durationThreshold": 0.02,
+    "nonfinite": [],
+    "finite": true,
+    "completed": true,
+    "fullResolution": true,
+    "coverage": true,
+    "jointReferenceLog": true,
+    "maxReferenceCurrent": 126.06428117300727,
+    "maxMeasuredCurrent": 126.08715279380019,
+    "referenceWithinLimit": true,
+    "measuredWithinLimit": true,
+    "referenceExcess": [],
+    "tracking_d": {
+      "maxAbsoluteError": 0.22052452410101608,
+      "events": [],
+      "prolongedCount": 0,
+      "activeAtEnd": false,
+      "settledTail": 25,
+      "recoveryObserved": true
+    },
+    "tracking_q": {
+      "maxAbsoluteError": 0.16140525124765048,
+      "events": [],
+      "prolongedCount": 0,
+      "activeAtEnd": false,
+      "settledTail": 25,
+      "recoveryObserved": true
+    },
+    "dutyWithinLimit": true,
+    "minDuty": 0.023414008040170631,
+    "maxDuty": 0.97658599195982942,
+    "referenceObservationResidual": {
+      "d": 0,
+      "q": 0
+    },
+    "fwVerification": {
+      "cmdResidual": 0,
+      "trimResidual": 0,
+      "errorResidual": 0,
+      "nextStateResidual": 0
+    },
+    "controlStructure": {
+      "source": "/home/alexey/Git/Matlab/Adaptto/tmp/control_p1_static_20261114/p1_static_2900_nom_c/baseline_source.slx",
+      "sha256": "d32cfc73052bc7afcb02c2627eba1c93f43cda3e4e9198983f2c373598cb9276",
+      "parameters": {
+        "Is_max": 420,
+        "FocDiscrTime": 8.3333333333333331E-5,
+        "Ld": 0.00031,
+        "Lq": 0.000305,
+        "Psi": 0.1024,
+        "Rs": 0.02,
+        "PolePairs": 11,
+        "VDC": 440,
+        "mMaxPWM": 0.99,
+        "mMaxCurrent": 0.99,
+        "mFW": 0.95,
+        "deltaLd": 0,
+        "deltaLq": 0,
+        "deltaPsi": 0,
+        "deltaRs": 0
+      },
+      "fwBlock": "fw_trim",
+      "updateMethod": "Discrete",
+      "sampleTimeExpression": "FocDiscrTime",
+      "configuredFunctionSampleTime": 8.3333333333333331E-5,
+      "subsystemSampleTimeExpression": "-1",
+      "subsystemSampleTime": -1,
+      "directFeedthrough": true,
+      "legacyPIDCommented": "absent",
+      "idReferenceDelay": 4.1666666666666665E-5,
+      "timeDataScope": "Parameter",
+      "timeDataTunable": true,
+      "codeMatchesReferenceIgnoringComments": true,
+      "ffConnectionsConsistent": true,
+      "finalSumFFSource": "From58",
+      "projectionFFSource": "From58",
+      "inputs": {
+        "psi_ff": {
+          "block": "From58",
+          "port": 1
+        },
+        "eU": {
+          "block": "Sum11",
+          "port": 1
+        },
+        "Ufw": {
+          "block": "From65",
+          "port": 1
+        },
+        "psi_min": {
+          "block": "Max1",
+          "port": 1
+        },
+        "psi_max": {
+          "block": "Constant16",
+          "port": 1,
+          "value": 0
+        },
+        "Kpsi": {
+          "block": "Constant17",
+          "port": 1,
+          "value": 2.5
+        }
+      },
+      "dLimitGain": 0.98,
+      "qBudgetGain": 0.95,
+      "speedProfile": {
+        "block": "1-D Lookup Table5",
+        "time": [
+          0,
+          2,
+          25
+        ],
+        "speed": [
+          0,
+          303.68728984701329,
+          303.68728984701329
+        ]
+      },
+      "stopTime": 25,
+      "actualSampleTime": 8.3333333333213133E-5,
+      "periodToIntegrationStepRatio": 0.9999999999985576
+    },
+    "sourceSha256": "d32cfc73052bc7afcb02c2627eba1c93f43cda3e4e9198983f2c373598cb9276",
+    "modelSha256": "994f620583c9474f44dfbccefa51ba6b942e6d144495f74ca6bbd5f5e5599802",
+    "matSha256": "e3c2cdac5ff8388d985814051237b4dd5285734759155f1d7d6dc52e853d255b",
+    "parameters": {
+      "Is_max": 420,
+      "FocDiscrTime": 8.3333333333333331E-5,
+      "Ld": 0.00031,
+      "Lq": 0.000305,
+      "Psi": 0.1024,
+      "Rs": 0.02,
+      "PolePairs": 11,
+      "VDC": 440,
+      "mMaxPWM": 0.99,
+      "mMaxCurrent": 0.99,
+      "mFW": 0.95,
+      "deltaLd": 0,
+      "deltaLq": 0,
+      "deltaPsi": 0,
+      "deltaRs": 0
+    },
+    "overrides": {
+      "deltaLd": 0,
+      "deltaLq": 0,
+      "deltaPsi": 0,
+      "deltaRs": 0,
+      "VDC": 440,
+      "Is_max": 420
+    },
+    "finalTime": 25,
+    "elapsed": 237.430176,
+    "signalCount": 63,
+    "speedProfile": {
+      "block": "1-D Lookup Table5",
+      "time": [
+        0,
+        2,
+        25
+      ],
+      "speed": [
+        0,
+        303.68728984701329,
+        303.68728984701329
+      ],
+      "maxMeasuredSpeed": 303.6872898470084
+    },
+    "userSourceSha256": "09bcaf08a08941f3cf4c5e50e3b4bd5d64566815bc79fd19d89eeb48e0639924",
+    "profileSelection": "static_plateau",
+    "releaseScenario": {
+      "id": "p1_static_2900_nom_c",
+      "profile": "static_plateau",
+      "description": "Proposed diagnostic profile, not yet simulated; constant speed after 2 s and small q changes separated by plateaus",
+      "stopTime": 25,
+      "VDC": 440,
+      "Is_max": 420,
+      "deltaLd": 0,
+      "deltaLq": 0,
+      "deltaPsi": 0,
+      "deltaRs": 0,
+      "speedTime": [
+        0,
+        2,
+        25
+      ],
+      "speedValues": [
+        0,
+        303.68728984701335,
+        303.68728984701335
+      ],
+      "iqTime": [
+        0,
+        0.3,
+        4,
+        4.05,
+        6,
+        6.05,
+        8,
+        8.1,
+        10,
+        10.05,
+        12,
+        12.05,
+        14,
+        14.1,
+        16,
+        16.1,
+        20,
+        20.1,
+        26
+      ],
+      "iqFraction": [
+        0,
+        0.1,
+        0.1,
+        0.15,
+        0.15,
+        0.1,
+        0.1,
+        -0.1,
+        -0.1,
+        -0.15,
+        -0.15,
+        -0.1,
+        -0.1,
+        0.1,
+        0.1,
+        0,
+        0,
+        0.1,
+        0.1
+      ],
+      "parameterMode": "C",
+      "requireAgreedFluxLimit": true,
+      "speedLimitRadPerSec": 303.68728984701335
+    },
+    "parameterSelection": {
+      "ManualSwitch": {
+        "setting": "0",
+        "inputs": [
+          "Low-Pass Filter\n(Discrete or Continuous)7",
+          "Constant6"
+        ]
+      },
+      "ManualSwitch2": {
+        "setting": "0",
+        "inputs": [
+          "Low-Pass Filter\n(Discrete or Continuous)9",
+          "Constant12"
+        ]
+      }
+    },
+    "parameterMode": "C",
+    "parameterModeResidual": {
+      "Psi": 0,
+      "Lq": 0
+    },
+    "parameterSources": {
+      "Psi": false,
+      "Lq": false
+    }
+  }
+}
