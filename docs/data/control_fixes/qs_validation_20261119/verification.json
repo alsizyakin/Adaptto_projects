@@ -1,0 +1,28 @@
+{
+  "completed_unique": 154,
+  "models": {
+    "F06": 74,
+    "F07": 80
+  },
+  "references": 52,
+  "cases_with_plant_errors": 102,
+  "max_actual_input_difference_within_pairs": {
+    "q_A": 0.0,
+    "shaft_rad_s": 0.0020751953125
+  },
+  "max_command_difference_vs_manifest": {
+    "q_A": 1.5222345382426283e-05,
+    "speed_rad_s": 6.1002604525128845e-05
+  },
+  "plot_count": 110,
+  "per_case_comparison_plots": 102,
+  "highest_physical_current": {
+    "case": "T3_w450_F07_cc_440_ich_high",
+    "A": 964.0950080761631,
+    "t_s": 0.20558
+  },
+  "raw_mat_total_bytes": 2002067501,
+  "verified_local_documents": 4,
+  "broken_local_links": [],
+  "manifest_sha256": "50bece9c75e55aed9edae8d95858539619f3bc1391ec61337af245faa703fc74"
+}

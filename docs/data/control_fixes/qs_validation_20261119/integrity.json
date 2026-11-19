@@ -1,0 +1,47 @@
+{
+  "F06": {
+    "snapshot_sha256": "cc23c30ecfebe39cb8e49b3f4cacf8a66234b87ca5df5c3860033870f2753d73",
+    "root_at_check_sha256": "cc23c30ecfebe39cb8e49b3f4cacf8a66234b87ca5df5c3860033870f2753d73",
+    "blocks": 1625,
+    "nets": 1082,
+    "embedded_scripts": 10,
+    "topology_and_code_sha256": "8d5aeebe26cc1e7445c0b6b900f3642fe91970bb06b8f306634842148d8715aa",
+    "lanes": {
+      "runner_F06_Alpha": true,
+      "runner_F06_E": true,
+      "runner_F06_EstLq": true,
+      "runner_F06_EstW": true,
+      "runner_F06_Eval": true,
+      "runner_F06_N": true,
+      "runner_F06_P": true,
+      "runner_F06_S": true,
+      "runner_F06_Slow": true,
+      "runner_F06_Startup": true,
+      "runner_F06_T4A": true,
+      "runner_F06_T4W": true
+    }
+  },
+  "F07": {
+    "snapshot_sha256": "4dd7b5fe416ae3b2e6676265e5e3beeb26b8bdc8241940920cce4a729d5c90bd",
+    "root_at_check_sha256": "4dd7b5fe416ae3b2e6676265e5e3beeb26b8bdc8241940920cce4a729d5c90bd",
+    "blocks": 605,
+    "nets": 522,
+    "embedded_scripts": 10,
+    "topology_and_code_sha256": "ee8e62d86f7c20a4e9412836ce08b4c82716d3d7fc43c451bb07b22e5eaf6a8e",
+    "lanes": {
+      "runner_F07_Alpha": true,
+      "runner_F07_E": true,
+      "runner_F07_EstIch": true,
+      "runner_F07_EstLq": true,
+      "runner_F07_EstW": true,
+      "runner_F07_EstWIch": true,
+      "runner_F07_Eval": true,
+      "runner_F07_N": true,
+      "runner_F07_P": true,
+      "runner_F07_S": true,
+      "runner_F07_Slow": true,
+      "runner_F07_T4A": true,
+      "runner_F07_T4W": true
+    }
+  }
+}

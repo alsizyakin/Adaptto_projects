@@ -1,0 +1,375 @@
+{
+  "source_SHA256": "09dc13c32b631273a6a5637a1b9e6f35255cae71d3aa6cada9d5ad089c631a5f",
+  "machine": {
+    "Rs_Ohm": 0.026000000000000002,
+    "Ld_H": 0.000248,
+    "Lq_H": 0.000244,
+    "Psi_Wb": 0.08192
+  },
+  "UFW_V": 241.3324125212636,
+  "Umax_V": 248.95343607456664,
+  "Ismax_A": 420,
+  "samples": [
+    {
+      "t_s": 2.1,
+      "wm_rad_s": 791.2536842105259,
+      "ref_A": [
+        -218.26976721895048,
+        -3.979039320256561e-13
+      ],
+      "Uss_dq_for_ref_V": [
+        -5.675013947691868,
+        241.87048555462889
+      ],
+      "Uss_for_ref_V": 241.93705289958882,
+      "min_Uss_for_same_q_V": 8.587764135808646,
+      "dUss_dId_at_ref_V_per_A": 2.15733627194299,
+      "ref_derivative_A_per_s": [
+        272.89585614204407,
+        -4200.000000001066
+      ],
+      "U_for_tracking_with_ref_derivatives_V": 240.91095131765343,
+      "full_q_interval_at_Umax_A": [
+        -121.25954184390666,
+        113.17269326417535
+      ],
+      "id_at_min_Uss_A": -330.274662308901,
+      "id_interval_for_q_at_UFW_A": [
+        -420.0,
+        -218.5500393961432
+      ],
+      "id_interval_for_q_at_Umax_A": [
+        -420.0,
+        -215.01748868564772
+      ],
+      "measured_dq_A": [
+        -218.26589423726523,
+        1.0871129433559048
+      ],
+      "limited_dq_V": [
+        -8.526032175375171,
+        240.9729969673226
+      ],
+      "static_equilibrium_at_limited_U_A": [
+        -218.70165872036426,
+        1.3371736914365722
+      ]
+    },
+    {
+      "t_s": 2.15,
+      "wm_rad_s": 770.6747368421054,
+      "ref_A": [
+        -295.3466609594862,
+        -117.43261537239017
+      ],
+      "Uss_dq_for_ref_V": [
+        235.22929407762444,
+        70.48014940474013
+      ],
+      "Uss_for_ref_V": 245.56113750423134,
+      "min_Uss_for_same_q_V": 234.33976006365586,
+      "dUss_dId_at_ref_V_per_A": 0.6283301885534149,
+      "ref_derivative_A_per_s": [
+        -42.26906602084637,
+        -725.0198409184813
+      ],
+      "U_for_tracking_with_ref_derivatives_V": 245.50037761420617,
+      "full_q_interval_at_Umax_A": [
+        -124.49695457379195,
+        116.19423311535222
+      ],
+      "id_at_min_Uss_A": -330.2486493730056,
+      "id_interval_for_q_at_UFW_A": [
+        -357.678670891355,
+        -302.8186278546562
+      ],
+      "id_interval_for_q_at_Umax_A": [
+        -370.2188549155215,
+        -290.2784438304897
+      ],
+      "measured_dq_A": [
+        -329.67722995826176,
+        -125.8033789841602
+      ],
+      "limited_dq_V": [
+        248.9534360745666,
+        0.031622776601683
+      ],
+      "static_equilibrium_at_limited_U_A": [
+        -328.7680247199406,
+        -124.48756388281227
+      ]
+    },
+    {
+      "t_s": 2.3,
+      "wm_rad_s": 708.9378947368425,
+      "ref_A": [
+        -301.68702086258173,
+        -127.71870027526039
+      ],
+      "Uss_dq_for_ref_V": [
+        235.17791496121217,
+        52.05998749047262
+      ],
+      "Uss_for_ref_V": 240.87111487891468,
+      "min_Uss_for_same_q_V": 234.45684663079018,
+      "dUss_dId_at_ref_V_per_A": 0.44338124394812023,
+      "ref_derivative_A_per_s": [
+        -42.26906601898372,
+        -49.842378047294915
+      ],
+      "U_for_tracking_with_ref_derivatives_V": 240.85825161105126,
+      "full_q_interval_at_Umax_A": [
+        -135.33658870410952,
+        126.31109157959578
+      ],
+      "id_at_min_Uss_A": -330.23520181335823,
+      "id_interval_for_q_at_UFW_A": [
+        -359.80645579242224,
+        -300.6639478342942
+      ],
+      "id_interval_for_q_at_Umax_A": [
+        -373.5163787631387,
+        -286.9540248635778
+      ],
+      "measured_dq_A": [
+        -330.0117716965832,
+        -135.19538478257826
+      ],
+      "limited_dq_V": [
+        248.9534360745666,
+        0.03162277660168389
+      ],
+      "static_equilibrium_at_limited_U_A": [
+        -328.4869586588048,
+        -135.3245447184685
+      ]
+    },
+    {
+      "t_s": 2.5,
+      "wm_rad_s": 626.6221052631574,
+      "ref_A": [
+        -310.1408340667091,
+        -144.51779654084828
+      ],
+      "Uss_dq_for_ref_V": [
+        234.99413355393415,
+        30.741721516715074
+      ],
+      "Uss_for_ref_V": 236.99640555623517,
+      "min_Uss_for_same_q_V": 234.4994356491007,
+      "dUss_dId_at_ref_V_per_A": 0.24751648789645994,
+      "ref_derivative_A_per_s": [
+        -42.26906602270901,
+        86.35484714619815
+      ],
+      "U_for_tracking_with_ref_derivatives_V": 236.98874558312048,
+      "full_q_interval_at_Umax_A": [
+        -153.11085893302962,
+        142.90025853830838
+      ],
+      "id_at_min_Uss_A": -330.2107374365563,
+      "id_interval_for_q_at_UFW_A": [
+        -363.5634701307074,
+        -296.8580047424052
+      ],
+      "id_interval_for_q_at_Umax_A": [
+        -379.1064520598519,
+        -281.3150228132607
+      ],
+      "measured_dq_A": [
+        -329.66047225003535,
+        -152.63860222065185
+      ],
+      "limited_dq_V": [
+        248.9534360745666,
+        0.03162277660168378
+      ],
+      "static_equilibrium_at_limited_U_A": [
+        -327.97556196949233,
+        -153.09345635259143
+      ]
+    },
+    {
+      "t_s": 2.6,
+      "wm_rad_s": 585.4642105263159,
+      "ref_A": [
+        -314.3677406687728,
+        4.547473508864641e-13
+      ],
+      "Uss_dq_for_ref_V": [
+        -8.173561257388808,
+        25.482214693438834
+      ],
+      "Uss_for_ref_V": 26.76098595550615,
+      "min_Uss_for_same_q_V": 8.587249331780393,
+      "dUss_dId_at_ref_V_per_A": 1.5128857388859585,
+      "ref_derivative_A_per_s": [
+        -42.26906602084637,
+        4200.000000001066
+      ],
+      "U_for_tracking_with_ref_derivatives_V": 27.7416726950464,
+      "full_q_interval_at_Umax_A": [
+        -163.87154932493246,
+        152.943521776835
+      ],
+      "id_at_min_Uss_A": -330.2350660581931,
+      "id_interval_for_q_at_UFW_A": [
+        -420.0,
+        -179.2485066261685
+      ],
+      "id_interval_for_q_at_Umax_A": [
+        -420.0,
+        -174.4745581082914
+      ],
+      "measured_dq_A": [
+        -329.52708823810366,
+        -164.01760783035584
+      ],
+      "limited_dq_V": [
+        248.9534360745666,
+        0.03162277660168389
+      ],
+      "static_equilibrium_at_limited_U_A": [
+        -327.6354575270835,
+        -163.8502364338304
+      ]
+    },
+    {
+      "t_s": 2.625,
+      "wm_rad_s": 575.1747368421057,
+      "ref_A": [
+        -315.4244673192887,
+        105.00000000000011
+      ],
+      "Uss_dq_for_ref_V": [
+        -170.2967804871439,
+        26.10628222698847
+      ],
+      "Uss_for_ref_V": 172.28619043905303,
+      "min_Uss_for_same_q_V": 170.70593418812044,
+      "dUss_dId_at_ref_V_per_A": 0.21206019073876628,
+      "ref_derivative_A_per_s": [
+        -42.26906602270901,
+        4200.000000000931
+      ],
+      "U_for_tracking_with_ref_derivatives_V": 172.45480430178569,
+      "full_q_interval_at_Umax_A": [
+        -166.80224633287665,
+        155.67883214274346
+      ],
+      "id_at_min_Uss_A": -330.25996259358317,
+      "id_interval_for_q_at_UFW_A": [
+        -406.66325135177874,
+        -221.55514025732003
+      ],
+      "id_interval_for_q_at_Umax_A": [
+        -406.66325135177874,
+        -214.78710328912757
+      ],
+      "measured_dq_A": [
+        -329.46264622003247,
+        -166.55435990839385
+      ],
+      "limited_dq_V": [
+        248.9534360745666,
+        0.03162277660168389
+      ],
+      "static_equilibrium_at_limited_U_A": [
+        -327.53884356823517,
+        -166.77977538134687
+      ]
+    },
+    {
+      "t_s": 2.8,
+      "wm_rad_s": 503.1484210526323,
+      "ref_A": [
+        -322.82155387290015,
+        180.00902721581363
+      ],
+      "Uss_dq_for_ref_V": [
+        -251.4866163865074,
+        14.976060738548881
+      ],
+      "Uss_for_ref_V": 251.93213494268457,
+      "min_Uss_for_same_q_V": 251.72514070155407,
+      "dUss_dId_at_ref_V_per_A": 0.05563928000787972,
+      "ref_derivative_A_per_s": [
+        -42.26906602084637,
+        150.57343220338225
+      ],
+      "U_for_tracking_with_ref_derivatives_V": 251.94478571055416,
+      "full_q_interval_at_Umax_A": [
+        -190.67163387106578,
+        177.95697755536114
+      ],
+      "id_at_min_Uss_A": -330.25907661128963,
+      "id_interval_for_q_at_UFW_A": null,
+      "id_interval_for_q_at_Umax_A": null,
+      "measured_dq_A": [
+        -328.5140461439508,
+        -190.61968965646474
+      ],
+      "limited_dq_V": [
+        248.9534360745666,
+        0.03162277660168389
+      ],
+      "static_equilibrium_at_limited_U_A": [
+        -326.68841585996023,
+        -190.63813236762132
+      ]
+    },
+    {
+      "t_s": 3.0,
+      "wm_rad_s": 420.8326315789486,
+      "ref_A": [
+        -333.0826433547289,
+        211.8316373424567
+      ],
+      "Uss_dq_for_ref_V": [
+        -247.9271146460704,
+        2.338983862055329
+      ],
+      "Uss_for_ref_V": 247.93814757360897,
+      "min_Uss_for_same_q_V": 247.91651571429398,
+      "dUss_dId_at_ref_V_per_A": -0.015168613848060253,
+      "ref_derivative_A_per_s": [
+        421.69510839134455,
+        248.41191533207893
+      ],
+      "U_for_tracking_with_ref_derivatives_V": 247.8341512975625,
+      "full_q_interval_at_Umax_A": [
+        -227.94870852462546,
+        212.74941712172432
+      ],
+      "id_at_min_Uss_A": -330.2305810800547,
+      "id_interval_for_q_at_UFW_A": null,
+      "id_interval_for_q_at_Umax_A": [
+        -349.9970432700721,
+        -310.46411889003735
+      ],
+      "measured_dq_A": [
+        -333.08032777845193,
+        211.60435861566674
+      ],
+      "limited_dq_V": [
+        -247.62986233288893,
+        0.45749832299892645
+      ],
+      "static_equilibrium_at_limited_U_A": [
+        -334.7147122721302,
+        211.5309010350626
+      ]
+    }
+  ],
+  "window_s": [
+    2.1,
+    3.0
+  ],
+  "window_controller_samples": 90000,
+  "fraction_ref_pair_above_UFW": 0.6073444444444445,
+  "fraction_ref_pair_above_Umax": 0.31951111111111113,
+  "fraction_same_q_feasible_at_UFW": 0.5957666666666667,
+  "fraction_same_q_feasible_at_Umax": 0.6813888888888889,
+  "method": "True plant parameters, stationary at each FOC sample. Id constrained to [-sqrt(Ismax^2-Iqref^2),0]. Speed interpolated on FOC sample times. Uss and feasibility omit dI/dt. An extra diagnostic adds L*dIref/dt using a centered difference on the FOC grid. Post-limit Ud/Uq are command voltages."
+}

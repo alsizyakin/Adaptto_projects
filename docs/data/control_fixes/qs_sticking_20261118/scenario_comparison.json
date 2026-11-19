@@ -1,0 +1,274 @@
+{
+  "definition": "FOC-grid errors vs final dq request. Torque from physical machine parameters and dq feedback, positive motor convention.",
+  "max_abs_pre_2s_difference_saved_vs_held": {
+    "d": 0.0,
+    "q": 0.0,
+    "dr": 0.0,
+    "qr": 0.0,
+    "ud": 0.0,
+    "uq": 0.0
+  },
+  "cases": {
+    "F06_saved": {
+      "1.9..2s": {
+        "rms": {
+          "id_A": 0.13453208652162055,
+          "iq_A": 0.46097976178475236,
+          "torque_Nm": 0.6138661553622679
+        },
+        "max_abs": {
+          "id_A": 0.31641181776933536,
+          "iq_A": 0.77148591520222,
+          "torque_Nm": 1.0270225954689067
+        },
+        "opposite_sign_time_s_when_abs_final_ref_ge_10Nm": 0.0,
+        "time_above_100_id_A_s": 0.0,
+        "time_above_100_iq_A_s": 0.0
+      },
+      "2.1..3s": {
+        "rms": {
+          "id_A": 19.82256528731147,
+          "iq_A": 213.15226111557942,
+          "torque_Nm": 283.52841928436555
+        },
+        "max_abs": {
+          "id_A": 69.4575636490315,
+          "iq_A": 411.4168678767512,
+          "torque_Nm": 547.2001764573013
+        },
+        "opposite_sign_time_s_when_abs_final_ref_ge_10Nm": 0.31957000000209357,
+        "time_above_100_id_A_s": 0.0,
+        "time_above_100_iq_A_s": 0.3362300000022027
+      },
+      "2..3.1s": {
+        "rms": {
+          "id_A": 17.93020420802408,
+          "iq_A": 192.8038046733592,
+          "torque_Nm": 256.46154844053854
+        },
+        "max_abs": {
+          "id_A": 69.4575636490315,
+          "iq_A": 411.4168678767512,
+          "torque_Nm": 547.2001764573013
+        },
+        "opposite_sign_time_s_when_abs_final_ref_ge_10Nm": 0.31957000000209357,
+        "time_above_100_id_A_s": 0.0,
+        "time_above_100_iq_A_s": 0.3362300000022027
+      },
+      "0.05..4s": {
+        "rms": {
+          "id_A": 9.462187784659418,
+          "iq_A": 101.74539251168423,
+          "torque_Nm": 135.3385203553067
+        },
+        "max_abs": {
+          "id_A": 69.4575636490315,
+          "iq_A": 411.4168678767512,
+          "torque_Nm": 547.2001764573013
+        },
+        "opposite_sign_time_s_when_abs_final_ref_ge_10Nm": 0.31957000000009783,
+        "time_above_100_id_A_s": 0.0,
+        "time_above_100_iq_A_s": 0.33623000000010295
+      }
+    },
+    "F06_hold_q_after_2s": {
+      "1.9..2s": {
+        "rms": {
+          "id_A": 0.13453208652162055,
+          "iq_A": 0.46097976178475236,
+          "torque_Nm": 0.6138661553622679
+        },
+        "max_abs": {
+          "id_A": 0.31641181776933536,
+          "iq_A": 0.77148591520222,
+          "torque_Nm": 1.0270225954689067
+        },
+        "opposite_sign_time_s_when_abs_final_ref_ge_10Nm": 0.0,
+        "time_above_100_id_A_s": 0.0,
+        "time_above_100_iq_A_s": 0.0
+      },
+      "2.1..3s": {
+        "rms": {
+          "id_A": 0.0151655720451107,
+          "iq_A": 0.09823179859251961,
+          "torque_Nm": 0.13072996939863787
+        },
+        "max_abs": {
+          "id_A": 0.04862184036682038,
+          "iq_A": 0.536838678582626,
+          "torque_Nm": 0.7142073837659098
+        },
+        "opposite_sign_time_s_when_abs_final_ref_ge_10Nm": 0.0,
+        "time_above_100_id_A_s": 0.0,
+        "time_above_100_iq_A_s": 0.0
+      },
+      "2..3.1s": {
+        "rms": {
+          "id_A": 0.018061631024311613,
+          "iq_A": 0.1266454679669563,
+          "torque_Nm": 0.1685298526740972
+        },
+        "max_abs": {
+          "id_A": 0.15847259176632633,
+          "iq_A": 0.7091254719302782,
+          "torque_Nm": 0.94359168852165
+        },
+        "opposite_sign_time_s_when_abs_final_ref_ge_10Nm": 0.0,
+        "time_above_100_id_A_s": 0.0,
+        "time_above_100_iq_A_s": 0.0
+      },
+      "0.05..4s": {
+        "rms": {
+          "id_A": 0.058963656362135936,
+          "iq_A": 0.23928005083287637,
+          "torque_Nm": 0.31936793008517184
+        },
+        "max_abs": {
+          "id_A": 0.4929134031037279,
+          "iq_A": 2.613678176111435,
+          "torque_Nm": 3.4802587657630113
+        },
+        "opposite_sign_time_s_when_abs_final_ref_ge_10Nm": 0.0,
+        "time_above_100_id_A_s": 0.0,
+        "time_above_100_iq_A_s": 0.0
+      }
+    },
+    "F06_half_q_slope_after_2s": {
+      "1.9..2s": {
+        "rms": {
+          "id_A": 0.13453208652162055,
+          "iq_A": 0.46097976178475236,
+          "torque_Nm": 0.6138661553622679
+        },
+        "max_abs": {
+          "id_A": 0.31641181776933536,
+          "iq_A": 0.77148591520222,
+          "torque_Nm": 1.0270225954689067
+        },
+        "opposite_sign_time_s_when_abs_final_ref_ge_10Nm": 0.0,
+        "time_above_100_id_A_s": 0.0,
+        "time_above_100_iq_A_s": 0.0
+      },
+      "2.1..3s": {
+        "rms": {
+          "id_A": 0.04152854703995371,
+          "iq_A": 0.37737526633187846,
+          "torque_Nm": 0.5032031339218762
+        },
+        "max_abs": {
+          "id_A": 0.32160433063810956,
+          "iq_A": 1.7750662832696236,
+          "torque_Nm": 2.3635468767075736
+        },
+        "opposite_sign_time_s_when_abs_final_ref_ge_10Nm": 0.0,
+        "time_above_100_id_A_s": 0.0,
+        "time_above_100_iq_A_s": 0.0
+      },
+      "2..3.1s": {
+        "rms": {
+          "id_A": 0.046509945993325245,
+          "iq_A": 0.46555264386016976,
+          "torque_Nm": 0.6212334575222097
+        },
+        "max_abs": {
+          "id_A": 0.32160433063810956,
+          "iq_A": 1.7750662832696236,
+          "torque_Nm": 2.3635468767075736
+        },
+        "opposite_sign_time_s_when_abs_final_ref_ge_10Nm": 0.0,
+        "time_above_100_id_A_s": 0.0,
+        "time_above_100_iq_A_s": 0.0
+      },
+      "0.05..4s": {
+        "rms": {
+          "id_A": 0.06426372979030967,
+          "iq_A": 0.3483767942257091,
+          "torque_Nm": 0.46520431616042823
+        },
+        "max_abs": {
+          "id_A": 0.4929134031037279,
+          "iq_A": 2.613678176111435,
+          "torque_Nm": 3.4802587657630113
+        },
+        "opposite_sign_time_s_when_abs_final_ref_ge_10Nm": 0.0,
+        "time_above_100_id_A_s": 0.0,
+        "time_above_100_iq_A_s": 0.0
+      }
+    },
+    "F07_saved_previous": {
+      "1.9..2s": {
+        "rms": {
+          "id_A": 0.01521652670873305,
+          "iq_A": 0.11593780075155939,
+          "torque_Nm": 0.15426312640809484
+        },
+        "max_abs": {
+          "id_A": 0.03206076571319727,
+          "iq_A": 0.21635040629392677,
+          "torque_Nm": 0.2878984833498919
+        },
+        "opposite_sign_time_s_when_abs_final_ref_ge_10Nm": 0.0,
+        "time_above_100_id_A_s": 0.0,
+        "time_above_100_iq_A_s": 0.0
+      },
+      "2.1..3s": {
+        "rms": {
+          "id_A": 0.039404941353028085,
+          "iq_A": 0.44145832508638544,
+          "torque_Nm": 0.5883595956906045
+        },
+        "max_abs": {
+          "id_A": 0.3658985557171093,
+          "iq_A": 2.734570837949832,
+          "torque_Nm": 3.6394125078386708
+        },
+        "opposite_sign_time_s_when_abs_final_ref_ge_10Nm": 0.0,
+        "time_above_100_id_A_s": 0.0,
+        "time_above_100_iq_A_s": 0.0
+      },
+      "2..3.1s": {
+        "rms": {
+          "id_A": 0.04366296775765324,
+          "iq_A": 0.5220187851909617,
+          "torque_Nm": 0.6967100767570432
+        },
+        "max_abs": {
+          "id_A": 0.4213748521685261,
+          "iq_A": 2.734570837949832,
+          "torque_Nm": 3.6394125078386708
+        },
+        "opposite_sign_time_s_when_abs_final_ref_ge_10Nm": 0.0,
+        "time_above_100_id_A_s": 0.0,
+        "time_above_100_iq_A_s": 0.0
+      },
+      "0.05..4s": {
+        "rms": {
+          "id_A": 0.03242080481196425,
+          "iq_A": 0.3537760293278014,
+          "torque_Nm": 0.47250484260517633
+        },
+        "max_abs": {
+          "id_A": 0.4213748521685261,
+          "iq_A": 2.734570837949832,
+          "torque_Nm": 3.6394125078386708
+        },
+        "opposite_sign_time_s_when_abs_final_ref_ge_10Nm": 0.0,
+        "time_above_100_id_A_s": 0.0,
+        "time_above_100_iq_A_s": 0.0
+      }
+    }
+  },
+  "max_abs_pre_2s_difference_saved_vs_slow": {
+    "d": 0.0,
+    "q": 0.0,
+    "dr": 0.0,
+    "qr": 0.0,
+    "ud": 0.0,
+    "uq": 0.0
+  },
+  "final_q_ref_A_at_2s_saved_held_slow": [
+    107.09634154041204,
+    107.09634154041204,
+    107.09634154041204
+  ]
+}

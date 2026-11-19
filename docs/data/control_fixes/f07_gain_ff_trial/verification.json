@@ -1,0 +1,330 @@
+{
+  "source_hashes": {
+    "F06": "cc23c30ecfebe39cb8e49b3f4cacf8a66234b87ca5df5c3860033870f2753d73",
+    "F07": "4dd7b5fe416ae3b2e6676265e5e3beeb26b8bdc8241940920cce4a729d5c90bd"
+  },
+  "topology": {
+    "blocks": 605,
+    "nets": 522,
+    "embedded_scripts": 10,
+    "topology_and_code_sha256": "ee8e62d86f7c20a4e9412836ce08b4c82716d3d7fc43c451bb07b22e5eaf6a8e"
+  },
+  "verified_lanes": [
+    "drv_F07_Confirm1",
+    "drv_F07_Confirm2",
+    "drv_F07_Confirm3",
+    "drv_F07_Confirm4",
+    "drv_F07_Final1",
+    "drv_F07_Final2",
+    "drv_F07_Final3",
+    "drv_F07_Final4",
+    "drv_F07_Focus1",
+    "drv_F07_Focus2",
+    "drv_F07_Focus3",
+    "drv_F07_Focus4",
+    "drv_F07_Gain1",
+    "drv_F07_Gain2",
+    "drv_F07_Gain3",
+    "drv_F07_Gain4",
+    "drv_F07_Gain5",
+    "drv_F07_Gain6",
+    "drv_F07_Probe"
+  ],
+  "total": 47,
+  "baseline_repeat_max_difference": {
+    "id": 0.0,
+    "iq": 0.0,
+    "idref": 0.0,
+    "iqref": 0.0,
+    "ud": 0.0,
+    "uq": 0.0,
+    "torque": 0.0,
+    "iphys": 0.0,
+    "peakI": 0.0,
+    "nPeakTime": 0.0
+  },
+  "cases": [
+    {
+      "id": "T3_acc_neg_F07_cc_440_nom__k10000_f000",
+      "speed_difference_rad_s": 0.0,
+      "peak_applied_ff_Wb": 0.0,
+      "integrator_residual_Wb": 3.7177429121348915e-09
+    },
+    {
+      "id": "T3_acc_neg_F07_cc_440_nom__k15000_f000",
+      "speed_difference_rad_s": 0.000213623046875,
+      "peak_applied_ff_Wb": 0.0,
+      "integrator_residual_Wb": 7.418111638846092e-09
+    },
+    {
+      "id": "T3_w450_F07_cc_440_nom__k15000_f000",
+      "speed_difference_rad_s": 3.0517578125e-05,
+      "peak_applied_ff_Wb": 0.0,
+      "integrator_residual_Wb": 7.442940846980051e-09
+    },
+    {
+      "id": "T3_w450_F07_cc_440_ich_high__k15000_f000",
+      "speed_difference_rad_s": 0.0015869140625,
+      "peak_applied_ff_Wb": 0.0,
+      "integrator_residual_Wb": 7.424273459899489e-09
+    },
+    {
+      "id": "T3_acc_neg_F07_cc_440_nom__k20000_f000",
+      "speed_difference_rad_s": 0.000213623046875,
+      "peak_applied_ff_Wb": 0.0,
+      "integrator_residual_Wb": 7.400012685954138e-09
+    },
+    {
+      "id": "T3_w450_F07_cc_440_nom__k20000_f000",
+      "speed_difference_rad_s": 3.0517578125e-05,
+      "peak_applied_ff_Wb": 0.0,
+      "integrator_residual_Wb": 7.442395144607872e-09
+    },
+    {
+      "id": "T3_w450_F07_cc_440_ich_high__k20000_f000",
+      "speed_difference_rad_s": 0.0015869140625,
+      "peak_applied_ff_Wb": 0.0,
+      "integrator_residual_Wb": 7.439193441816094e-09
+    },
+    {
+      "id": "T3_acc_neg_F07_cc_440_nom__k40000_f000",
+      "speed_difference_rad_s": 0.000213623046875,
+      "peak_applied_ff_Wb": 0.0,
+      "integrator_residual_Wb": 7.436210577860258e-09
+    },
+    {
+      "id": "T3_w450_F07_cc_440_nom__k40000_f000",
+      "speed_difference_rad_s": 3.0517578125e-05,
+      "peak_applied_ff_Wb": 0.0,
+      "integrator_residual_Wb": 7.436597115884069e-09
+    },
+    {
+      "id": "T3_w450_F07_cc_440_ich_high__k40000_f000",
+      "speed_difference_rad_s": 0.0015869140625,
+      "peak_applied_ff_Wb": 0.0,
+      "integrator_residual_Wb": 7.410199037716225e-09
+    },
+    {
+      "id": "T3_acc_neg_F07_cc_440_nom__k10000_f050",
+      "speed_difference_rad_s": 0.000213623046875,
+      "peak_applied_ff_Wb": 0.04560532420873642,
+      "integrator_residual_Wb": 7.245034794323146e-09
+    },
+    {
+      "id": "T3_w450_F07_cc_440_nom__k10000_f050",
+      "speed_difference_rad_s": 3.0517578125e-05,
+      "peak_applied_ff_Wb": 0.05119999870657921,
+      "integrator_residual_Wb": 7.294443091221403e-09
+    },
+    {
+      "id": "T3_w450_F07_cc_440_ich_high__k10000_f050",
+      "speed_difference_rad_s": 0.0,
+      "peak_applied_ff_Wb": 0.05119999870657921,
+      "integrator_residual_Wb": 3.840614229422279e-09
+    },
+    {
+      "id": "T3_acc_neg_F07_cc_440_nom__k10000_f100",
+      "speed_difference_rad_s": 0.000213623046875,
+      "peak_applied_ff_Wb": 0.09120507538318634,
+      "integrator_residual_Wb": 7.409630603527617e-09
+    },
+    {
+      "id": "T3_w450_F07_cc_440_nom__k10000_f100",
+      "speed_difference_rad_s": 3.0517578125e-05,
+      "peak_applied_ff_Wb": 0.10239999741315842,
+      "integrator_residual_Wb": 7.48405000472463e-09
+    },
+    {
+      "id": "T3_w450_F07_cc_440_ich_high__k10000_f100",
+      "speed_difference_rad_s": 0.0,
+      "peak_applied_ff_Wb": 0.10239999741315842,
+      "integrator_residual_Wb": 8.266579240578942e-09
+    },
+    {
+      "id": "T3_acc_neg_F07_cc_440_nom__k20000_f050",
+      "speed_difference_rad_s": 0.000213623046875,
+      "peak_applied_ff_Wb": 0.04560364410281181,
+      "integrator_residual_Wb": 7.24567143783883e-09
+    },
+    {
+      "id": "T3_w450_F07_cc_440_nom__k20000_f050",
+      "speed_difference_rad_s": 3.0517578125e-05,
+      "peak_applied_ff_Wb": 0.05119999870657921,
+      "integrator_residual_Wb": 7.310904950874608e-09
+    },
+    {
+      "id": "T3_w450_F07_cc_440_ich_high__k20000_f050",
+      "speed_difference_rad_s": 0.0015869140625,
+      "peak_applied_ff_Wb": 0.03939857706427574,
+      "integrator_residual_Wb": 9.064979170081422e-09
+    },
+    {
+      "id": "T3_acc_neg_F07_cc_440_nom__k20000_f100",
+      "speed_difference_rad_s": 0.000213623046875,
+      "peak_applied_ff_Wb": 0.09120466560125351,
+      "integrator_residual_Wb": 7.441212798720009e-09
+    },
+    {
+      "id": "T3_w450_F07_cc_440_nom__k20000_f100",
+      "speed_difference_rad_s": 3.0517578125e-05,
+      "peak_applied_ff_Wb": 0.10239999741315842,
+      "integrator_residual_Wb": 7.601920509747728e-09
+    },
+    {
+      "id": "T3_w450_F07_cc_440_ich_high__k20000_f100",
+      "speed_difference_rad_s": 0.0015869140625,
+      "peak_applied_ff_Wb": 0.07876327633857727,
+      "integrator_residual_Wb": 9.140421752817929e-09
+    },
+    {
+      "id": "T0_saved_F07_ee_440_nom__k15000_f050",
+      "speed_difference_rad_s": 6.103515625e-05,
+      "peak_applied_ff_Wb": 0.051397040486335754,
+      "integrator_residual_Wb": 7.3661908517319574e-09
+    },
+    {
+      "id": "T0_saved_F07_ee_440_saved__k15000_f050",
+      "speed_difference_rad_s": 6.103515625e-05,
+      "peak_applied_ff_Wb": 0.05086858943104744,
+      "integrator_residual_Wb": 7.382914196663037e-09
+    },
+    {
+      "id": "T0_saved_F07_ee_440_nom__k15000_f000",
+      "speed_difference_rad_s": 6.103515625e-05,
+      "peak_applied_ff_Wb": 0.0,
+      "integrator_residual_Wb": 7.4242507280830594e-09
+    },
+    {
+      "id": "T0_saved_F07_ee_440_saved__k15000_f000",
+      "speed_difference_rad_s": 6.103515625e-05,
+      "peak_applied_ff_Wb": 0.0,
+      "integrator_residual_Wb": 7.4203853756005245e-09
+    },
+    {
+      "id": "T2_fast_F07_cc_440_nom__k15000_f050",
+      "speed_difference_rad_s": 6.103515625e-05,
+      "peak_applied_ff_Wb": 0.05119999870657921,
+      "integrator_residual_Wb": 7.221547096425418e-09
+    },
+    {
+      "id": "T2_fast_F07_cc_440_nom__k15000_f000",
+      "speed_difference_rad_s": 9.1552734375e-05,
+      "peak_applied_ff_Wb": 0.0,
+      "integrator_residual_Wb": 7.427297527007326e-09
+    },
+    {
+      "id": "T3_acc_neg_F07_cc_440_nom__k15000_f050",
+      "speed_difference_rad_s": 0.000213623046875,
+      "peak_applied_ff_Wb": 0.04560418054461479,
+      "integrator_residual_Wb": 7.268261020820788e-09
+    },
+    {
+      "id": "T3_acc_neg_F07_ee_440_nom__k10000_f100",
+      "speed_difference_rad_s": 0.000244140625,
+      "peak_applied_ff_Wb": 0.09154649823904037,
+      "integrator_residual_Wb": 7.419600933644688e-09
+    },
+    {
+      "id": "T3_acc_neg_F07_ee_440_saved__k10000_f100",
+      "speed_difference_rad_s": 0.0002899169921875,
+      "peak_applied_ff_Wb": 0.08392895013093948,
+      "integrator_residual_Wb": 8.191091180331789e-09
+    },
+    {
+      "id": "T3_acc_neg_F07_ee_440_nom__k15000_f050",
+      "speed_difference_rad_s": 0.000244140625,
+      "peak_applied_ff_Wb": 0.04577397555112839,
+      "integrator_residual_Wb": 7.265919060861492e-09
+    },
+    {
+      "id": "T3_acc_neg_F07_ee_440_saved__k15000_f050",
+      "speed_difference_rad_s": 0.0001983642578125,
+      "peak_applied_ff_Wb": 0.04195859283208847,
+      "integrator_residual_Wb": 7.309347432871149e-09
+    },
+    {
+      "id": "T3_acc_neg_F07_ee_440_nom__k15000_f000",
+      "speed_difference_rad_s": 0.000244140625,
+      "peak_applied_ff_Wb": 0.0,
+      "integrator_residual_Wb": 7.4200784128120034e-09
+    },
+    {
+      "id": "T3_acc_neg_F07_ee_440_saved__k15000_f000",
+      "speed_difference_rad_s": 0.000152587890625,
+      "peak_applied_ff_Wb": 0.0,
+      "integrator_residual_Wb": 8.913048077374697e-10
+    },
+    {
+      "id": "T3_acc_neg_F07_ee_440_nom__k20000_f000",
+      "speed_difference_rad_s": 0.000244140625,
+      "peak_applied_ff_Wb": 0.0,
+      "integrator_residual_Wb": 7.427263429282682e-09
+    },
+    {
+      "id": "T3_acc_neg_F07_ee_440_saved__k20000_f000",
+      "speed_difference_rad_s": 0.0001678466796875,
+      "peak_applied_ff_Wb": 0.0,
+      "integrator_residual_Wb": 7.421022019116208e-09
+    },
+    {
+      "id": "T3_acc_neg_F07_ee_440_nom__k20000_f100",
+      "speed_difference_rad_s": 0.000244140625,
+      "peak_applied_ff_Wb": 0.09154531359672546,
+      "integrator_residual_Wb": 7.435619411855221e-09
+    },
+    {
+      "id": "T3_acc_neg_F07_ee_440_saved__k20000_f100",
+      "speed_difference_rad_s": 0.0002899169921875,
+      "peak_applied_ff_Wb": 0.08393038064241409,
+      "integrator_residual_Wb": 8.233837431315116e-09
+    },
+    {
+      "id": "T3_w450_F07_cc_440_nom__k15000_f050",
+      "speed_difference_rad_s": 3.0517578125e-05,
+      "peak_applied_ff_Wb": 0.05119999870657921,
+      "integrator_residual_Wb": 7.302946872234095e-09
+    },
+    {
+      "id": "T3_w450_F07_cc_440_ich_high__k15000_f050",
+      "speed_difference_rad_s": 0.0015869140625,
+      "peak_applied_ff_Wb": 0.039430540055036545,
+      "integrator_residual_Wb": 9.208167742191797e-09
+    },
+    {
+      "id": "T3_w450_F07_cc_440_lqp20__k15000_f050",
+      "speed_difference_rad_s": 3.0517578125e-05,
+      "peak_applied_ff_Wb": 0.05119999870657921,
+      "integrator_residual_Wb": 7.295057002920657e-09
+    },
+    {
+      "id": "T3_w450_F07_cc_440_lqp20__k15000_f000",
+      "speed_difference_rad_s": 3.0517578125e-05,
+      "peak_applied_ff_Wb": 0.0,
+      "integrator_residual_Wb": 7.432049642375205e-09
+    },
+    {
+      "id": "T3_w450_F07_ee_440_nom__k15000_f050",
+      "speed_difference_rad_s": 3.0517578125e-05,
+      "peak_applied_ff_Wb": 0.05138019844889641,
+      "integrator_residual_Wb": 7.386393011121761e-09
+    },
+    {
+      "id": "T3_w450_F07_ee_440_ich_high__k15000_f050",
+      "speed_difference_rad_s": 0.00146484375,
+      "peak_applied_ff_Wb": 0.06041651591658592,
+      "integrator_residual_Wb": 9.206240741965743e-09
+    },
+    {
+      "id": "T3_w450_F07_ee_440_nom__k15000_f000",
+      "speed_difference_rad_s": 3.0517578125e-05,
+      "peak_applied_ff_Wb": 0.0,
+      "integrator_residual_Wb": 7.438791277403212e-09
+    },
+    {
+      "id": "T3_w450_F07_ee_440_ich_high__k15000_f000",
+      "speed_difference_rad_s": 0.001495361328125,
+      "peak_applied_ff_Wb": 0.0,
+      "integrator_residual_Wb": 7.441695967780326e-09
+    }
+  ]
+}

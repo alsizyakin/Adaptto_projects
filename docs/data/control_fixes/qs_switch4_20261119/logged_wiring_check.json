@@ -1,0 +1,22 @@
+{
+  "0": {
+    "dq_reconstruction_d_V": 0.0,
+    "dq_reconstruction_q_V": 0.0,
+    "branch_bound_vs_q_capacity_V": 0.0,
+    "new_negq_vs_minus_capacity_V": 2.842170943040401e-14,
+    "old_negq_vs_minus_realized_V": 0.0,
+    "switch4_vs_active_V": 0.0,
+    "raw_Error_vs_Max_V": 0.0,
+    "max3_vs_pos_capacity_V": 2.842170943040401e-14
+  },
+  "1": {
+    "dq_reconstruction_d_V": 0.0,
+    "dq_reconstruction_q_V": 0.0,
+    "branch_bound_vs_q_capacity_V": 0.0,
+    "new_negq_vs_minus_capacity_V": 2.761679773755077e-15,
+    "old_negq_vs_minus_realized_V": 0.0,
+    "switch4_vs_active_V": 0.0,
+    "raw_Error_vs_Max_V": 0.0,
+    "max3_vs_pos_capacity_V": 2.761679773755077e-15
+  }
+}

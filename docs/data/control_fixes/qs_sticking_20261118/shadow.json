@@ -1,0 +1,180 @@
+{
+  "source_sha256": "09dc13c32b631273a6a5637a1b9e6f35255cae71d3aa6cada9d5ad089c631a5f",
+  "interpretation": "Fixed recorded currents, PI commands, speed and applied voltages; no feedback to model. Rates are unconstrained equivalent Id-reference rates from Kpsi*e_norm/Ld_nom, before state projection/delays.",
+  "formulas": {
+    "applied": "max(r,-Uq_limited)",
+    "requested": "max(r,-Uq_requested)",
+    "one_sided": "max(r,-max(Uq_requested,Uq_limited))",
+    "filtered": "e[k]=0.9*e[k-1]+0.1*e_raw[k-1]; e_norm=clip(e/Ufw,-1,1)"
+  },
+  "verification": {
+    "max_recorded_raw_error_V": 0.0,
+    "max_recorded_filter_error_V": 1.9895196601282805e-13,
+    "max_recorded_normalization_error": 0.0,
+    "radial_le_one_sided_le_applied_all_samples": true
+  },
+  "windows": {
+    "before_clamp": {
+      "t_s": [
+        2.12,
+        2.12778
+      ],
+      "samples": 778,
+      "requested_q_V": [
+        77.97699729883442,
+        178.33568557858885
+      ],
+      "requested_q_sign_changes": 0,
+      "applied": {
+        "radial_selected_fraction": 1.0,
+        "filtered_V": [
+          -7.539201589137964,
+          -2.6934933546523965
+        ],
+        "positive_filtered_ms": 0.0,
+        "positive_clip_ms": 0.0,
+        "rate_A_per_s": [
+          -10077.38864090984,
+          -3600.2989196689978
+        ],
+        "max_positive_increment_A_per_tick": 0.0
+      },
+      "requested": {
+        "radial_selected_fraction": 1.0,
+        "filtered_V": [
+          -7.539201589137964,
+          -2.6934933546523965
+        ],
+        "positive_filtered_ms": 0.0,
+        "positive_clip_ms": 0.0,
+        "rate_A_per_s": [
+          -10077.38864090984,
+          -3600.2989196689978
+        ],
+        "max_positive_increment_A_per_tick": 0.0
+      },
+      "one_sided": {
+        "radial_selected_fraction": 1.0,
+        "filtered_V": [
+          -7.539201589137964,
+          -2.6934933546523965
+        ],
+        "positive_filtered_ms": 0.0,
+        "positive_clip_ms": 0.0,
+        "rate_A_per_s": [
+          -10077.38864090984,
+          -3600.2989196689978
+        ],
+        "max_positive_increment_A_per_tick": 0.0
+      }
+    },
+    "entry": {
+      "t_s": [
+        2.12778,
+        2.15
+      ],
+      "samples": 2222,
+      "requested_q_V": [
+        -495.2888074991696,
+        593.6426407806667
+      ],
+      "requested_q_sign_changes": 36,
+      "applied": {
+        "radial_selected_fraction": 0.0,
+        "filtered_V": [
+          -7.547383785554469,
+          0.029889672718625318
+        ],
+        "positive_filtered_ms": 4.540000000000001,
+        "positive_clip_ms": 0.0,
+        "rate_A_per_s": [
+          -10088.325498380822,
+          39.95248631753699
+        ],
+        "max_positive_increment_A_per_tick": 0.0003995248631753699
+      },
+      "requested": {
+        "radial_selected_fraction": 0.7682268226822683,
+        "filtered_V": [
+          -7.621025561710721,
+          391.45085751777435
+        ],
+        "positive_filtered_ms": 8.06,
+        "positive_clip_ms": 0.4800000000000001,
+        "rate_A_per_s": [
+          -10186.759900188385,
+          322580.6451612903
+        ],
+        "max_positive_increment_A_per_tick": 3.2258064516129035
+      },
+      "one_sided": {
+        "radial_selected_fraction": 0.7682268226822683,
+        "filtered_V": [
+          -7.621025561710721,
+          -0.1778207537047666
+        ],
+        "positive_filtered_ms": 0.0,
+        "positive_clip_ms": 0.0,
+        "rate_A_per_s": [
+          -10186.759900188385,
+          -237.6868189974127
+        ],
+        "max_positive_increment_A_per_tick": 0.0
+      }
+    },
+    "established": {
+      "t_s": [
+        2.15,
+        2.91
+      ],
+      "samples": 76000,
+      "requested_q_V": [
+        39.89672199412755,
+        6189.899514973561
+      ],
+      "requested_q_sign_changes": 0,
+      "applied": {
+        "radial_selected_fraction": 0.0,
+        "filtered_V": [
+          -0.03162277660168386,
+          -0.03162277660168296
+        ],
+        "positive_filtered_ms": 0.0,
+        "positive_clip_ms": 0.0,
+        "rate_A_per_s": [
+          -42.26906602138966,
+          -42.26906602138846
+        ],
+        "max_positive_increment_A_per_tick": 0.0
+      },
+      "requested": {
+        "radial_selected_fraction": 1.0,
+        "filtered_V": [
+          -7.621025561710721,
+          -7.621025561710721
+        ],
+        "positive_filtered_ms": 0.0,
+        "positive_clip_ms": 0.0,
+        "rate_A_per_s": [
+          -10186.759900188385,
+          -10186.759900188385
+        ],
+        "max_positive_increment_A_per_tick": 0.0
+      },
+      "one_sided": {
+        "radial_selected_fraction": 1.0,
+        "filtered_V": [
+          -7.621025561710721,
+          -7.621025561710721
+        ],
+        "positive_filtered_ms": 0.0,
+        "positive_clip_ms": 0.0,
+        "rate_A_per_s": [
+          -10186.759900188385,
+          -10186.759900188385
+        ],
+        "max_positive_increment_A_per_tick": 0.0
+      }
+    }
+  }
+}

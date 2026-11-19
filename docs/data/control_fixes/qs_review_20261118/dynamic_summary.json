@@ -1,0 +1,543 @@
+{
+  "method": "Is=sqrt(2/3*sum(iabc^2)); peak on native abc grid, control values held on FOC grid. Durations use right-open native sample intervals. RMS/controller errors relative to final references on uniform FOC grid. Near Idref limit means within .01 A; d-corner means abs(Ud ± Umax)<.01 V and abs(Uq)<.10 V, not a PI state.",
+  "cases": {
+    "F06": {
+      "config": {
+        "Rs": 0.02,
+        "Ld": 0.00031,
+        "Lq": 0.000305,
+        "Psi": 0.1024,
+        "deltaRs": 0.3,
+        "deltaPsi": -0.2,
+        "deltaLd": -0.2,
+        "deltaLq": -0.2,
+        "Is_max": 420,
+        "VDC": 440,
+        "PolePairs": 11,
+        "FocDiscrTime": 1e-05,
+        "mFW": 0.95,
+        "mMaxCurrent": 0.98,
+        "switch0": "1",
+        "switch1": "1",
+        "switch2": "1",
+        "switch3": "0",
+        "stop": "4",
+        "mode": "rapid-accelerator"
+      },
+      "finite": true,
+      "final_time_s": 4.0,
+      "peak": {
+        "I_A": 782.3276568490721,
+        "t_s": 1.157885,
+        "omega_m_rad_s": 239.99994564107138,
+        "controller_sample_s": 1.15788,
+        "id": -465.3620404315693,
+        "iq": -628.8401368529984,
+        "idref": -19.25096636688572,
+        "iqref": -243.09600000000012,
+        "ud": 248.9534360745666,
+        "uq": 0.03162277660169366,
+        "cmd_Wb": -0.005974115364872396
+      },
+      "max_reference_A": 420.00000000000006,
+      "max_phase_sum_A": 3.392368341792462e-08,
+      "current_above_420": {
+        "total_s": 1.0074146941845872,
+        "longest_s": 0.2902667048587534,
+        "longest_interval_s": [
+          0.20975203554649877,
+          0.5000187404052522
+        ],
+        "count": 12881
+      },
+      "current_above_441": {
+        "total_s": 0.21889481917565123,
+        "longest_s": 0.15091500000000013,
+        "longest_interval_s": [
+          1.168755,
+          1.3196700000000001
+        ],
+        "count": 34
+      },
+      "sustained_error_d_gt100_after_50ms": {
+        "total_s": 0.47311000000000103,
+        "longest_s": 0.1304000000000003,
+        "longest_interval_s": [
+          2.11925,
+          2.2496500000000004
+        ],
+        "count": 11
+      },
+      "sustained_error_q_gt100_after_50ms": {
+        "total_s": 0.11311000000000027,
+        "longest_s": 0.08493000000000017,
+        "longest_interval_s": [
+          1.59538,
+          1.6803100000000002
+        ],
+        "count": 27
+      },
+      "cmd_over_Ld_min_A": -333.19660470984724,
+      "cmd_over_Ld_below_minus420": {
+        "total_s": 0,
+        "longest_s": 0,
+        "longest_interval_s": null,
+        "count": 0
+      },
+      "idref_at_minus420": {
+        "total_s": 0,
+        "longest_s": 0,
+        "longest_interval_s": null,
+        "count": 0
+      },
+      "positive_d_corner": {
+        "total_s": 0.6726000000000003,
+        "longest_s": 0.18252000000000024,
+        "longest_interval_s": [
+          2.11627,
+          2.2987900000000003
+        ],
+        "count": 5
+      },
+      "negative_d_corner": {
+        "total_s": 0.08768000000000487,
+        "longest_s": 5.000000000032756e-05,
+        "longest_interval_s": [
+          2.95433,
+          2.9543800000000005
+        ],
+        "count": 4492
+      },
+      "windows": {
+        "hold240_negative_q": {
+          "start_s": 1.25,
+          "end_s": 1.48,
+          "d_rms_error_A": 44.666328911636306,
+          "q_rms_error_A": 38.571535383760434,
+          "d_max_error_A": 141.00398000317452,
+          "q_max_error_A": 123.87953376739705
+        },
+        "hold832": {
+          "start_s": 1.65,
+          "end_s": 2.0,
+          "d_rms_error_A": 10.326540923362117,
+          "q_rms_error_A": 65.87072884126667,
+          "d_max_error_A": 61.09231353970881,
+          "q_max_error_A": 224.48522185252438
+        },
+        "hold832_settled_external_q": {
+          "start_s": 1.75,
+          "end_s": 1.98,
+          "d_rms_error_A": 0.17744784725428475,
+          "q_rms_error_A": 0.14047602703491932,
+          "d_max_error_A": 1.2032420604971321,
+          "q_max_error_A": 0.6741106839449316
+        },
+        "hold50_final": {
+          "start_s": 3.95,
+          "end_s": 4.0,
+          "d_rms_error_A": 5.472960803764047e-06,
+          "q_rms_error_A": 0.0012680266053734734,
+          "d_max_error_A": 1.492418074633406e-05,
+          "q_max_error_A": 0.0029744866887426724
+        }
+      }
+    },
+    "F06_CC": {
+      "config": {
+        "Rs": 0.02,
+        "Ld": 0.00031,
+        "Lq": 0.000305,
+        "Psi": 0.1024,
+        "deltaRs": 0.3,
+        "deltaPsi": -0.2,
+        "deltaLd": -0.2,
+        "deltaLq": -0.2,
+        "Is_max": 420,
+        "VDC": 440,
+        "PolePairs": 11,
+        "FocDiscrTime": 1e-05,
+        "mFW": 0.95,
+        "mMaxCurrent": 0.98,
+        "switch0": "0",
+        "switch1": "1",
+        "switch2": "0",
+        "switch3": "0",
+        "stop": "4",
+        "mode": "rapid-accelerator"
+      },
+      "finite": true,
+      "final_time_s": 4.0,
+      "peak": {
+        "I_A": 784.3386289812557,
+        "t_s": 1.1576250000000001,
+        "omega_m_rad_s": 239.9999295281718,
+        "controller_sample_s": 1.15762,
+        "id": -462.65301784665064,
+        "iq": -633.2818362389035,
+        "idref": -19.224382634115464,
+        "iqref": -242.00400000000036,
+        "ud": 248.95343607456664,
+        "uq": 0.03162277660167945,
+        "cmd_Wb": -0.005965874407713616
+      },
+      "max_reference_A": 420.0,
+      "max_phase_sum_A": 2.8158268605693593e-08,
+      "current_above_420": {
+        "total_s": 0.35977748950762,
+        "longest_s": 0.15445907448398888,
+        "longest_interval_s": [
+          1.1661350000000001,
+          1.320594074483989
+        ],
+        "count": 875
+      },
+      "current_above_441": {
+        "total_s": 0.2210568759956435,
+        "longest_s": 0.15203499999999992,
+        "longest_interval_s": [
+          1.1685050000000001,
+          1.32054
+        ],
+        "count": 39
+      },
+      "sustained_error_d_gt100_after_50ms": {
+        "total_s": 0.3966900000000002,
+        "longest_s": 0.11844999999999994,
+        "longest_interval_s": [
+          1.5080300000000002,
+          1.6264800000000001
+        ],
+        "count": 11
+      },
+      "sustained_error_q_gt100_after_50ms": {
+        "total_s": 0.13055999999999868,
+        "longest_s": 0.08101000000000003,
+        "longest_interval_s": [
+          1.59538,
+          1.67639
+        ],
+        "count": 51
+      },
+      "cmd_over_Ld_min_A": -334.1723150886062,
+      "cmd_over_Ld_below_minus420": {
+        "total_s": 0,
+        "longest_s": 0,
+        "longest_interval_s": null,
+        "count": 0
+      },
+      "idref_at_minus420": {
+        "total_s": 0,
+        "longest_s": 0,
+        "longest_interval_s": null,
+        "count": 0
+      },
+      "positive_d_corner": {
+        "total_s": 0.6004700000000003,
+        "longest_s": 0.17035,
+        "longest_interval_s": [
+          1.50587,
+          1.67622
+        ],
+        "count": 4
+      },
+      "negative_d_corner": {
+        "total_s": 0,
+        "longest_s": 0,
+        "longest_interval_s": null,
+        "count": 0
+      },
+      "windows": {
+        "hold240_negative_q": {
+          "start_s": 1.25,
+          "end_s": 1.48,
+          "d_rms_error_A": 44.425450857701485,
+          "q_rms_error_A": 56.48473322560574,
+          "d_max_error_A": 140.49534778632014,
+          "q_max_error_A": 126.56471993287744
+        },
+        "hold832": {
+          "start_s": 1.65,
+          "end_s": 2.0,
+          "d_rms_error_A": 8.16358449252016,
+          "q_rms_error_A": 55.33950922635153,
+          "d_max_error_A": 52.02145005700663,
+          "q_max_error_A": 202.10177553808518
+        },
+        "hold832_settled_external_q": {
+          "start_s": 1.75,
+          "end_s": 1.98,
+          "d_rms_error_A": 0.05602024628210018,
+          "q_rms_error_A": 0.07299459762486096,
+          "d_max_error_A": 0.14752163590821965,
+          "q_max_error_A": 0.12782178011066492
+        },
+        "hold50_final": {
+          "start_s": 3.95,
+          "end_s": 4.0,
+          "d_rms_error_A": 0.0019341466942852691,
+          "q_rms_error_A": 0.0019196923866363477,
+          "d_max_error_A": 0.00492157475397903,
+          "q_max_error_A": 0.005336945301280593
+        }
+      }
+    },
+    "F07": {
+      "config": {
+        "Rs": 0.02,
+        "Ld": 0.00031,
+        "Lq": 0.000305,
+        "Psi": 0.1024,
+        "deltaRs": 0.3,
+        "deltaPsi": -0.2,
+        "deltaLd": -0.2,
+        "deltaLq": -0.2,
+        "Is_max": 420,
+        "VDC": 440,
+        "PolePairs": 11,
+        "FocDiscrTime": 1e-05,
+        "mFW": 0.95,
+        "mMaxCurrent": 0.98,
+        "switch0": "1",
+        "switch1": "1",
+        "switch2": "1",
+        "switch3": "0",
+        "stop": "4",
+        "mode": "rapid-accelerator"
+      },
+      "finite": true,
+      "final_time_s": 4.0,
+      "peak": {
+        "I_A": 420.85751122104546,
+        "t_s": 1.1895850000000001,
+        "omega_m_rad_s": 239.99999999999716,
+        "controller_sample_s": 1.18958,
+        "id": -198.00176025412566,
+        "iq": -371.34250992375803,
+        "idref": -198.08880434581314,
+        "iqref": -370.35229929466635,
+        "ud": 231.72112450171022,
+        "uq": 79.58556418009097,
+        "cmd_Wb": -0.0614299460461684
+      },
+      "max_reference_A": 420.00000000000006,
+      "max_phase_sum_A": 3.2569403174420586e-08,
+      "current_above_420": {
+        "total_s": 0.6110002624995876,
+        "longest_s": 0.29026670489406214,
+        "longest_interval_s": [
+          0.2097520355464988,
+          0.5000187404405609
+        ],
+        "count": 17124
+      },
+      "current_above_441": {
+        "total_s": 0,
+        "longest_s": 0,
+        "longest_interval_s": null,
+        "count": 0
+      },
+      "sustained_error_d_gt100_after_50ms": {
+        "total_s": 0,
+        "longest_s": 0,
+        "longest_interval_s": null,
+        "count": 0
+      },
+      "sustained_error_q_gt100_after_50ms": {
+        "total_s": 0,
+        "longest_s": 0,
+        "longest_interval_s": null,
+        "count": 0
+      },
+      "cmd_over_Ld_min_A": -330.80547060606756,
+      "cmd_over_Ld_below_minus420": {
+        "total_s": 0,
+        "longest_s": 0,
+        "longest_interval_s": null,
+        "count": 0
+      },
+      "idref_at_minus420": {
+        "total_s": 0,
+        "longest_s": 0,
+        "longest_interval_s": null,
+        "count": 0
+      },
+      "positive_d_corner": {
+        "total_s": 0,
+        "longest_s": 0,
+        "longest_interval_s": null,
+        "count": 0
+      },
+      "negative_d_corner": {
+        "total_s": 0.007110000000000616,
+        "longest_s": 2.0000000000131024e-05,
+        "longest_interval_s": [
+          1.68229,
+          1.6823100000000002
+        ],
+        "count": 570
+      },
+      "windows": {
+        "hold240_negative_q": {
+          "start_s": 1.25,
+          "end_s": 1.48,
+          "d_rms_error_A": 0.006516532961230143,
+          "q_rms_error_A": 0.05576873529566336,
+          "d_max_error_A": 0.023403476995042638,
+          "q_max_error_A": 0.15459575991013708
+        },
+        "hold832": {
+          "start_s": 1.65,
+          "end_s": 2.0,
+          "d_rms_error_A": 0.015859355423216558,
+          "q_rms_error_A": 0.1627073769493106,
+          "d_max_error_A": 0.059332686562015624,
+          "q_max_error_A": 0.4826396051503252
+        },
+        "hold832_settled_external_q": {
+          "start_s": 1.75,
+          "end_s": 1.98,
+          "d_rms_error_A": 0.015190667307198234,
+          "q_rms_error_A": 0.14706671316531786,
+          "d_max_error_A": 0.03353133801670083,
+          "q_max_error_A": 0.3131816760671171
+        },
+        "hold50_final": {
+          "start_s": 3.95,
+          "end_s": 4.0,
+          "d_rms_error_A": 5.4846691393446155e-06,
+          "q_rms_error_A": 0.0014145147656014687,
+          "d_max_error_A": 1.5053654166763408e-05,
+          "q_max_error_A": 0.0033290868261133255
+        }
+      }
+    },
+    "F07_CC": {
+      "config": {
+        "Rs": 0.02,
+        "Ld": 0.00031,
+        "Lq": 0.000305,
+        "Psi": 0.1024,
+        "deltaRs": 0.3,
+        "deltaPsi": -0.2,
+        "deltaLd": -0.2,
+        "deltaLq": -0.2,
+        "Is_max": 420,
+        "VDC": 440,
+        "PolePairs": 11,
+        "FocDiscrTime": 1e-05,
+        "mFW": 0.95,
+        "mMaxCurrent": 0.98,
+        "switch0": "0",
+        "switch1": "1",
+        "switch2": "0",
+        "switch3": "0",
+        "stop": "4",
+        "mode": "rapid-accelerator"
+      },
+      "finite": true,
+      "final_time_s": 4.0,
+      "peak": {
+        "I_A": 420.10024526338543,
+        "t_s": 0.00043500000000000006,
+        "omega_m_rad_s": 0.0,
+        "controller_sample_s": 0.00043000000000000004,
+        "id": -1.2883163071852037,
+        "iq": 418.7981540612437,
+        "idref": -1.3557957131823624,
+        "iqref": 418.194,
+        "ud": -1.06702842793491,
+        "uq": -9.025441084301427,
+        "cmd_Wb": -0.0004269382891041602
+      },
+      "max_reference_A": 420.0,
+      "max_phase_sum_A": 2.3778966351528652e-08,
+      "current_above_420": {
+        "total_s": 0.04449841277798879,
+        "longest_s": 0.0357865705892082,
+        "longest_interval_s": [
+          3.964213429410792,
+          4.0
+        ],
+        "count": 860
+      },
+      "current_above_441": {
+        "total_s": 0,
+        "longest_s": 0,
+        "longest_interval_s": null,
+        "count": 0
+      },
+      "sustained_error_d_gt100_after_50ms": {
+        "total_s": 0,
+        "longest_s": 0,
+        "longest_interval_s": null,
+        "count": 0
+      },
+      "sustained_error_q_gt100_after_50ms": {
+        "total_s": 0,
+        "longest_s": 0,
+        "longest_interval_s": null,
+        "count": 0
+      },
+      "cmd_over_Ld_min_A": -272.04723264349485,
+      "cmd_over_Ld_below_minus420": {
+        "total_s": 0,
+        "longest_s": 0,
+        "longest_interval_s": null,
+        "count": 0
+      },
+      "idref_at_minus420": {
+        "total_s": 0,
+        "longest_s": 0,
+        "longest_interval_s": null,
+        "count": 0
+      },
+      "positive_d_corner": {
+        "total_s": 0,
+        "longest_s": 0,
+        "longest_interval_s": null,
+        "count": 0
+      },
+      "negative_d_corner": {
+        "total_s": 0,
+        "longest_s": 0,
+        "longest_interval_s": null,
+        "count": 0
+      },
+      "windows": {
+        "hold240_negative_q": {
+          "start_s": 1.25,
+          "end_s": 1.48,
+          "d_rms_error_A": 0.015929858398281708,
+          "q_rms_error_A": 0.020854608442236276,
+          "d_max_error_A": 0.051419048720262595,
+          "q_max_error_A": 0.06894929918712478
+        },
+        "hold832": {
+          "start_s": 1.65,
+          "end_s": 2.0,
+          "d_rms_error_A": 0.07382682935584119,
+          "q_rms_error_A": 0.07726464777658999,
+          "d_max_error_A": 0.41926452547079407,
+          "q_max_error_A": 0.2854176331659488
+        },
+        "hold832_settled_external_q": {
+          "start_s": 1.75,
+          "end_s": 1.98,
+          "d_rms_error_A": 0.05448524812843037,
+          "q_rms_error_A": 0.07289589716469735,
+          "d_max_error_A": 0.10180645016293965,
+          "q_max_error_A": 0.1277396106937374
+        },
+        "hold50_final": {
+          "start_s": 3.95,
+          "end_s": 4.0,
+          "d_rms_error_A": 0.0019311051829216904,
+          "q_rms_error_A": 0.0019219061437743897,
+          "d_max_error_A": 0.0049080764233764285,
+          "q_max_error_A": 0.005439882260702689
+        }
+      }
+    }
+  }
+}
