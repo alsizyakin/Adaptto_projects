@@ -1,0 +1,303 @@
+{
+  "window_s": 0.05,
+  "source_voltage": "command dq before the modulator",
+  "current_interval": "projection of voltage disk; compare with current circle separately",
+  "cases": [
+    {
+      "case": "q_pos_nom",
+      "calibration_abs_current_A": [
+        0,
+        100
+      ],
+      "validation_abs_current_A": 125,
+      "sampled_holds": {
+        "0": {
+          "q_ref_A": 0.0,
+          "q_measured_A": 5.3604299096399184e-09,
+          "projection_V": 6.816721936583921,
+          "max_tracking_error_A": 3.366892269696109e-05,
+          "q_ripple_std_A": 1.7243132026461985e-05,
+          "speed_rad_s": 450.0,
+          "Umax_V": 248.9534454345703,
+          "Ufw_V": 241.33241271972656,
+          "command_projection_minus_static_plant_V": 0.21083137537276375
+        },
+        "100": {
+          "q_ref_A": 99.94778529205323,
+          "q_measured_A": 99.94782933349609,
+          "projection_V": 159.27250587063955,
+          "max_tracking_error_A": 0.07892608642578125,
+          "q_ripple_std_A": 0.041075771152046636,
+          "speed_rad_s": 450.0,
+          "Umax_V": 248.9534454345703,
+          "Ufw_V": 241.33241271972656,
+          "command_projection_minus_static_plant_V": 1.7571436904358109
+        },
+        "125": {
+          "q_ref_A": 124.98693199310303,
+          "q_measured_A": 124.98697509460449,
+          "projection_V": 196.71147892843325,
+          "max_tracking_error_A": 0.10037994384765625,
+          "q_ripple_std_A": 0.04728213824215383,
+          "speed_rad_s": 450.0,
+          "Umax_V": 248.9534454345703,
+          "Ufw_V": 241.33241271972656,
+          "command_projection_minus_static_plant_V": 1.389950451268163
+        }
+      },
+      "slope_V_per_A": 1.525353626575848,
+      "offset_V": 6.81672192840737,
+      "oracle_slope_V_per_A": 1.5098824319990614,
+      "oracle_offset_V": 6.605890553117538,
+      "estimated_current_range_A": [
+        -167.67926001338913,
+        158.74136940279055
+      ],
+      "oracle_current_range_A": [
+        -169.2577717122857,
+        160.5075665133664
+      ],
+      "error_low_high_A": [
+        1.5785116988965626,
+        -1.7661971105758596
+      ],
+      "estimated_range_using_current_setpoints_A": [
+        -167.67918614082978,
+        158.7412994574617
+      ],
+      "estimated_range_at_Ufw_A": [
+        -162.6830200713426,
+        153.74512946074407
+      ],
+      "validation_projection_error_V": 0.754578735274265,
+      "validation_current_error_A": -0.4946910159896305
+    },
+    {
+      "case": "q_pos_lqp20",
+      "calibration_abs_current_A": [
+        0,
+        100
+      ],
+      "validation_abs_current_A": 125,
+      "sampled_holds": {
+        "0": {
+          "q_ref_A": 0.0,
+          "q_measured_A": 4.271411454936924e-09,
+          "projection_V": 6.816711115798293,
+          "max_tracking_error_A": 2.6933066692436114e-05,
+          "q_ripple_std_A": 1.378120631854462e-05,
+          "speed_rad_s": 450.0,
+          "Umax_V": 248.9534454345703,
+          "Ufw_V": 241.33241271972656,
+          "command_projection_minus_static_plant_V": 0.2108205549417832
+        },
+        "100": {
+          "q_ref_A": 99.94778529205323,
+          "q_measured_A": 99.9478402633667,
+          "projection_V": 189.20706990824564,
+          "max_tracking_error_A": 0.08642578125,
+          "q_ripple_std_A": 0.043730399456576634,
+          "speed_rad_s": 450.0,
+          "Umax_V": 248.9534454345703,
+          "Ufw_V": 241.33241271972656,
+          "command_projection_minus_static_plant_V": 1.515003861976254
+        },
+        "125": {
+          "q_ref_A": 124.98693199310303,
+          "q_measured_A": 124.986943800354,
+          "projection_V": 233.74134205823046,
+          "max_tracking_error_A": 0.116790771484375,
+          "q_ripple_std_A": 0.04848031192403029,
+          "speed_rad_s": 450.0,
+          "Umax_V": 248.9534454345703,
+          "Ufw_V": 241.33241271972656,
+          "command_projection_minus_static_plant_V": 0.6832582436713039
+        }
+      },
+      "slope_V_per_A": 1.824855427787493,
+      "offset_V": 6.816711108003585,
+      "oracle_slope_V_per_A": 1.8118067885807463,
+      "oracle_offset_V": 6.605890553117538,
+      "estimated_current_range_A": [
+        -140.15913405955502,
+        132.68817389010385
+      ],
+      "oracle_current_range_A": [
+        -141.05220137069733,
+        133.76015390211248
+      ],
+      "error_low_high_A": [
+        0.8930673111423175,
+        -1.0719800120086234
+      ],
+      "estimated_range_using_current_setpoints_A": [
+        -140.15905698229074,
+        132.68810091300566
+      ],
+      "estimated_range_at_Ufw_A": [
+        -135.9828948907987,
+        128.5119347213475
+      ],
+      "validation_projection_error_V": 1.1584718464194736,
+      "validation_current_error_A": -0.6348293836208398
+    },
+    {
+      "case": "q_neg_nom",
+      "calibration_abs_current_A": [
+        0,
+        100
+      ],
+      "validation_abs_current_A": 125,
+      "sampled_holds": {
+        "0": {
+          "q_ref_A": 0.0,
+          "q_measured_A": 5.3604299096399184e-09,
+          "projection_V": 6.816721936583921,
+          "max_tracking_error_A": 3.366892269696109e-05,
+          "q_ripple_std_A": 1.7243132026461985e-05,
+          "speed_rad_s": 450.0,
+          "Umax_V": 248.9534454345703,
+          "Ufw_V": 241.33241271972656,
+          "command_projection_minus_static_plant_V": 0.21083137537276375
+        },
+        "100": {
+          "q_ref_A": -99.94778529205323,
+          "q_measured_A": -99.94781047058106,
+          "projection_V": -142.55953545620739,
+          "max_tracking_error_A": 0.07814788818359375,
+          "q_ripple_std_A": 0.042122966062982686,
+          "speed_rad_s": 450.0,
+          "Umax_V": 248.9534454345703,
+          "Ufw_V": 241.33241271972656,
+          "command_projection_minus_static_plant_V": 1.7440171369772486
+        },
+        "125": {
+          "q_ref_A": -124.98693199310303,
+          "q_measured_A": -124.98699516754151,
+          "projection_V": -180.66138302200306,
+          "max_tracking_error_A": 0.0993194580078125,
+          "q_ripple_std_A": 0.04787503203870146,
+          "speed_rad_s": 450.0,
+          "Umax_V": 248.9534454345703,
+          "Ufw_V": 241.33241271972656,
+          "command_projection_minus_static_plant_V": 1.448394656701879
+        }
+      },
+      "slope_V_per_A": 1.4945425685813074,
+      "offset_V": 6.81672192857253,
+      "oracle_slope_V_per_A": 1.5098824319990614,
+      "oracle_offset_V": 6.605890553117538,
+      "estimated_current_range_A": [
+        -171.1360872149211,
+        162.01393563238935
+      ],
+      "oracle_current_range_A": [
+        -169.2577717122857,
+        160.5075665133664
+      ],
+      "error_low_high_A": [
+        -1.8783155026354166,
+        1.506369119022935
+      ],
+      "estimated_range_using_current_setpoints_A": [
+        -171.1360440990558,
+        162.0138948043152
+      ],
+      "estimated_range_at_Ufw_A": [
+        -166.03684623306134,
+        156.9146946505296
+      ],
+      "validation_projection_error_V": 0.6797201536186321,
+      "validation_current_error_A": -0.4548014676248897
+    },
+    {
+      "case": "q_neg_lqp20",
+      "calibration_abs_current_A": [
+        0,
+        100
+      ],
+      "validation_abs_current_A": 125,
+      "sampled_holds": {
+        "0": {
+          "q_ref_A": 0.0,
+          "q_measured_A": 4.271411454936924e-09,
+          "projection_V": 6.816711115798293,
+          "max_tracking_error_A": 2.6933066692436114e-05,
+          "q_ripple_std_A": 1.378120631854462e-05,
+          "speed_rad_s": 450.0,
+          "Umax_V": 248.9534454345703,
+          "Ufw_V": 241.33241271972656,
+          "command_projection_minus_static_plant_V": 0.2108205549417832
+        },
+        "100": {
+          "q_ref_A": -99.94778529205323,
+          "q_measured_A": -99.94783928070068,
+          "projection_V": -172.90722280717907,
+          "max_tracking_error_A": 0.08917236328125,
+          "q_ripple_std_A": 0.04449807725321378,
+          "speed_rad_s": 450.0,
+          "Umax_V": 248.9534454345703,
+          "Ufw_V": 241.33241271972656,
+          "command_projection_minus_static_plant_V": 1.5730603524542346
+        },
+        "125": {
+          "q_ref_A": -124.98693199310303,
+          "q_measured_A": -124.98697772521973,
+          "projection_V": -218.8887703035457,
+          "max_tracking_error_A": 0.11090850830078125,
+          "q_ripple_std_A": 0.04848500778211621,
+          "speed_rad_s": 450.0,
+          "Umax_V": 248.9534454345703,
+          "Ufw_V": 241.33241271972656,
+          "command_projection_minus_static_plant_V": 0.9575938700803874
+        }
+      },
+      "slope_V_per_A": 1.7981772813571988,
+      "offset_V": 6.816711108117539,
+      "oracle_slope_V_per_A": 1.8118067885807463,
+      "oracle_offset_V": 6.605890553117538,
+      "estimated_current_range_A": [
+        -142.23856523737294,
+        134.6567642895014
+      ],
+      "oracle_current_range_A": [
+        -141.05220137069733,
+        133.76015390211248
+      ],
+      "error_low_high_A": [
+        -1.186363866675606,
+        0.8966103873889324
+      ],
+      "estimated_range_using_current_setpoints_A": [
+        -142.23848840281156,
+        134.65669154216923
+      ],
+      "estimated_range_at_Ufw_A": [
+        -138.00036648252512,
+        130.41856553465357
+      ],
+      "validation_projection_error_V": 0.9567376006748702,
+      "validation_current_error_A": -0.5320596643022668
+    }
+  ],
+  "three_plateau_comparison": {
+    "nom": {
+      "slope_V_per_A": 1.509948099031476,
+      "offset_from_zero_V": 6.81672192848995,
+      "offset_from_opposing_100A_holds_V": 8.35647096620474,
+      "estimated_current_range_A": [
+        -169.39003898684902,
+        160.36095787755474
+      ]
+    },
+    "lqp20": {
+      "slope_V_per_A": 1.8115163546373494,
+      "offset_from_zero_V": 6.816711108060562,
+      "offset_from_opposing_100A_holds_V": 8.14992266047551,
+      "estimated_current_range_A": [
+        -141.19119371342023,
+        133.66522124222473
+      ]
+    }
+  }
+}

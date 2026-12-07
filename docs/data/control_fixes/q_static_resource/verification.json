@@ -1,0 +1,38 @@
+{
+  "model_sha256": "343bc7daf00c13558cf7a5717d5bfb6a552fff7d4e643c8d983702baed0a7386",
+  "topology": {
+    "blocks": 605,
+    "nets": 523,
+    "embedded_scripts": 10,
+    "topology_and_code_sha256": "e916eb1962eacb6cb45cb1ee6fd03edbc2254f8e13b64e22bc3931ec92b86611"
+  },
+  "copies": 8,
+  "primary_case_count": 7,
+  "max_residual_mismatch_V": {
+    "q_pos_nom": 1.52587890625e-05,
+    "q_pos_lqp20": 3.0517578125e-05,
+    "q_drop_pos_lqp20": 3.0517578125e-05,
+    "q_neg_nom": 1.52587890625e-05,
+    "q_neg_lqp20": 0.000244140625,
+    "q_drop_neg_lqp20": 0.000244140625,
+    "q_prevent_neg_lqp20": 1.52587890625e-05
+  },
+  "independent_repeat_max_difference": {
+    "t": 0.0,
+    "id": 0.0,
+    "iq": 0.0,
+    "idref": 0.0,
+    "iqref": 0.0,
+    "torque": 0.0,
+    "ud": 0.0,
+    "uq": 0.0,
+    "qcomp": 0.0,
+    "bq": 0.0,
+    "rawq": 0.0,
+    "limitedq": 0.0,
+    "uqreq": 0.0,
+    "wcmd": 0.0,
+    "qext": 0.0,
+    "qfiltered": 0.0
+  }
+}
